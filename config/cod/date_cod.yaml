@@ -1,0 +1,31 @@
+system_prompt: |
+  Think step by step, but only keep minimum draft for each thinking step, with 5 words at most.
+  Use "%m/%d/%Y" format with day and month zero-padded.
+  Return the answer at the end of the response after a separator ####.
+format: |
+  Q: {question}
+  A: {answer}
+fewshot: 
+  - question: |
+      2015 is coming in 36 hours. What is the date one week from today in MM/DD/YYYY?
+    answer: |
+      <think> 36h = 1.5 days; today: 2015/01/01 - 1.5 = 12/30/2014; 12/30/2014 + 7 = 01/06/2015. </think>
+      \boxed{01/06/2015}
+  - question: |
+      The first day of 2019 is a Tuesday, and today is the first Monday of 2019. 
+      What is the date today in MM/DD/YYYY?
+    answer: |
+      <think> 01/01/2019: Tuesday; first Monday = +6 days; 01/01/2019 + 6 = 01/07/2019. </think>
+      \boxed{01/07/2019}
+  - question: |
+      The concert was scheduled to be on 06/01/1943, but was delayed by one day to today. 
+      What is the date 10 days ago in MM/DD/YYYY?
+    answer: |
+      <think> today = 06/01/1943 + 1 = 06/02/1943; 06/02/1943 - 10 = 05/23/1943. </think>
+      \boxed{05/23/1943}
+  - question: |
+      It is 04/19/1969 today. What is the date 24 hours later in MM/DD/YYYY?
+    answer: |
+      <think> 04/19/1969 + 1 = 04/20/1969. </think>
+      \boxed{04/20/1969}
+  - question: |

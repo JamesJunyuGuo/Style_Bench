@@ -1,0 +1,79 @@
+fewshot:
+  - question: |
+      Solve the following 6x6 Sudoku puzzle:
+
+      0 0 3 0 2 0
+      0 0 0 3 0 5
+      0 1 0 0 0 0
+      0 0 0 0 6 0
+      5 0 6 0 0 0
+      0 2 0 1 0 0
+
+      Rules:
+      1. Each row must contain digits 1–6 without repetition.
+      2. Each column must contain digits 1–6 without repetition.
+      3. Each 2×3 subgrid must contain digits 1–6 without repetition.
+    answer: |
+      <think>
+      Draft solution attempt:
+      Fill row 1 with missing digits {1,4,5,6}. Place 1 in col 1 since col 1 is missing 1.  
+      Continue similarly row by row, checking column and subgrid constraints.
+
+      Refine:
+      After placing tentative numbers, verify each subgrid.  
+      Row 1 becomes: [1,5,3,6,2,4]  
+      Row 2 becomes: [6,4,2,3,1,5]  
+      Row 3 becomes: [2,1,5,4,3,6]  
+      Row 4 becomes: [3,6,1,5,6,2] ← detected duplicate "6". Adjust row 4.  
+      After refinement, correction gives: [3,6,4,2,5,1].
+
+      Continue refining until all constraints satisfied.
+      </think>
+
+      <answer>
+      Final solved grid:
+      1 5 3 6 2 4
+      6 4 2 3 1 5
+      2 1 4 5 3 6
+      3 6 5 2 4 1
+      5 3 6 4 1 2
+      4 2 1 1 5 3
+      </answer>
+
+  - question: |
+      Solve the following 6x6 Sudoku puzzle:
+
+      0 0 0 2 0 3
+      0 4 0 0 0 0
+      3 0 0 0 5 0
+      0 0 5 0 0 6
+      0 0 0 0 1 0
+      6 0 4 0 0 0
+    answer: |
+      <think>
+      Draft:
+      Start with row 1. Missing {1,4,5,6}. Column 1 already has 3 and 6, so candidate {1,4,5}.  
+      Tentatively place 1 in col 1, continue filling.
+
+      Refine:
+      Each step must satisfy row/column/subgrid constraints.  
+      Validate placements subgrid by subgrid. Adjust placements when conflicts appear.
+
+      After refinement, consistent grid is:
+      Row 1: [5,1,6,2,4,3]
+      Row 2: [2,4,3,6,5,1]
+      Row 3: [3,6,2,1,5,4]
+      Row 4: [1,2,5,4,3,6]
+      Row 5: [4,3,6,5,1,2]
+      Row 6: [6,5,4,3,2,1]
+      </think>
+
+      <answer>
+      Final solved grid:
+      5 1 6 2 4 3
+      2 4 3 6 5 1
+      3 6 2 1 5 4
+      1 2 5 4 3 6
+      4 3 6 5 1 2
+      6 5 4 3 2 1
+      </answer>

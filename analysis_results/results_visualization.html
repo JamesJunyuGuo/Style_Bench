@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Reasoning Styles Benchmark Analysis</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f9fafb;
+            color: #374151;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+        
+        .header {
+            margin-bottom: 32px;
+        }
+        
+        .title {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #111827;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            color: #6b7280;
+            font-size: 1rem;
+        }
+        
+        .controls {
+            background: white;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 24px;
+        }
+        
+        .control-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .form-label {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 4px;
+        }
+        
+        .form-select {
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 8px 12px;
+            font-size: 0.875rem;
+            min-width: 150px;
+        }
+        
+        .chart-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        
+        .chart-wrapper {
+            position: relative;
+            height: 500px;
+            margin-bottom: 20px;
+        }
+        
+        .heatmap-container {
+            overflow-x: auto;
+        }
+        
+        .heatmap-dataset {
+            background: white;
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .heatmap-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        
+        .heatmap-grid {
+            display: grid;
+            gap: 2px;
+            grid-template-columns: 180px repeat(5, 80px);
+            font-size: 0.75rem;
+        }
+        
+        .heatmap-header {
+            font-weight: 600;
+            padding: 8px;
+            text-align: center;
+            background-color: #f3f4f6;
+        }
+        
+        .heatmap-model {
+            font-weight: 500;
+            padding: 8px;
+            background-color: #f9fafb;
+            border-right: 2px solid #e5e7eb;
+        }
+        
+        .heatmap-cell {
+            padding: 8px;
+            text-align: center;
+            font-weight: 500;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .insights {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            padding: 24px;
+        }
+        
+        .insights-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+        
+        .insights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            font-size: 0.875rem;
+        }
+        
+        .insight-item h3 {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .radar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .radar-item {
+            background: #f9fafb;
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .radar-title {
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        
+        .radar-canvas {
+            max-width: 100%;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">LLM Reasoning Styles Benchmark Analysis</h1>
+            <p class="subtitle">Performance comparison of 17 language models across 5 reasoning approaches on 5 benchmark tasks</p>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <div class="form-group">
+                    <label class="form-label">View Type</label>
+                    <select id="viewSelect" class="form-select">
+                        <option value="heatmap">Heatmap</option>
+                        <option value="bar">Bar Chart Comparison</option>
+                        <option value="radar">Radar Chart</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" id="datasetGroup">
+                    <label class="form-label">Dataset</label>
+                    <select id="datasetSelect" class="form-select">
+                        <option value="all">Average across all datasets</option>
+                        <option value="aime">AIME</option>
+                        <option value="commonsenseqa">CommonsenseQA</option>
+                        <option value="game24">Game24</option>
+                        <option value="gsm8k">GSM8K</option>
+                        <option value="logiqa">LogiQA</option>
+                    </select>
+                </div>
+
+                <div class="form-group hidden" id="modelGroup">
+                    <label class="form-label">Model Filter</label>
+                    <select id="modelSelect" class="form-select">
+                        <option value="all">All Models</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div id="heatmapView" class="heatmap-container"></div>
+            <div id="barView" class="hidden">
+                <div class="chart-wrapper">
+                    <canvas id="barChart"></canvas>
+                </div>
+            </div>
+            <div id="radarView" class="hidden radar-grid"></div>
+        </div>
+
+        <div class="insights">
+            <h2 class="insights-title">Key Insights</h2>
+            <div class="insights-grid">
+                <div class="insight-item">
+                    <h3>Model Size vs Performance</h3>
+                    <p>Larger models generally show better performance across all reasoning styles, with Qwen-72B and Qwen-32B leading in most tasks.</p>
+                </div>
+                <div class="insight-item">
+                    <h3>Reasoning Style Effectiveness</h3>
+                    <p>Chain of Thought (CoT) and Chain of Draft (CoD) consistently perform well across different model sizes and tasks.</p>
+                </div>
+                <div class="insight-item">
+                    <h3>Task-Specific Patterns</h3>
+                    <p>GSM8K shows the highest overall scores, while AIME and Game24 remain challenging across all reasoning approaches.</p>
+                </div>
+                <div class="insight-item">
+                    <h3>Reasoning Style Variability</h3>
+                    <p>Some models show significant variation between reasoning styles, suggesting certain approaches may be better suited for specific model architectures.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data from your research
+        const rawData = [
+            { model: 'DeepSeek-R1-Distill-Qwen-1.5B', size: '1.5B', aime_cot: 7.20, aime_sot: 13.00, aime_cod: 19.80, aime_tot: 8.40, aime_aot: 5.60, commonsenseqa_cot: 9.20, commonsenseqa_sot: 37.17, commonsenseqa_cod: 32.60, commonsenseqa_tot: 13.20, commonsenseqa_aot: 8.80, game24_cot: 11.20, game24_sot: 3.80, game24_cod: 17.20, game24_tot: 12.80, game24_aot: 11.60, gsm8k_cot: 57.60, gsm8k_sot: 74.00, gsm8k_cod: 33.80, gsm8k_tot: 52.40, gsm8k_aot: 27.40, logiqa_cot: 7.80, logiqa_sot: 19.00, logiqa_cod: 12.00, logiqa_tot: 7.80, logiqa_aot: 11.20 },
+            { model: 'Gemma-270M', size: '270M', aime_cot: 0.00, aime_sot: 0.00, aime_cod: 0.20, aime_tot: 0.00, aime_aot: 0.00, commonsenseqa_cot: 0.00, commonsenseqa_sot: 4.97, commonsenseqa_cod: 2.80, commonsenseqa_tot: 0.40, commonsenseqa_aot: 0.00, game24_cot: 0.00, game24_sot: 0.00, game24_cod: 0.00, game24_tot: 0.00, game24_aot: 0.00, gsm8k_cot: 0.00, gsm8k_sot: 0.80, gsm8k_cod: 1.20, gsm8k_tot: 0.20, gsm8k_aot: 0.00, logiqa_cot: 0.00, logiqa_sot: 5.20, logiqa_cod: 0.80, logiqa_tot: 0.40, logiqa_aot: 0.00 },
+            { model: 'Gemma-2B', size: '2B', aime_cot: 0.20, aime_sot: 0.20, aime_cod: 0.40, aime_tot: 0.20, aime_aot: 0.20, commonsenseqa_cot: 58.60, commonsenseqa_sot: 67.02, commonsenseqa_cod: 65.80, commonsenseqa_tot: 25.40, commonsenseqa_aot: 64.00, game24_cot: 0.00, game24_sot: 0.00, game24_cod: 0.00, game24_tot: 0.00, game24_aot: 0.00, gsm8k_cot: 59.40, gsm8k_sot: 25.00, gsm8k_cod: 63.60, gsm8k_tot: 30.80, gsm8k_aot: 59.80, logiqa_cot: 24.60, logiqa_sot: 34.60, logiqa_cod: 35.00, logiqa_tot: 19.40, logiqa_aot: 22.60 },
+            { model: 'Gemma-9B', size: '9B', aime_cot: 3.40, aime_sot: 3.80, aime_cod: 2.80, aime_tot: 3.80, aime_aot: 3.80, commonsenseqa_cot: 61.60, commonsenseqa_sot: 80.10, commonsenseqa_cod: 62.60, commonsenseqa_tot: 14.20, commonsenseqa_aot: 63.20, game24_cot: 0.00, game24_sot: 0.00, game24_cod: 0.00, game24_tot: 0.00, game24_aot: 0.00, gsm8k_cot: 88.00, gsm8k_sot: 78.00, gsm8k_cod: 90.00, gsm8k_tot: 85.20, gsm8k_aot: 82.20, logiqa_cot: 32.60, logiqa_sot: 44.80, logiqa_cod: 29.20, logiqa_tot: 21.80, logiqa_aot: 17.20 },
+            { model: 'GPT-OSS-120B', size: '120B', aime_cot: 33.40, aime_sot: 32.40, aime_cod: 28.40, aime_tot: 38.60, aime_aot: 35.20, commonsenseqa_cot: 76.80, commonsenseqa_sot: 53.14, commonsenseqa_cod: 65.60, commonsenseqa_tot: 61.80, commonsenseqa_aot: 70.40, game24_cot: 49.00, game24_sot: 65.40, game24_cod: 58.20, game24_tot: 59.20, game24_aot: 56.80, gsm8k_cot: 79.20, gsm8k_sot: 50.40, gsm8k_cod: 57.80, gsm8k_tot: 74.20, gsm8k_aot: 68.60, logiqa_cot: 30.60, logiqa_sot: 14.60, logiqa_cod: 9.40, logiqa_tot: 36.40, logiqa_aot: 38.20 },
+            { model: 'GPT-OSS-20B', size: '20B', aime_cot: 12.00, aime_sot: 35.80, aime_cod: 25.20, aime_tot: 32.40, aime_aot: 24.80, commonsenseqa_cot: 56.80, commonsenseqa_sot: 62.30, commonsenseqa_cod: 71.00, commonsenseqa_tot: 55.20, commonsenseqa_aot: 60.40, game24_cot: 39.40, game24_sot: 41.00, game24_cod: 36.80, game24_tot: 44.60, game24_aot: 47.20, gsm8k_cot: 77.29, gsm8k_sot: 86.85, gsm8k_cod: 81.81, gsm8k_tot: 75.40, gsm8k_aot: 73.80, logiqa_cot: 18.80, logiqa_sot: 27.60, logiqa_cod: 16.60, logiqa_tot: 24.20, logiqa_aot: 20.60 },
+            { model: 'LLaMA-3-8B', size: '8B', aime_cot: 0.60, aime_sot: 2.00, aime_cod: 1.80, aime_tot: 0.60, aime_aot: 0.20, commonsenseqa_cot: 65.60, commonsenseqa_sot: 3.93, commonsenseqa_cod: 46.80, commonsenseqa_tot: 32.80, commonsenseqa_aot: 37.40, game24_cot: 0.00, game24_sot: 0.60, game24_cod: 0.00, game24_tot: 0.40, game24_aot: 0.20, gsm8k_cot: 43.20, gsm8k_sot: 0.20, gsm8k_cod: 24.00, gsm8k_tot: 18.60, gsm8k_aot: 24.60, logiqa_cot: 15.20, logiqa_sot: 26.60, logiqa_cod: 15.20, logiqa_tot: 13.40, logiqa_aot: 13.40 },
+            { model: 'LLaMA-70B', size: '70B', aime_cot: 6.00, aime_sot: 6.00, aime_cod: 6.80, aime_tot: 7.40, aime_aot: 6.80, commonsenseqa_cot: 83.80, commonsenseqa_sot: 78.80, commonsenseqa_cod: 81.20, commonsenseqa_tot: 80.60, commonsenseqa_aot: 84.20, game24_cot: 4.60, game24_sot: 3.80, game24_cod: 4.60, game24_tot: 6.80, game24_aot: 9.60, gsm8k_cot: 73.60, gsm8k_sot: 87.20, gsm8k_cod: 87.20, gsm8k_tot: 68.80, gsm8k_aot: 72.60, logiqa_cot: 31.80, logiqa_sot: 50.00, logiqa_cod: 46.20, logiqa_tot: 28.40, logiqa_aot: 42.80 },
+            { model: 'Mistral-7B', size: '7B', aime_cot: 0.40, aime_sot: 0.00, aime_cod: 0.20, aime_tot: 0.20, aime_aot: 0.20, commonsenseqa_cot: 43.80, commonsenseqa_sot: 36.13, commonsenseqa_cod: 25.20, commonsenseqa_tot: 24.40, commonsenseqa_aot: 18.80, game24_cot: 0.20, game24_sot: 0.20, game24_cod: 0.10, game24_tot: 0.30, game24_aot: 0.10, gsm8k_cot: 22.20, gsm8k_sot: 25.60, gsm8k_cod: 9.40, gsm8k_tot: 16.20, gsm8k_aot: 17.20, logiqa_cot: 4.40, logiqa_sot: 18.60, logiqa_cod: 2.00, logiqa_tot: 13.80, logiqa_aot: 7.20 },
+            { model: 'Phi', size: '~3B', aime_cot: 2.60, aime_sot: 3.00, aime_cod: 3.00, aime_tot: 2.20, aime_aot: 2.40, commonsenseqa_cot: 71.80, commonsenseqa_sot: 43.19, commonsenseqa_cod: 70.00, commonsenseqa_tot: 65.20, commonsenseqa_aot: 68.60, game24_cot: 0.00, game24_sot: 0.40, game24_cod: 0.00, game24_tot: 0.00, game24_aot: 0.00, gsm8k_cot: 77.80, gsm8k_sot: 74.60, gsm8k_cod: 79.00, gsm8k_tot: 70.40, gsm8k_aot: 56.20, logiqa_cot: 23.00, logiqa_sot: 29.00, logiqa_cod: 29.40, logiqa_tot: 19.80, logiqa_aot: 17.80 },
+            { model: 'Qwen-0.5B', size: '0.5B', aime_cot: 1.00, aime_sot: 1.00, aime_cod: 0.80, aime_tot: 1.60, aime_aot: 0.00, commonsenseqa_cot: 15.20, commonsenseqa_sot: 13.09, commonsenseqa_cod: 25.20, commonsenseqa_tot: 18.20, commonsenseqa_aot: 19.40, game24_cot: 1.09, game24_sot: 1.36, game24_cod: 1.36, game24_tot: 0.27, game24_aot: 1.36, gsm8k_cot: 43.40, gsm8k_sot: 4.20, gsm8k_cod: 48.60, gsm8k_tot: 44.00, gsm8k_aot: 27.20, logiqa_cot: 11.20, logiqa_sot: 11.60, logiqa_cod: 17.00, logiqa_tot: 13.40, logiqa_aot: 15.00 },
+            { model: 'Qwen-3B', size: '3B', aime_cot: 14.00, aime_sot: 13.80, aime_cod: 15.40, aime_tot: 12.60, aime_aot: 14.20, commonsenseqa_cot: 73.60, commonsenseqa_sot: 74.35, commonsenseqa_cod: 74.80, commonsenseqa_tot: 51.20, commonsenseqa_aot: 61.20, game24_cot: 12.80, game24_sot: 9.00, game24_cod: 13.00, game24_tot: 8.60, game24_aot: 10.80, gsm8k_cot: 83.40, gsm8k_sot: 14.80, gsm8k_cod: 85.40, gsm8k_tot: 29.20, gsm8k_aot: 58.40, logiqa_cot: 35.60, logiqa_sot: 41.80, logiqa_cod: 31.40, logiqa_tot: 25.80, logiqa_aot: 23.40 },
+            { model: 'Qwen-7B', size: '7B', aime_cot: 24.40, aime_sot: 23.40, aime_cod: 25.60, aime_tot: 23.20, aime_aot: 23.40, commonsenseqa_cot: 76.40, commonsenseqa_sot: 73.04, commonsenseqa_cod: 81.20, commonsenseqa_tot: 75.20, commonsenseqa_aot: 79.80, game24_cot: 17.60, game24_sot: 24.40, game24_cod: 22.80, game24_tot: 16.40, game24_aot: 15.40, gsm8k_cot: 92.40, gsm8k_sot: 20.80, gsm8k_cod: 92.80, gsm8k_tot: 91.60, gsm8k_aot: 92.00, logiqa_cot: 40.00, logiqa_sot: 51.80, logiqa_cod: 47.80, logiqa_tot: 32.80, logiqa_aot: 29.40 },
+            { model: 'Qwen-32B', size: '32B', aime_cot: 31.40, aime_sot: 29.60, aime_cod: 31.80, aime_tot: 36.40, aime_aot: 34.80, commonsenseqa_cot: 84.40, commonsenseqa_sot: 85.34, commonsenseqa_cod: 87.80, commonsenseqa_tot: 70.20, commonsenseqa_aot: 89.60, game24_cot: 28.00, game24_sot: 26.20, game24_cod: 30.40, game24_tot: 33.80, game24_aot: 32.40, gsm8k_cot: 94.60, gsm8k_sot: 90.40, gsm8k_cod: 94.80, gsm8k_tot: 87.60, gsm8k_aot: 84.20, logiqa_cot: 56.50, logiqa_sot: 62.88, logiqa_cod: 54.87, logiqa_tot: 50.60, logiqa_aot: 48.80 },
+            { model: 'Qwen-72B', size: '72B', aime_cot: 32.32, aime_sot: 30.16, aime_cod: 33.93, aime_tot: 36.80, aime_aot: 35.60, commonsenseqa_cot: 86.20, commonsenseqa_sot: 88.74, commonsenseqa_cod: 85.80, commonsenseqa_tot: 68.40, commonsenseqa_aot: 78.80, game24_cot: 33.60, game24_sot: 26.00, game24_cod: 30.00, game24_tot: 31.20, game24_aot: 38.40, gsm8k_cot: 91.16, gsm8k_sot: 89.90, gsm8k_cod: 91.08, gsm8k_tot: 58.80, gsm8k_aot: 76.20, logiqa_cot: 36.60, logiqa_sot: 61.80, logiqa_cod: 45.60, logiqa_tot: 34.80, logiqa_aot: 32.40 }
+        ];
+
+        const datasets = ['aime', 'commonsenseqa', 'game24', 'gsm8k', 'logiqa'];
+        const reasoningStyles = ['CoT', 'SoT', 'CoD', 'ToT', 'AoT'];
+        const reasoningStylesLower = ['cot', 'sot', 'cod', 'tot', 'aot'];
+        const colors = ['#8884d8', '#82ca9d', '#ffc658', '#ff7c7c', '#8dd1e1'];
+
+        let currentChart = null;
+        let radarCharts = [];
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            populateModelSelect();
+            updateView();
+            
+            document.getElementById('viewSelect').addEventListener('change', updateView);
+            document.getElementById('datasetSelect').addEventListener('change', updateView);
+            document.getElementById('modelSelect').addEventListener('change', updateView);
+        });
+
+        function populateModelSelect() {
+            const modelSelect = document.getElementById('modelSelect');
+            rawData.forEach(model => {
+                const option = document.createElement('option');
+                option.value = model.model;
+                option.textContent = model.model.replace(/-/g, ' ');
+                modelSelect.appendChild(option);
+            });
+        }
+
+        function updateView() {
+            const viewType = document.getElementById('viewSelect').value;
+            const datasetGroup = document.getElementById('datasetGroup');
+            const modelGroup = document.getElementById('modelGroup');
+            
+            // Show/hide controls based on view
+            if (viewType === 'heatmap') {
+                datasetGroup.classList.add('hidden');
+                modelGroup.classList.remove('hidden');
+            } else {
+                datasetGroup.classList.remove('hidden');
+                modelGroup.classList.add('hidden');
+            }
+
+            // Show/hide views
+            document.getElementById('heatmapView').classList.toggle('hidden', viewType !== 'heatmap');
+            document.getElementById('barView').classList.toggle('hidden', viewType !== 'bar');
+            document.getElementById('radarView').classList.toggle('hidden', viewType !== 'radar');
+
+            // Update content
+            if (viewType === 'heatmap') {
+                renderHeatmap();
+            } else if (viewType === 'bar') {
+                renderBarChart();
+            } else if (viewType === 'radar') {
+                renderRadarCharts();
+            }
+        }
+
+        function getHeatmapColor(value) {
+            const intensity = value / 100;
+            const hue = intensity * 120; // From red (0) to green (120)
+            const lightness = 45 + intensity * 20;
+            return `hsl(${hue}, 70%, ${lightness}%)`;
+        }
+
+        function renderHeatmap() {
+            const selectedModel = document.getElementById('modelSelect').value;
+            const container = document.getElementById('heatmapView');
+            container.innerHTML = '';
+
+            const modelsToShow = selectedModel === 'all' ? rawData : rawData.filter(d => d.model === selectedModel);
+
+            datasets.forEach(dataset => {
+                const datasetDiv = document.createElement('div');
+                datasetDiv.className = 'heatmap-dataset';
+                
+                const title = document.createElement('h3');
+                title.className = 'heatmap-title';
+                title.textContent = dataset.toUpperCase();
+                datasetDiv.appendChild(title);
+
+                const grid = document.createElement('div');
+                grid.className = 'heatmap-grid';
+
+                // Headers
+                const modelHeader = document.createElement('div');
+                modelHeader.className = 'heatmap-header';
+                modelHeader.textContent = 'Model';
+                grid.appendChild(modelHeader);
+
+                reasoningStyles.forEach(style => {
+                    const header = document.createElement('div');
+                    header.className = 'heatmap-header';
+                    header.textContent = style;
+                    grid.appendChild(header);
+                });
+
+                // Data rows
+                modelsToShow.forEach(model => {
+                    const modelCell = document.createElement('div');
+                    modelCell.className = 'heatmap-model';
+                    modelCell.textContent = model.model.replace(/-/g, ' ');
+                    grid.appendChild(modelCell);
+
+                    reasoningStylesLower.forEach(style => {
+                        const key = `${dataset}_${style}`;
+                        const value = model[key];
+                        const cell = document.createElement('div');
+                        cell.className = 'heatmap-cell';
+                        cell.textContent = value.toFixed(1);
+                        cell.style.backgroundColor = getHeatmapColor(value);
+                        cell.style.color = value > 50 ? 'white' : 'black';
+                        grid.appendChild(cell);
+                    });
+                });
+
+                datasetDiv.appendChild(grid);
+                container.appendChild(datasetDiv);
+            });
+        }
+
+        function getComparisonData() {
+            const selectedDataset = document.getElementById('datasetSelect').value;
+            
+            if (selectedDataset === 'all') {
+                return rawData.map(model => {
+                    const data = { model: model.model.replace(/-/g, ' '), size: model.size };
+                    reasoningStylesLower.forEach((style, index) => {
+                        const scores = datasets.map(dataset => model[`${dataset}_${style}`]);
+                        data[reasoningStyles[index]] = scores.reduce((a, b) => a + b, 0) / scores.length;
+                    });
+                    return data;
+                });
+            } else {
+                return rawData.map(model => {
+                    const data = { model: model.model.replace(/-/g, ' '), size: model.size };
+                    reasoningStylesLower.forEach((style, index) => {
+                        data[reasoningStyles[index]] = model[`${selectedDataset}_${style}`];
+                    });
+                    return data;
+                });
+            }
+        }
+
+        function renderBarChart() {
+            const data = getComparisonData();
+            const ctx = document.getElementById('barChart');
+            
+            if (currentChart) {
+                currentChart.destroy();
+            }
+
+            const datasets = reasoningStyles.map((style, index) => ({
+                label: style,
+                data: data.map(d => d[style]),
+                backgroundColor: colors[index],
+                borderColor: colors[index],
+                borderWidth: 1
+            }));
+
+            currentChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: data.map(d => d.model),
+                    datasets: datasets
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top'
+                        },
+                        title: {
+                            display: true,
+                            text: 'Model Performance by Reasoning Style'
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: {
+                                maxRotation: 45,
+                                minRotation: 45,
+                                font: {
+                                    size: 10
+                                }
+                            }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Accuracy (%)'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderRadarCharts() {
+            const data = getComparisonData();
+            const container = document.getElementById('radarView');
+            container.innerHTML = '';
+
+            // Clear existing charts
+            radarCharts.forEach(chart => chart.destroy());
+            radarCharts = [];
+
+            data.slice(0, 12).forEach((modelData, index) => {
+                const radarItem = document.createElement('div');
+                radarItem.className = 'radar-item';
+
+                const title = document.createElement('h3');
+                title.className = 'radar-title';
+                title.textContent = `${modelData.model} (${modelData.size})`;
+                radarItem.appendChild(title);
+
+                const canvas = document.createElement('canvas');
+                canvas.className = 'radar-canvas';
+                radarItem.appendChild(canvas);
+
+                container.appendChild(radarItem);
+
+                const radarData = {
+                    labels: reasoningStyles,
+                    datasets: [{
+                        label: 'Accuracy',
+                        data: reasoningStyles.map(style => modelData[style]),
+                        backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                        borderColor: 'rgba(54, 162, 235, 1)',
+                        borderWidth: 2,
+                        pointBackgroundColor: 'rgba(54, 162, 235, 1)',
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: 'rgba(54, 162, 235, 1)'
+                    }]
+                };
+
+                const chart = new Chart(canvas, {
+                    type: 'radar',
+                    data: radarData,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            r: {
+                                beginAtZero: true,
+                                max: 100,
+                                ticks: {
+                                    font: {
+                                        size: 8
+                                    }
+                                },
+                                pointLabels: {
+                                    font: {
+                                        size: 10
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+
+                radarCharts.push(chart);
+            });
+        }
+    </script>
+</body>
+</html>

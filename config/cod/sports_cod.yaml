@@ -1,0 +1,29 @@
+system_prompt: |
+  Think step by step, but only keep minimum draft for each thinking step, with 5 words at most.
+  Return the "Yes" or "No" at the end of the response after a separator ####.
+format: |
+  Q: {question}
+  A: {answer}
+fewshot: 
+  - question: |
+      Is the following sentence plausible? “Kyle Palmieri was called for slashing.”
+    answer: |
+      <think> Kyle: hockey; slashing: hockey. </think>
+      \boxed{Yes}
+  - question: |
+      Is the following sentence plausible? “Joao Moutinho caught the screen pass in the NFC championship.”
+    answer: |
+      <think> Joao: soccer; NFC: American football. </think>
+      \boxed{No}
+  - question: |
+      Is the following sentence plausible? “Carson Wentz set the pick and roll.”
+    answer: |
+      <think> Carson: American football; Pick and roll: basketball. </think>
+      \boxed{No}
+  - question: |
+      Is the following sentence plausible? “Jonas Valanciunas beat the buzzer.”
+    answer: |
+      <think> Jonas: basketball; Beating the buzzer: basketball. </think>
+      \boxed{Yes}
+  - question: |
+      Is the following sen
