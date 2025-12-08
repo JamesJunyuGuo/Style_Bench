@@ -1,6 +1,9 @@
 # StyleBench: Evaluating Reasoning Strategies in Large Language Models
 
-How should an AI think? StyleBench is a comprehensive benchmark for systematically evaluating how different reasoning styles—like Chain-of-Thought (CoT) and Tree-of-Thought (ToT)—affect LLM performance across diverse tasks and model scales. We explore the fundamental question: **What is the optimal way for a model to structure its own reasoning?**
+How should an AI think? StyleBench is a comprehensive benchmark for systematically evaluating how different reasoning styles—like Chain-of-Thought (CoT) and Tree-of-Thought (ToT)—affect LLM performance across diverse tasks and model scales. We explore the fundamental question: **What is the optimal way for a model to structure its own reasoning?**   
+
+
+[![arXiv](https://img.shields.io/badge/arXiv-2502.12391-b31b1b.svg)](https://arxiv.org/pdf/2509.20868) 
 
 ### ⚙️ Getting Started
 
