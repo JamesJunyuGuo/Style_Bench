@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "spec_addendum": "E",
+  "source_traces": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/retained_traces.jsonl",
+  "source_signals": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1b_signals_qwen25_1p5b_math/signals_qwen25_1p5b_math.jsonl",
+  "source_lengths": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/training_length_measurements.jsonl",
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/setting_scan/base_1p5b_mean_initialized",
+  "trace_count": 6434,
+  "trace_id_sha256": "bb9dc91521748e6de0b7f11e2bd82daa49d727713deb7fcbc8ab9a2372ac1f2b",
+  "budgets": [
+    32,
+    64,
+    128
+  ],
+  "arms": [
+    "pause_uniform",
+    "pause_random",
+    "pause_nll",
+    "pause_excess",
+    "pause_depth"
+  ],
+  "allocation_rule": "floor((i+1)B/|S|)-floor(iB/|S|) over sorted selected steps",
+  "random_placement_seed": 20260802,
+  "pause_token": "<pause>",
+  "pause_weight": 1.0,
+  "max_length": 4096,
+  "truncation": "error",
+  "pad_mode": "no_padding",
+  "files": {
+    "pause_uniform": {
+      "32": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_uniform_B32.parquet",
+      "64": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_uniform_B64.parquet",
+      "128": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_uniform_B128.parquet"
+    },
+    "pause_random": {
+      "32": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_random_B32.parquet",
+      "64": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_random_B64.parquet",
+      "128": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_random_B128.parquet"
+    },
+    "pause_nll": {
+      "32": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_nll_B32.parquet",
+      "64": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_nll_B64.parquet",
+      "128": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_nll_B128.parquet"
+    },
+    "pause_excess": {
+      "32": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_excess_B32.parquet",
+      "64": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_excess_B64.parquet",
+      "128": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_excess_B128.parquet"
+    },
+    "pause_depth": {
+      "32": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_depth_B32.parquet",
+      "64": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_depth_B64.parquet",
+      "128": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_depth_B128.parquet"
+    }
+  },
+  "maximum_sequence_length": {
+    "pause_uniform": {
+      "32": 2356,
+      "64": 2388,
+      "128": 2452
+    },
+    "pause_random": {
+      "32": 2356,
+      "64": 2388,
+      "128": 2452
+    },
+    "pause_nll": {
+      "32": 2356,
+      "64": 2388,
+      "128": 2452
+    },
+    "pause_excess": {
+      "32": 2356,
+      "64": 2388,
+      "128": 2452
+    },
+    "pause_depth": {
+      "32": 2356,
+      "64": 2388,
+      "128": 2452
+    }
+  }
+}

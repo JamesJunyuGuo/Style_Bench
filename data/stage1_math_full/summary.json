@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-08-02T23:37:30.773111+00:00",
+  "finished_at_utc": "2026-08-03T01:48:49.514893+00:00",
+  "dataset": "DigitalLearningGmbH/MATH-lighteval",
+  "train_parquet": "/anvil/scratch/x-jguo7/cache/huggingface/hub/datasets--DigitalLearningGmbH--MATH-lighteval/blobs/eca6e667f4305dd5e5ba09b4fd55e7f3174a0fbe361cdfd4c44758b593a76933",
+  "teacher_model": "qwen/qwen-2.5-72b-instruct",
+  "student_tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+  "num_shards": 25,
+  "attempted_problems": 7500,
+  "retained_problems": 6434,
+  "failed_problems": 1066,
+  "retention_rate": 0.8578666666666667,
+  "first_attempt_correct": 5843,
+  "first_attempt_accuracy": 0.7790666666666667,
+  "retention_by_level": {
+    "Level 1": {
+      "attempted": 564,
+      "retained": 558,
+      "retention_rate": 0.9893617021276596,
+      "first_attempt_correct": 556,
+      "first_attempt_accuracy": 0.9858156028368794
+    },
+    "Level 2": {
+      "attempted": 1348,
+      "retained": 1314,
+      "retention_rate": 0.9747774480712166,
+      "first_attempt_correct": 1269,
+      "first_attempt_accuracy": 0.9413946587537092
+    },
+    "Level 3": {
+      "attempted": 1592,
+      "retained": 1499,
+      "retention_rate": 0.9415829145728644,
+      "first_attempt_correct": 1424,
+      "first_attempt_accuracy": 0.8944723618090452
+    },
+    "Level 4": {
+      "attempted": 1690,
+      "retained": 1505,
+      "retention_rate": 0.8905325443786982,
+      "first_attempt_correct": 1368,
+      "first_attempt_accuracy": 0.8094674556213017
+    },
+    "Level 5": {
+      "attempted": 2304,
+      "retained": 1556,
+      "retention_rate": 0.6753472222222222,
+      "first_attempt_correct": 1224,
+      "first_attempt_accuracy": 0.53125
+    },
+    "Level ?": {
+      "attempted": 2,
+      "retained": 2,
+      "retention_rate": 1.0,
+      "first_attempt_correct": 2,
+      "first_attempt_accuracy": 1.0
+    }
+  },
+  "total_api_attempts": 11754,
+  "api_error_attempts": 0,
+  "grade_timeout_attempts": 0,
+  "grader_startup_timeouts_archived_and_excluded": 166,
+  "grader_startup_timeout_archive": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/transient_grade_timeouts.jsonl",
+  "transport_errors_archived_and_excluded": 69,
+  "transport_error_archive": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/transient_transport_errors.jsonl",
+  "retry_count_distribution": {
+    "count": 6434,
+    "min": 0,
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 1.0,
+    "p99": 3.0,
+    "max": 3
+  },
+  "step_count_distribution": {
+    "count": 6434,
+    "min": 3,
+    "p50": 18.0,
+    "p90": 32.0,
+    "p95": 38.0,
+    "p99": 47.0,
+    "max": 68
+  },
+  "sft_standard_token_length_distribution": {
+    "count": 6434,
+    "min": 92,
+    "p50": 513.5,
+    "p90": 969.0,
+    "p95": 1066.0,
+    "p99": 1183.0,
+    "max": 2324
+  },
+  "intermediates_removed": true
+}

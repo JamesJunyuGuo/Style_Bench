@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03474",
+  "source_index": 3474,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:53.250683+00:00",
+  "response_id": "gen-1785629142-yh2S9oRFzqHCxYhlA3TB",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629142,
+  "finish_reason": "stop",
+  "trace_text": "Heather wants to earn $10 in one hour.\n\nFirst, convert $10 to cents:\n10 dollars = 10 * 100 cents = 1000 cents\n\nNext, determine how many weeds she needs to pick to earn 1000 cents:\nNumber of weeds = 1000 cents / 5 cents per weed = 200 weeds\n\nNow, calculate the total number of seconds in one hour:\n60 minutes/hour * 60 seconds/minute = 3600 seconds/hour\n\nFinally, determine the average time she can take to pick one weed:\nTime per weed = 3600 seconds / 200 weeds = 18 seconds/weed\n\nFinal answer: 18.",
+  "usage": {
+    "prompt_tokens": 103,
+    "completion_tokens": 163,
+    "total_tokens": 266
+  },
+  "extracted_answer_text": "18.",
+  "extracted_answer": "18",
+  "gold_answer": "18",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

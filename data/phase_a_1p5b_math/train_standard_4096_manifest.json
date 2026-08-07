@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "purpose": "Phase-A 1.5B/MATH 4096-token standard reference",
+  "traces_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/retained_traces.jsonl",
+  "train_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/train_standard_4096.parquet",
+  "retained_trace_count_before_length_filter": 6434,
+  "train_count": 6434,
+  "max_length": 4096,
+  "overlength_excluded_count": 0,
+  "overlength_excluded": [],
+  "train_problem_id_sha256": "bb9dc91521748e6de0b7f11e2bd82daa49d727713deb7fcbc8ab9a2372ac1f2b",
+  "train_level_counts": {
+    "Level 1": 558,
+    "Level 2": 1314,
+    "Level 3": 1499,
+    "Level 4": 1505,
+    "Level 5": 1556,
+    "Level ?": 2
+  }
+}

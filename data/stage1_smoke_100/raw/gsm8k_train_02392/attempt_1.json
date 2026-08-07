@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02392",
+  "source_index": 2392,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:28.171940+00:00",
+  "response_id": "gen-1785629109-N6AOhyGWfQLGaLDtN6DT",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629109,
+  "finish_reason": "stop",
+  "trace_text": "First, calculate the selling price of one computer.\nSelling price = Cost of components * 1.4 = $800 * 1.4 = $1120\n\nNext, calculate the total revenue from selling 60 computers.\nTotal revenue = Selling price per computer * Number of computers = $1120 * 60 = $67200\n\nNow, calculate the total cost of the components for 60 computers.\nTotal cost of components = Cost per computer * Number of computers = $800 * 60 = $48000\n\nNext, calculate the total monthly expenses.\nTotal monthly expenses = Rent + Non-rent extra expenses = $5000 + $3000 = $8000\n\nThen, calculate the total costs including the components.\nTotal costs = Total cost of components + Total monthly expenses = $48000 + $8000 = $56000\n\nFinally, calculate the profit.\nProfit = Total revenue - Total costs = $67200 - $56000 = $11200\n\nFinal answer: 11200",
+  "usage": {
+    "prompt_tokens": 148,
+    "completion_tokens": 249,
+    "total_tokens": 397
+  },
+  "extracted_answer_text": "11200",
+  "extracted_answer": "11200",
+  "gold_answer": "11200",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

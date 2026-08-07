@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05247",
+  "source_index": 5247,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:36.863275+00:00",
+  "response_id": "gen-1785629240-qwg5XBbZKzQzgtEizQQ4",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629240,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to calculate how much Juanita spends on newspapers each day of the week.\nFrom Monday to Saturday, Juanita spends $0.50 per day. So for 6 days, she spends 6 * $0.50 = $3.00.\nOn Sunday, Juanita spends $2.00.\n\nNext, we calculate her total weekly expenditure on newspapers.\nTotal weekly cost = $3.00 (Monday to Saturday) + $2.00 (Sunday) = $5.00.\n\nNow, we calculate her annual expenditure on newspapers.\nThere are 52 weeks in a year, so Juanita's annual cost is 52 * $5.00 = $260.00.\n\nGrant spends $200.00 a year on newspapers.\n\nTo find out how much more Juanita spends than Grant, we subtract Grant's annual cost from Juanita's annual cost.\n$260.00 - $200.00 = $60.00.\n\nFinal answer: 60.00.",
+  "usage": {
+    "prompt_tokens": 123,
+    "completion_tokens": 228,
+    "total_tokens": 351
+  },
+  "extracted_answer_text": "60.00.",
+  "extracted_answer": "60.00",
+  "gold_answer": "60",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

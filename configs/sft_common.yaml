@@ -1,0 +1,6 @@
+# Canonical SFT data settings shared by every arm.
+# Arm launchers must merge this mapping and must not override these fields.
+data:
+  pad_mode: no_padding
+  max_length: 4096
+  truncation: error

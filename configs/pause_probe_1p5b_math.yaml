@@ -1,0 +1,23 @@
+# Addendum-C emission-only calibration; accuracy is not used.
+student: Qwen/Qwen2.5-1.5B-Instruct
+domain: MATH full difficulty retained teacher traces
+data_split_seed: 20260802
+train_examples: 256
+eval_examples: 64
+training_k: 8
+pause_token_weights: [0.01, 0.05, 0.2, 0.5, 1.0]
+training_seeds: [20260802, 20260803, 20260804]
+full_finetuning: true
+optimizer: AdamW
+learning_rate: 2.0e-6
+lr_scheduler: constant
+warmup_ratio: 0.0
+global_batch_size: 16
+micro_batch_size_per_gpu: 2
+optimizer_steps: 100
+max_length: 4096
+truncation: error
+pad_mode: no_padding
+generation: greedy
+max_new_tokens: 4096
+consecutive_pause_cap: 32

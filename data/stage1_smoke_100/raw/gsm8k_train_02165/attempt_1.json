@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02165",
+  "source_index": 2165,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:14.392957+00:00",
+  "response_id": "gen-1785629105-DU3IMw3te28AKh5bYFfA",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629105,
+  "finish_reason": "stop",
+  "trace_text": "Elliot’s book has a total of 381 pages.\nHe has already read 149 pages.\nThe number of pages left to read after what he has already read is 381 - 149 = 232 pages.\nIf Elliot reads 20 pages a day for a week, he will read 20 * 7 = 140 pages in a week.\nThe number of pages left to read after a week of reading 20 pages a day is 232 - 140 = 92 pages.\nFinal answer: 92.",
+  "usage": {
+    "prompt_tokens": 102,
+    "completion_tokens": 127,
+    "total_tokens": 229
+  },
+  "extracted_answer_text": "92.",
+  "extracted_answer": "92",
+  "gold_answer": "92",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

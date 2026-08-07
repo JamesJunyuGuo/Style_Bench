@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02535",
+  "source_index": 2535,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:24.597359+00:00",
+  "response_id": "gen-1785629117-VazzaDMa6ZWUVkMmSyF8",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629117,
+  "finish_reason": "stop",
+  "trace_text": "Jamie earns $10 per hour.\nJamie delivers flyers for 3 hours each time.\nJamie delivers flyers 2 days each week.\nSo, each week Jamie works 3 hours/time * 2 times/week = 6 hours/week.\nJamie earns $10/hour * 6 hours/week = $60 per week.\nJamie works for 6 weeks, so she earns $60/week * 6 weeks = $360.\nFinal answer: 360.",
+  "usage": {
+    "prompt_tokens": 103,
+    "completion_tokens": 103,
+    "total_tokens": 206
+  },
+  "extracted_answer_text": "360.",
+  "extracted_answer": "360",
+  "gold_answer": "360",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

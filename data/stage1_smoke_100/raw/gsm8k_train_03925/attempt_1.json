@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03925",
+  "source_index": 3925,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:16.952517+00:00",
+  "response_id": "gen-1785629170-hTSAlgCUmh4RLLRGSFuF",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629170,
+  "finish_reason": "stop",
+  "trace_text": "Jenny initially has 20 hours to work on her project.\nShe spends 10 hours doing research.\nShe spends 2 hours writing a proposal.\nThe total time spent so far is 10 hours + 2 hours = 12 hours.\nTo find out how many hours she has left, we subtract the time spent from the total time available: 20 hours - 12 hours = 8 hours.\nFinal answer: 8.",
+  "usage": {
+    "prompt_tokens": 109,
+    "completion_tokens": 94,
+    "total_tokens": 203
+  },
+  "extracted_answer_text": "8.",
+  "extracted_answer": "8",
+  "gold_answer": "8",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

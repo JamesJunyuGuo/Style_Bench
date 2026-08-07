@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05084",
+  "source_index": 5084,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:11.249603+00:00",
+  "response_id": "gen-1785629216-LttciFQNPsCmpsg5buDZ",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629216,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to determine the amount of money Haji's mother makes on a good week.\nSince a tough week's sales are half of a good week's sales, a good week's sales are double that of a tough week.\nA tough week's sales are $800, so a good week's sales are 2 * $800 = $1600.\nNext, we calculate the total sales for 5 good weeks.\n5 good weeks * $1600 per good week = $8000.\nThen, we calculate the total sales for 3 tough weeks.\n3 tough weeks * $800 per tough week = $2400.\nNow, we add the sales from the good weeks and the tough weeks to get the total amount of money made.\n$8000 (good weeks) + $2400 (tough weeks) = $10400.\nFinal answer: 10400.",
+  "usage": {
+    "prompt_tokens": 106,
+    "completion_tokens": 204,
+    "total_tokens": 310
+  },
+  "extracted_answer_text": "10400.",
+  "extracted_answer": "10400",
+  "gold_answer": "10400",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

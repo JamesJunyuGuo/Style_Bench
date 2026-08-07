@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01901",
+  "source_index": 1901,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:55.799565+00:00",
+  "response_id": "gen-1785629084-D9COzhEEHjB9XqOCag4d",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629084,
+  "finish_reason": "stop",
+  "trace_text": "Roger and his friend drove 1/4 of the total distance, which is 200 miles.\n1/4 of 200 miles is 50 miles.\nThey drove this distance in 1 hour.\nTherefore, their speed was 50 miles per hour.\nThe remaining distance to be driven is 200 miles - 50 miles = 150 miles.\nAt a speed of 50 miles per hour, the time to cover 150 miles is 150 miles / 50 miles per hour = 3 hours.\nThey also took 1 hour for lunch.\nSo, the total time spent driving and for lunch is 1 hour (first part of the drive) + 1 hour (lunch) + 3 hours (second part of the drive) = 5 hours.\nFinal answer: 5.",
+  "usage": {
+    "prompt_tokens": 136,
+    "completion_tokens": 180,
+    "total_tokens": 316
+  },
+  "extracted_answer_text": "5.",
+  "extracted_answer": "5",
+  "gold_answer": "5",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

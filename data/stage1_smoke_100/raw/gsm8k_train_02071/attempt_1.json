@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02071",
+  "source_index": 2071,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:05.223873+00:00",
+  "response_id": "gen-1785629094-f3eRhUYV8HbhPF2YGHyN",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629094,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to determine how many seconds are in one minute.\nOne minute is 60 seconds.\n\nJackie takes two 8-second breaks, so we calculate the total break time:\n2 breaks * 8 seconds/break = 16 seconds\n\nWe subtract the break time from the total time to find the time available for push-ups:\n60 seconds - 16 seconds = 44 seconds\n\nNext, we determine the rate at which Jackie does push-ups:\n5 push-ups in 10 seconds means she does 5/10 = 0.5 push-ups per second.\n\nWe multiply the rate of push-ups by the available time to find the total number of push-ups:\n0.5 push-ups/second * 44 seconds = 22 push-ups\n\nFinal answer: 22.",
+  "usage": {
+    "prompt_tokens": 88,
+    "completion_tokens": 170,
+    "total_tokens": 258
+  },
+  "extracted_answer_text": "22.",
+  "extracted_answer": "22",
+  "gold_answer": "22",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

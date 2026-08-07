@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_04743",
+  "source_index": 4743,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:56.211236+00:00",
+  "response_id": "gen-1785629208-c6GTcp6WZPvKJMyWQxJd",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629208,
+  "finish_reason": "stop",
+  "trace_text": "A motorcycle typically has 2 tires.\nA car typically has 4 tires.\nMike changed all the tires on 12 motorcycles.\nThe number of tires changed on motorcycles is 12 motorcycles * 2 tires/motorcycle = 24 tires.\nMike also changed all the tires on 10 cars.\nThe number of tires changed on cars is 10 cars * 4 tires/car = 40 tires.\nThe total number of tires changed is 24 tires (from motorcycles) + 40 tires (from cars) = 64 tires.\nFinal answer: 64.",
+  "usage": {
+    "prompt_tokens": 91,
+    "completion_tokens": 124,
+    "total_tokens": 215
+  },
+  "extracted_answer_text": "64.",
+  "extracted_answer": "64",
+  "gold_answer": "64",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

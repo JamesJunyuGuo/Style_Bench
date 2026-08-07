@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "phase_a_started": false,
+  "reference_only": true,
+  "cell": {
+    "cell": "qwen25_1p5b_math500",
+    "benchmark": "MATH-500 full difficulty",
+    "teacher_retention": 0.8578666666666667,
+    "teacher_first_attempt_accuracy": 0.7790666666666667,
+    "base": {
+      "problem_count": 500,
+      "sample_count": 7500,
+      "samples_per_problem": 15,
+      "accuracy": 0.43853333333333333,
+      "unparseable_rate": 0.0,
+      "outcome_counts": {
+        "correct": 3289,
+        "wrong": 4202,
+        "truncated": 9
+      },
+      "all_samples_correct_problem_count": 53,
+      "all_samples_correct_problem_fraction": 0.106,
+      "generation_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/base/seed_20260802/generations.jsonl",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/base/seed_20260803/generations.jsonl",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/base/seed_20260804/generations.jsonl"
+      ]
+    },
+    "standard": {
+      "problem_count": 500,
+      "sample_count": 7500,
+      "samples_per_problem": 15,
+      "accuracy": 0.48973333333333335,
+      "unparseable_rate": 0.0,
+      "outcome_counts": {
+        "correct": 3673,
+        "wrong": 3814,
+        "truncated": 13
+      },
+      "all_samples_correct_problem_count": 87,
+      "all_samples_correct_problem_fraction": 0.174,
+      "generation_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/standard/seed_20260802/generations.jsonl",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/standard/seed_20260803/generations.jsonl",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/standard/seed_20260804/generations.jsonl"
+      ]
+    },
+    "standard_minus_base": {
+      "point_difference": 0.0512,
+      "ci95_low": 0.038266666666666664,
+      "ci95_high": 0.06506666666666666,
+      "bootstrap_seed": 20260802,
+      "bootstrap_replicates": 10000
+    },
+    "teacher_minus_base": 0.41933333333333334,
+    "criteria": {
+      "1_teacher_retention_ge_70pct": {
+        "value": 0.8578666666666667,
+        "threshold": ">= 0.70",
+        "passed": true,
+        "advisory": false,
+        "binding": true
+      },
+      "2_base_accuracy_25_to_60pct": {
+        "value": 0.43853333333333333,
+        "threshold": "0.25 <= value <= 0.60",
+        "passed": true,
+        "advisory": true,
+        "binding": false
+      },
+      "3_teacher_minus_student_ge_25pp": {
+        "value": 0.41933333333333334,
+        "threshold": ">= 0.25",
+        "passed": true,
+        "definition": "teacher retention minus pooled base sample accuracy",
+        "advisory": false,
+        "binding": true
+      },
+      "4_base_unparseable_lt_5pct": {
+        "value": 0.0,
+        "threshold": "< 0.05",
+        "passed": true,
+        "advisory": false,
+        "binding": true
+      },
+      "5_standard_minus_base_ci_strictly_positive": {
+        "value": 0.0512,
+        "ci95_low": 0.038266666666666664,
+        "ci95_high": 0.06506666666666666,
+        "threshold": "paired problem-bootstrap ci95_low > 0",
+        "passed": true,
+        "advisory": false,
+        "binding": true
+      },
+      "6_base_all_samples_solved_lt_50pct": {
+        "value": 0.106,
+        "threshold": "< 0.50",
+        "passed": true,
+        "count": 53,
+        "denominator": 500,
+        "advisory": false,
+        "binding": true
+      }
+    },
+    "binding_criteria": [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "eligible": true
+  },
+  "truncation": {
+    "schema_version": 1,
+    "shared_max_new_tokens": 4096,
+    "threshold": 0.02,
+    "threshold_is_strict": true,
+    "summary_count": 6,
+    "arms": [
+      {
+        "cell": "qwen25_1p5b_math500",
+        "arm": "base",
+        "pooled_truncated_count": 9,
+        "pooled_sample_count": 7500,
+        "pooled_truncation_rate": 0.0012,
+        "seed_truncation_rates": {
+          "20260802": 0.0012,
+          "20260803": 0.0012,
+          "20260804": 0.0012
+        },
+        "threshold": 0.02,
+        "comparison": "strictly less than",
+        "passed": true
+      },
+      {
+        "cell": "qwen25_1p5b_math500",
+        "arm": "standard",
+        "pooled_truncated_count": 13,
+        "pooled_sample_count": 7500,
+        "pooled_truncation_rate": 0.0017333333333333333,
+        "seed_truncation_rates": {
+          "20260802": 0.0008,
+          "20260803": 0.002,
+          "20260804": 0.0024
+        },
+        "threshold": 0.02,
+        "comparison": "strictly less than",
+        "passed": true
+      }
+    ],
+    "all_arms_below_2pct": true
+  },
+  "max_generated_tokens": {
+    "base": 4096,
+    "standard": 4096
+  },
+  "training_manifest": {
+    "schema_version": 1,
+    "purpose": "Phase-A 1.5B/MATH 4096-token standard reference",
+    "traces_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/retained_traces.jsonl",
+    "train_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/train_standard_4096.parquet",
+    "retained_trace_count_before_length_filter": 6434,
+    "train_count": 6434,
+    "max_length": 4096,
+    "overlength_excluded_count": 0,
+    "overlength_excluded": [],
+    "train_problem_id_sha256": "bb9dc91521748e6de0b7f11e2bd82daa49d727713deb7fcbc8ab9a2372ac1f2b",
+    "train_level_counts": {
+      "Level 1": 558,
+      "Level 2": 1314,
+      "Level 3": 1499,
+      "Level 4": 1505,
+      "Level 5": 1556,
+      "Level ?": 2
+    }
+  },
+  "consolidation": {
+    "output": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/all_generations.jsonl",
+    "input_file_count": 6,
+    "row_count": 15000,
+    "sha256": "55637911088aae4306ed648a976d8aeb9025e9fcdbf4fc6b1b14a38427979ff5",
+    "pruned_input_files": true
+  },
+  "summary_files": [
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/base/seed_20260802/summary.json",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/base/seed_20260803/summary.json",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/base/seed_20260804/summary.json",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/standard/seed_20260802/summary.json",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/standard/seed_20260803/summary.json",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reference_mt4096/qwen25_1p5b_math500/standard/seed_20260804/summary.json"
+  ]
+}

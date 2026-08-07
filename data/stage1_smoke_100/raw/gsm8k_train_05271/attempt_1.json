@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05271",
+  "source_index": 5271,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:32.860661+00:00",
+  "response_id": "gen-1785629246-Y5wqocIXaDz04j3bMfli",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629246,
+  "finish_reason": "stop",
+  "trace_text": "The duck takes 40 days to fly to the south during winter.\nIt takes twice as much time to fly to the north during summer, which is 2 * 40 = 80 days.\nThe duck takes 60 days to travel to the East during spring.\nTo find the total number of days the duck is flying during these seasons, we add the days for each direction: 40 + 80 + 60 = 180 days.\nFinal answer: 180.",
+  "usage": {
+    "prompt_tokens": 107,
+    "completion_tokens": 107,
+    "total_tokens": 214
+  },
+  "extracted_answer_text": "180.",
+  "extracted_answer": "180",
+  "gold_answer": "180",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

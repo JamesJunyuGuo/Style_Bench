@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06556",
+  "source_index": 6556,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:09:10.236705+00:00",
+  "response_id": "gen-1785629340-TznWeay6CsrfqNUg4JvI",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629340,
+  "finish_reason": "stop",
+  "trace_text": "Danielle starts with $10 for supplies.\nShe buys one set of molds for $3.\nShe buys a pack of 100 popsicle sticks for $1.\nThe total cost for molds and popsicle sticks is $3 + $1 = $4.\nShe has $10 - $4 = $6 left to spend on juice.\nEach bottle of juice costs $2 and makes 20 popsicles.\nWith $6, she can buy $6 / $2 = 3 bottles of juice.\nThree bottles of juice will make 3 * 20 = 60 popsicles.\nSince she has 100 popsicle sticks and will use 60 for the popsicles, she will be left with 100 - 60 = 40 popsicle sticks.\nFinal answer: 40.",
+  "usage": {
+    "prompt_tokens": 145,
+    "completion_tokens": 174,
+    "total_tokens": 319
+  },
+  "extracted_answer_text": "40.",
+  "extracted_answer": "40",
+  "gold_answer": "40",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02716",
+  "source_index": 2716,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:33.122754+00:00",
+  "response_id": "gen-1785629123-uLXKxglOPIQFOKa2og8z",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629123,
+  "finish_reason": "stop",
+  "trace_text": "Drew's age in five years will be his current age plus 5.\nDrew's current age is 12.\nSo, Drew will be 12 + 5 = 17 years old in five years.\nIn five years, Sam will be 3 times as old as Drew.\nThus, Sam's age in five years will be 3 * 17 = 51 years.\nTo find Sam's current age, we subtract 5 years from his age in five years.\nTherefore, Sam is currently 51 - 5 = 46 years old.\nFinal answer: 46.",
+  "usage": {
+    "prompt_tokens": 84,
+    "completion_tokens": 128,
+    "total_tokens": 212
+  },
+  "extracted_answer_text": "46.",
+  "extracted_answer": "46",
+  "gold_answer": "46",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

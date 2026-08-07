@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06107",
+  "source_index": 6107,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:08:20.023442+00:00",
+  "response_id": "gen-1785629288-QYdPIsvrJELDbIByjrRE",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629288,
+  "finish_reason": "stop",
+  "trace_text": "First, calculate the total bushels consumed by the cows and sheep. \n\nEach cow and sheep together eat 2 bushels a day.\n\nDany has 4 cows + 3 sheep = 7 animals.\n\nSo, 7 animals * 2 bushels/animal = 14 bushels.\n\nNext, calculate the total bushels consumed by the chickens.\n\nEach chicken eats 3 bushels a day.\n\nDany has 7 chickens.\n\nSo, 7 chickens * 3 bushels/chicken = 21 bushels.\n\nNow, add the bushels consumed by the cows and sheep to the bushels consumed by the chickens.\n\n14 bushels (cows and sheep) + 21 bushels (chickens) = 35 bushels.\n\nFinal answer: 35.",
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 166,
+    "total_tokens": 278
+  },
+  "extracted_answer_text": "35.",
+  "extracted_answer": "35",
+  "gold_answer": "35",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

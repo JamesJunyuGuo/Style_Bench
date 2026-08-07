@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02260",
+  "source_index": 2260,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:17.026938+00:00",
+  "response_id": "gen-1785629108-rcwLiINxkmdWJ2J10Yy2",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629108,
+  "finish_reason": "stop",
+  "trace_text": "Let the number of blind students be \\( b \\).\n\nSince the deaf-student population is 3 times the blind-student population, the number of deaf students is \\( 3b \\).\n\nThe total number of students is the sum of the blind students and the deaf students:\n\\[ b + 3b = 180 \\]\n\nCombine like terms:\n\\[ 4b = 180 \\]\n\nTo find \\( b \\), divide both sides of the equation by 4:\n\\[ b = \\frac{180}{4} \\]\n\nSimplify the division:\n\\[ b = 45 \\]\n\nFinal answer: 45.",
+  "usage": {
+    "prompt_tokens": 91,
+    "completion_tokens": 134,
+    "total_tokens": 225
+  },
+  "extracted_answer_text": "45.",
+  "extracted_answer": "45",
+  "gold_answer": "45",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

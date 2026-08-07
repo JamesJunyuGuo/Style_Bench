@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/setting_scan/base_0p5b_mean_initialized",
+  "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/test_gsm8k_400.jsonl",
+  "cell": "qwen25_0p5b_gsm8k",
+  "arm": "base",
+  "benchmark": "gsm8k",
+  "run_seed": 20260804,
+  "problem_count": 400,
+  "samples_per_problem": 5,
+  "sample_count": 2000,
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "max_new_tokens": 2048,
+  "max_consecutive_pause": 32,
+  "outcome_counts": {
+    "correct": 863,
+    "wrong": 1124,
+    "unparseable": 0,
+    "truncated": 13
+  },
+  "accuracy": 0.4315,
+  "unparseable_rate": 0.0,
+  "cap_activated_samples": 0,
+  "pause_emission_rate": 0.0,
+  "mean_pause_count": 0.0,
+  "by_level": {},
+  "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/setting_scan_0p5b/qwen25_0p5b_gsm8k/base/seed_20260804/generations.jsonl"
+}

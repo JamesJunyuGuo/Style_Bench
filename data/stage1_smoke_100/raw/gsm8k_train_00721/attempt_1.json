@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00721",
+  "source_index": 721,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:15.749765+00:00",
+  "response_id": "gen-1785629044-ZaEGPP337PlBOD4UipvW",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629044,
+  "finish_reason": "stop",
+  "trace_text": "The price of a smartphone is $300.\nA personal computer costs $500 more than a smartphone.\nTherefore, the price of a personal computer is $300 + $500 = $800.\nAn advanced tablet costs the sum of the prices of a smartphone and a personal computer.\nTherefore, the price of an advanced tablet is $300 + $800 = $1100.\nTo find the total cost of buying one of each product, we add the prices together: $300 + $800 + $1100 = $2200.\nFinal answer: 2200.",
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 139,
+    "total_tokens": 251
+  },
+  "extracted_answer_text": "2200.",
+  "extracted_answer": "2200",
+  "gold_answer": "2200",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

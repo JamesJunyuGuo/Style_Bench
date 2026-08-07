@@ -1,0 +1,16 @@
+{
+  "input_problem_count": 2941,
+  "successful_problem_count": 2941,
+  "failed_problem_count": 0,
+  "signal_schema_version": 1,
+  "student_model": "checkpoints/pause_probe/base_mean_initialized",
+  "student_model_snapshot_revision": "e357e6ab869d3aa73395618d192800ec1724a14af6d6ae672b0f2a299ec4bd32",
+  "reference_model": "Qwen/Qwen2.5-14B-Instruct",
+  "reference_model_snapshot_revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "max_length": 2048,
+  "excess_nll_definition": "step_nll_3b - step_nll_14b",
+  "selection_rule": "max(1, ceil(0.25 * n_steps))",
+  "minimum_selected_steps": 1,
+  "overlapping_source_span_rows": 0,
+  "overlapping_source_span_token_total": 0
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05756",
+  "source_index": 5756,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:44.765664+00:00",
+  "response_id": "gen-1785629256-RJ5Z00S7yyR8kfsDdcyf",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629256,
+  "finish_reason": "stop",
+  "trace_text": "Nathan wrote 25 letters in one hour.\nJacob can write twice as fast as Nathan, so Jacob can write 2 * 25 = 50 letters in one hour.\nTogether, in one hour, they can write 25 (Nathan) + 50 (Jacob) = 75 letters.\nIn 10 hours, they can write 75 letters/hour * 10 hours = 750 letters.\nFinal answer: 750.",
+  "usage": {
+    "prompt_tokens": 88,
+    "completion_tokens": 103,
+    "total_tokens": 191
+  },
+  "extracted_answer_text": "750.",
+  "extracted_answer": "750",
+  "gold_answer": "750",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

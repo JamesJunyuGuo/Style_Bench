@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_04740",
+  "source_index": 4740,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:48.594607+00:00",
+  "response_id": "gen-1785629198-IC5AFSYKgG8aQP6H7LBn",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629198,
+  "finish_reason": "stop",
+  "trace_text": "First, calculate the total number of muffins made by the boys.\nEach boy makes 12 muffins, and there are 3 boys.\n12 muffins/boy * 3 boys = 36 muffins\n\nNext, calculate the total number of muffins made by the girls.\nEach girl makes 20 muffins, and there are 2 girls.\n20 muffins/girl * 2 girls = 40 muffins\n\nNow, add the total muffins made by the boys and the girls to find the overall total.\n36 muffins + 40 muffins = 76 muffins\n\nFinal answer: 76.",
+  "usage": {
+    "prompt_tokens": 95,
+    "completion_tokens": 138,
+    "total_tokens": 233
+  },
+  "extracted_answer_text": "76.",
+  "extracted_answer": "76",
+  "gold_answer": "76",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

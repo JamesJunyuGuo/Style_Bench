@@ -1,0 +1,2137 @@
+{
+  "schema_version": 1,
+  "scoring_audit": {
+    "model_identity": {
+      "student": "Qwen/Qwen2.5-1.5B-Instruct plus one mean-initialized <pause> token",
+      "student_resolved_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/setting_scan/base_1p5b_mean_initialized",
+      "reference": "Qwen/Qwen2.5-14B-Instruct",
+      "reference_resolved_path": "/anvil/scratch/x-jguo7/cache/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/snapshots/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+    },
+    "construction": {
+      "messages": "same two messages: user question, assistant retained teacher trace",
+      "explicit_system_message": null,
+      "implicit_system_prompt": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.",
+      "add_generation_prompt": false,
+      "add_special_tokens": false,
+      "scored_tokens": "same assistant trace tokens overlapping each merged step_char_span; causal prediction uses position-1"
+    },
+    "global_pattern": {
+      "step_count": 129218,
+      "pearson_3b_14b": 0.9193907629781938,
+      "spearman_3b_14b": 0.9323943358813312,
+      "nonfinal_pearson_3b_14b": 0.8554117454515112,
+      "nonfinal_spearman_3b_14b": 0.9250666903830194,
+      "within_trace_spearman": {
+        "count": 6434,
+        "min": 0.24999999999999997,
+        "mean": 0.9062017977350529,
+        "p10": 0.8252173913043478,
+        "p25": 0.8811188811188811,
+        "p50": 0.9230769230769231,
+        "p75": 0.9511563367252542,
+        "p90": 0.9705882352941176,
+        "max": 1.0
+      },
+      "top_quarter_overlap_fraction": {
+        "count": 6434,
+        "min": 0.0,
+        "mean": 0.8106010106835329,
+        "p10": 0.625,
+        "p25": 0.7142857142857143,
+        "p50": 0.8,
+        "p75": 1.0,
+        "p90": 1.0,
+        "max": 1.0
+      },
+      "reference_minus_student_offset_mean": -0.006589156568475956,
+      "reference_minus_student_centered_std": 0.17464798475477097,
+      "final_step_mean_nll_3b": 1.0102093642737375,
+      "final_step_mean_nll_14b": 1.305602017763043,
+      "final_step_mean_excess_nll": -0.2953926534893064,
+      "nonfinal_step_mean_nll_3b": 0.17335348345174678,
+      "nonfinal_step_mean_nll_14b": 0.15094018883668708,
+      "nonfinal_step_mean_excess_nll": 0.02241329461505994
+    },
+    "full_input_diff": {
+      "problem_id": "math_train_02766",
+      "student_rendered_input": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCompute $\\cos 90^\\circ$.<|im_end|>\n<|im_start|>assistant\nTo find the value of \\(\\cos 90^\\circ\\), we can use the unit circle, which is a circle with a radius of 1 centered at the origin of the coordinate plane.\n\n1. On the unit circle, an angle of \\(90^\\circ\\) corresponds to the point where the terminal side of the angle intersects the circle.\n2. The coordinates of this point are \\((0, 1)\\).\n3. The cosine of an angle in the unit circle is the x-coordinate of the corresponding point.\n4. Therefore, \\(\\cos 90^\\circ\\) is the x-coordinate of the point \\((0, 1)\\).\n\nThus, \\(\\cos 90^\\circ = 0\\).\n\nFinal answer: \\boxed{0}<|im_end|>\n",
+      "reference_rendered_input": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCompute $\\cos 90^\\circ$.<|im_end|>\n<|im_start|>assistant\nTo find the value of \\(\\cos 90^\\circ\\), we can use the unit circle, which is a circle with a radius of 1 centered at the origin of the coordinate plane.\n\n1. On the unit circle, an angle of \\(90^\\circ\\) corresponds to the point where the terminal side of the angle intersects the circle.\n2. The coordinates of this point are \\((0, 1)\\).\n3. The cosine of an angle in the unit circle is the x-coordinate of the corresponding point.\n4. Therefore, \\(\\cos 90^\\circ\\) is the x-coordinate of the point \\((0, 1)\\).\n\nThus, \\(\\cos 90^\\circ = 0\\).\n\nFinal answer: \\boxed{0}<|im_end|>\n",
+      "rendered_text_identical": true,
+      "input_ids_identical": true,
+      "offset_mapping_identical": true,
+      "text_unified_diff": "",
+      "token_unified_diff": "",
+      "input_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        46254,
+        57960,
+        9407,
+        220,
+        24,
+        15,
+        24884,
+        43298,
+        12947,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        1249,
+        1477,
+        279,
+        897,
+        315,
+        1124,
+        11520,
+        9407,
+        220,
+        24,
+        15,
+        24884,
+        43298,
+        59,
+        701,
+        582,
+        646,
+        990,
+        279,
+        4982,
+        12671,
+        11,
+        892,
+        374,
+        264,
+        12671,
+        448,
+        264,
+        10578,
+        315,
+        220,
+        16,
+        30188,
+        518,
+        279,
+        6238,
+        315,
+        279,
+        16184,
+        11031,
+        382,
+        16,
+        13,
+        1913,
+        279,
+        4982,
+        12671,
+        11,
+        458,
+        9210,
+        315,
+        17767,
+        24,
+        15,
+        24884,
+        43298,
+        57758,
+        33210,
+        311,
+        279,
+        1459,
+        1380,
+        279,
+        15022,
+        3108,
+        315,
+        279,
+        9210,
+        88184,
+        279,
+        12671,
+        624,
+        17,
+        13,
+        576,
+        13934,
+        315,
+        419,
+        1459,
+        525,
+        1124,
+        1188,
+        15,
+        11,
+        220,
+        16,
+        10699,
+        4292,
+        18,
+        13,
+        576,
+        75259,
+        315,
+        458,
+        9210,
+        304,
+        279,
+        4982,
+        12671,
+        374,
+        279,
+        856,
+        80697,
+        315,
+        279,
+        12159,
+        1459,
+        624,
+        19,
+        13,
+        15277,
+        11,
+        1124,
+        11520,
+        9407,
+        220,
+        24,
+        15,
+        24884,
+        43298,
+        57758,
+        374,
+        279,
+        856,
+        80697,
+        315,
+        279,
+        1459,
+        1124,
+        1188,
+        15,
+        11,
+        220,
+        16,
+        10699,
+        3593,
+        44500,
+        11,
+        1124,
+        11520,
+        9407,
+        220,
+        24,
+        15,
+        24884,
+        43298,
+        284,
+        220,
+        15,
+        59,
+        3593,
+        19357,
+        4226,
+        25,
+        1124,
+        79075,
+        90,
+        15,
+        92,
+        151645,
+        198
+      ],
+      "tokens": [
+        "<|im_start|>",
+        "system",
+        "Ċ",
+        "You",
+        "Ġare",
+        "ĠQ",
+        "wen",
+        ",",
+        "Ġcreated",
+        "Ġby",
+        "ĠAlibaba",
+        "ĠCloud",
+        ".",
+        "ĠYou",
+        "Ġare",
+        "Ġa",
+        "Ġhelpful",
+        "Ġassistant",
+        ".",
+        "<|im_end|>",
+        "Ċ",
+        "<|im_start|>",
+        "user",
+        "Ċ",
+        "Compute",
+        "Ġ$\\",
+        "cos",
+        "Ġ",
+        "9",
+        "0",
+        "^\\",
+        "circ",
+        "$.",
+        "<|im_end|>",
+        "Ċ",
+        "<|im_start|>",
+        "assistant",
+        "Ċ",
+        "To",
+        "Ġfind",
+        "Ġthe",
+        "Ġvalue",
+        "Ġof",
+        "Ġ\\",
+        "(\\",
+        "cos",
+        "Ġ",
+        "9",
+        "0",
+        "^\\",
+        "circ",
+        "\\",
+        "),",
+        "Ġwe",
+        "Ġcan",
+        "Ġuse",
+        "Ġthe",
+        "Ġunit",
+        "Ġcircle",
+        ",",
+        "Ġwhich",
+        "Ġis",
+        "Ġa",
+        "Ġcircle",
+        "Ġwith",
+        "Ġa",
+        "Ġradius",
+        "Ġof",
+        "Ġ",
+        "1",
+        "Ġcentered",
+        "Ġat",
+        "Ġthe",
+        "Ġorigin",
+        "Ġof",
+        "Ġthe",
+        "Ġcoordinate",
+        "Ġplane",
+        ".ĊĊ",
+        "1",
+        ".",
+        "ĠOn",
+        "Ġthe",
+        "Ġunit",
+        "Ġcircle",
+        ",",
+        "Ġan",
+        "Ġangle",
+        "Ġof",
+        "Ġ\\(",
+        "9",
+        "0",
+        "^\\",
+        "circ",
+        "\\)",
+        "Ġcorresponds",
+        "Ġto",
+        "Ġthe",
+        "Ġpoint",
+        "Ġwhere",
+        "Ġthe",
+        "Ġterminal",
+        "Ġside",
+        "Ġof",
+        "Ġthe",
+        "Ġangle",
+        "Ġintersects",
+        "Ġthe",
+        "Ġcircle",
+        ".Ċ",
+        "2",
+        ".",
+        "ĠThe",
+        "Ġcoordinates",
+        "Ġof",
+        "Ġthis",
+        "Ġpoint",
+        "Ġare",
+        "Ġ\\",
+        "((",
+        "0",
+        ",",
+        "Ġ",
+        "1",
+        ")\\",
+        ").Ċ",
+        "3",
+        ".",
+        "ĠThe",
+        "Ġcosine",
+        "Ġof",
+        "Ġan",
+        "Ġangle",
+        "Ġin",
+        "Ġthe",
+        "Ġunit",
+        "Ġcircle",
+        "Ġis",
+        "Ġthe",
+        "Ġx",
+        "-coordinate",
+        "Ġof",
+        "Ġthe",
+        "Ġcorresponding",
+        "Ġpoint",
+        ".Ċ",
+        "4",
+        ".",
+        "ĠTherefore",
+        ",",
+        "Ġ\\",
+        "(\\",
+        "cos",
+        "Ġ",
+        "9",
+        "0",
+        "^\\",
+        "circ",
+        "\\)",
+        "Ġis",
+        "Ġthe",
+        "Ġx",
+        "-coordinate",
+        "Ġof",
+        "Ġthe",
+        "Ġpoint",
+        "Ġ\\",
+        "((",
+        "0",
+        ",",
+        "Ġ",
+        "1",
+        ")\\",
+        ").ĊĊ",
+        "Thus",
+        ",",
+        "Ġ\\",
+        "(\\",
+        "cos",
+        "Ġ",
+        "9",
+        "0",
+        "^\\",
+        "circ",
+        "Ġ=",
+        "Ġ",
+        "0",
+        "\\",
+        ").ĊĊ",
+        "Final",
+        "Ġanswer",
+        ":",
+        "Ġ\\",
+        "boxed",
+        "{",
+        "0",
+        "}",
+        "<|im_end|>",
+        "Ċ"
+      ],
+      "offset_mapping": [
+        [
+          0,
+          12
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          32,
+          40
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          43,
+          51
+        ],
+        [
+          51,
+          57
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          58,
+          62
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          66,
+          68
+        ],
+        [
+          68,
+          76
+        ],
+        [
+          76,
+          86
+        ],
+        [
+          86,
+          87
+        ],
+        [
+          87,
+          97
+        ],
+        [
+          97,
+          98
+        ],
+        [
+          98,
+          110
+        ],
+        [
+          110,
+          114
+        ],
+        [
+          114,
+          115
+        ],
+        [
+          115,
+          122
+        ],
+        [
+          122,
+          125
+        ],
+        [
+          125,
+          128
+        ],
+        [
+          128,
+          129
+        ],
+        [
+          129,
+          130
+        ],
+        [
+          130,
+          131
+        ],
+        [
+          131,
+          133
+        ],
+        [
+          133,
+          137
+        ],
+        [
+          137,
+          139
+        ],
+        [
+          139,
+          149
+        ],
+        [
+          149,
+          150
+        ],
+        [
+          150,
+          162
+        ],
+        [
+          162,
+          171
+        ],
+        [
+          171,
+          172
+        ],
+        [
+          172,
+          174
+        ],
+        [
+          174,
+          179
+        ],
+        [
+          179,
+          183
+        ],
+        [
+          183,
+          189
+        ],
+        [
+          189,
+          192
+        ],
+        [
+          192,
+          194
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          196,
+          199
+        ],
+        [
+          199,
+          200
+        ],
+        [
+          200,
+          201
+        ],
+        [
+          201,
+          202
+        ],
+        [
+          202,
+          204
+        ],
+        [
+          204,
+          208
+        ],
+        [
+          208,
+          209
+        ],
+        [
+          209,
+          211
+        ],
+        [
+          211,
+          214
+        ],
+        [
+          214,
+          218
+        ],
+        [
+          218,
+          222
+        ],
+        [
+          222,
+          226
+        ],
+        [
+          226,
+          231
+        ],
+        [
+          231,
+          238
+        ],
+        [
+          238,
+          239
+        ],
+        [
+          239,
+          245
+        ],
+        [
+          245,
+          248
+        ],
+        [
+          248,
+          250
+        ],
+        [
+          250,
+          257
+        ],
+        [
+          257,
+          262
+        ],
+        [
+          262,
+          264
+        ],
+        [
+          264,
+          271
+        ],
+        [
+          271,
+          274
+        ],
+        [
+          274,
+          275
+        ],
+        [
+          275,
+          276
+        ],
+        [
+          276,
+          285
+        ],
+        [
+          285,
+          288
+        ],
+        [
+          288,
+          292
+        ],
+        [
+          292,
+          299
+        ],
+        [
+          299,
+          302
+        ],
+        [
+          302,
+          306
+        ],
+        [
+          306,
+          317
+        ],
+        [
+          317,
+          323
+        ],
+        [
+          323,
+          326
+        ],
+        [
+          326,
+          327
+        ],
+        [
+          327,
+          328
+        ],
+        [
+          328,
+          331
+        ],
+        [
+          331,
+          335
+        ],
+        [
+          335,
+          340
+        ],
+        [
+          340,
+          347
+        ],
+        [
+          347,
+          348
+        ],
+        [
+          348,
+          351
+        ],
+        [
+          351,
+          357
+        ],
+        [
+          357,
+          360
+        ],
+        [
+          360,
+          363
+        ],
+        [
+          363,
+          364
+        ],
+        [
+          364,
+          365
+        ],
+        [
+          365,
+          367
+        ],
+        [
+          367,
+          371
+        ],
+        [
+          371,
+          373
+        ],
+        [
+          373,
+          385
+        ],
+        [
+          385,
+          388
+        ],
+        [
+          388,
+          392
+        ],
+        [
+          392,
+          398
+        ],
+        [
+          398,
+          404
+        ],
+        [
+          404,
+          408
+        ],
+        [
+          408,
+          417
+        ],
+        [
+          417,
+          422
+        ],
+        [
+          422,
+          425
+        ],
+        [
+          425,
+          429
+        ],
+        [
+          429,
+          435
+        ],
+        [
+          435,
+          446
+        ],
+        [
+          446,
+          450
+        ],
+        [
+          450,
+          457
+        ],
+        [
+          457,
+          459
+        ],
+        [
+          459,
+          460
+        ],
+        [
+          460,
+          461
+        ],
+        [
+          461,
+          465
+        ],
+        [
+          465,
+          477
+        ],
+        [
+          477,
+          480
+        ],
+        [
+          480,
+          485
+        ],
+        [
+          485,
+          491
+        ],
+        [
+          491,
+          495
+        ],
+        [
+          495,
+          497
+        ],
+        [
+          497,
+          499
+        ],
+        [
+          499,
+          500
+        ],
+        [
+          500,
+          501
+        ],
+        [
+          501,
+          502
+        ],
+        [
+          502,
+          503
+        ],
+        [
+          503,
+          505
+        ],
+        [
+          505,
+          508
+        ],
+        [
+          508,
+          509
+        ],
+        [
+          509,
+          510
+        ],
+        [
+          510,
+          514
+        ],
+        [
+          514,
+          521
+        ],
+        [
+          521,
+          524
+        ],
+        [
+          524,
+          527
+        ],
+        [
+          527,
+          533
+        ],
+        [
+          533,
+          536
+        ],
+        [
+          536,
+          540
+        ],
+        [
+          540,
+          545
+        ],
+        [
+          545,
+          552
+        ],
+        [
+          552,
+          555
+        ],
+        [
+          555,
+          559
+        ],
+        [
+          559,
+          561
+        ],
+        [
+          561,
+          572
+        ],
+        [
+          572,
+          575
+        ],
+        [
+          575,
+          579
+        ],
+        [
+          579,
+          593
+        ],
+        [
+          593,
+          599
+        ],
+        [
+          599,
+          601
+        ],
+        [
+          601,
+          602
+        ],
+        [
+          602,
+          603
+        ],
+        [
+          603,
+          613
+        ],
+        [
+          613,
+          614
+        ],
+        [
+          614,
+          616
+        ],
+        [
+          616,
+          618
+        ],
+        [
+          618,
+          621
+        ],
+        [
+          621,
+          622
+        ],
+        [
+          622,
+          623
+        ],
+        [
+          623,
+          624
+        ],
+        [
+          624,
+          626
+        ],
+        [
+          626,
+          630
+        ],
+        [
+          630,
+          632
+        ],
+        [
+          632,
+          635
+        ],
+        [
+          635,
+          639
+        ],
+        [
+          639,
+          641
+        ],
+        [
+          641,
+          652
+        ],
+        [
+          652,
+          655
+        ],
+        [
+          655,
+          659
+        ],
+        [
+          659,
+          665
+        ],
+        [
+          665,
+          667
+        ],
+        [
+          667,
+          669
+        ],
+        [
+          669,
+          670
+        ],
+        [
+          670,
+          671
+        ],
+        [
+          671,
+          672
+        ],
+        [
+          672,
+          673
+        ],
+        [
+          673,
+          675
+        ],
+        [
+          675,
+          679
+        ],
+        [
+          679,
+          683
+        ],
+        [
+          683,
+          684
+        ],
+        [
+          684,
+          686
+        ],
+        [
+          686,
+          688
+        ],
+        [
+          688,
+          691
+        ],
+        [
+          691,
+          692
+        ],
+        [
+          692,
+          693
+        ],
+        [
+          693,
+          694
+        ],
+        [
+          694,
+          696
+        ],
+        [
+          696,
+          700
+        ],
+        [
+          700,
+          702
+        ],
+        [
+          702,
+          703
+        ],
+        [
+          703,
+          704
+        ],
+        [
+          704,
+          705
+        ],
+        [
+          705,
+          709
+        ],
+        [
+          709,
+          714
+        ],
+        [
+          714,
+          721
+        ],
+        [
+          721,
+          722
+        ],
+        [
+          722,
+          724
+        ],
+        [
+          724,
+          729
+        ],
+        [
+          729,
+          730
+        ],
+        [
+          730,
+          731
+        ],
+        [
+          731,
+          732
+        ],
+        [
+          732,
+          742
+        ],
+        [
+          742,
+          743
+        ]
+      ]
+    },
+    "candidate_metrics": {
+      "lowest_spearman": [
+        {
+          "problem_id": "math_train_02766",
+          "n_steps": 7,
+          "spearman_3b_14b": 0.24999999999999997,
+          "top_quarter_overlap": 0.5,
+          "mean_excess_nll": -0.025244763919285367,
+          "std_excess_nll": 0.15753466305764854
+        },
+        {
+          "problem_id": "math_train_05036",
+          "n_steps": 9,
+          "spearman_3b_14b": 0.24999999999999997,
+          "top_quarter_overlap": 0.3333333333333333,
+          "mean_excess_nll": -0.03603876092367702,
+          "std_excess_nll": 0.19086895997794967
+        },
+        {
+          "problem_id": "math_train_05992",
+          "n_steps": 7,
+          "spearman_3b_14b": 0.3571428571428571,
+          "top_quarter_overlap": 0.5,
+          "mean_excess_nll": -0.0687344880508525,
+          "std_excess_nll": 0.16710605632006365
+        },
+        {
+          "problem_id": "math_train_06111",
+          "n_steps": 7,
+          "spearman_3b_14b": 0.3928571428571428,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -0.6607470576252256,
+          "std_excess_nll": 0.9634467550231378
+        },
+        {
+          "problem_id": "math_train_05492",
+          "n_steps": 7,
+          "spearman_3b_14b": 0.4285714285714285,
+          "top_quarter_overlap": 0.5,
+          "mean_excess_nll": 0.07895368337631226,
+          "std_excess_nll": 0.125794993467501
+        }
+      ],
+      "median_spearman": {
+        "problem_id": "math_train_06347",
+        "n_steps": 13,
+        "spearman_3b_14b": 0.9230769230769231,
+        "top_quarter_overlap": 0.75,
+        "mean_excess_nll": 0.00356576165694815,
+        "std_excess_nll": 0.11676450698378173
+      },
+      "highest_spearman": [
+        {
+          "problem_id": "math_train_06507",
+          "n_steps": 6,
+          "spearman_3b_14b": 1.0,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": 0.047714890291293464,
+          "std_excess_nll": 0.06395522440636046
+        },
+        {
+          "problem_id": "math_train_06710",
+          "n_steps": 6,
+          "spearman_3b_14b": 1.0,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": 0.001805090035001437,
+          "std_excess_nll": 0.09606373053687903
+        },
+        {
+          "problem_id": "math_train_06989",
+          "n_steps": 13,
+          "spearman_3b_14b": 1.0,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -0.01636432506179867,
+          "std_excess_nll": 0.06004782836059448
+        },
+        {
+          "problem_id": "math_train_07075",
+          "n_steps": 6,
+          "spearman_3b_14b": 1.0,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": 0.05373553435007731,
+          "std_excess_nll": 0.12800902342548134
+        },
+        {
+          "problem_id": "math_train_07343",
+          "n_steps": 6,
+          "spearman_3b_14b": 1.0,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -0.008658388163894415,
+          "std_excess_nll": 0.026131110585094763
+        }
+      ],
+      "most_negative_mean_excess": [
+        {
+          "problem_id": "math_train_00974",
+          "n_steps": 3,
+          "spearman_3b_14b": 0.9999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.1492960850397747,
+          "std_excess_nll": 1.2713262601657678
+        },
+        {
+          "problem_id": "math_train_06021",
+          "n_steps": 5,
+          "spearman_3b_14b": 0.7999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.137910869717598,
+          "std_excess_nll": 1.4942690679511723
+        },
+        {
+          "problem_id": "math_train_00135",
+          "n_steps": 4,
+          "spearman_3b_14b": 0.9999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.132595045492053,
+          "std_excess_nll": 1.5775452313181806
+        },
+        {
+          "problem_id": "math_train_00197",
+          "n_steps": 5,
+          "spearman_3b_14b": 0.5999999999999999,
+          "top_quarter_overlap": 0.5,
+          "mean_excess_nll": -1.0740582823753357,
+          "std_excess_nll": 1.3702105847394634
+        },
+        {
+          "problem_id": "math_train_06023",
+          "n_steps": 3,
+          "spearman_3b_14b": 0.9999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.0602515190839767,
+          "std_excess_nll": 1.2883363972978135
+        }
+      ],
+      "most_positive_mean_excess": [
+        {
+          "problem_id": "math_train_02252",
+          "n_steps": 13,
+          "spearman_3b_14b": 0.9175824175824175,
+          "top_quarter_overlap": 0.75,
+          "mean_excess_nll": 0.20408355021992555,
+          "std_excess_nll": 0.15585657597931266
+        },
+        {
+          "problem_id": "math_train_05556",
+          "n_steps": 12,
+          "spearman_3b_14b": 0.9370629370629371,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": 0.20675119427338964,
+          "std_excess_nll": 0.3143686683004237
+        },
+        {
+          "problem_id": "math_train_06921",
+          "n_steps": 10,
+          "spearman_3b_14b": 0.9757575757575757,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": 0.2151456909325816,
+          "std_excess_nll": 0.48771589702436896
+        },
+        {
+          "problem_id": "math_train_03585",
+          "n_steps": 39,
+          "spearman_3b_14b": 0.8362348178137652,
+          "top_quarter_overlap": 0.7,
+          "mean_excess_nll": 0.21599672862719624,
+          "std_excess_nll": 0.34320113368605926
+        },
+        {
+          "problem_id": "math_train_04809",
+          "n_steps": 10,
+          "spearman_3b_14b": 0.9515151515151515,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": 0.23845858313143253,
+          "std_excess_nll": 0.37032090530635015
+        }
+      ],
+      "largest_within_trace_excess_variation": [
+        {
+          "problem_id": "math_train_00974",
+          "n_steps": 3,
+          "spearman_3b_14b": 0.9999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.1492960850397747,
+          "std_excess_nll": 1.2713262601657678
+        },
+        {
+          "problem_id": "math_train_06023",
+          "n_steps": 3,
+          "spearman_3b_14b": 0.9999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.0602515190839767,
+          "std_excess_nll": 1.2883363972978135
+        },
+        {
+          "problem_id": "math_train_00197",
+          "n_steps": 5,
+          "spearman_3b_14b": 0.5999999999999999,
+          "top_quarter_overlap": 0.5,
+          "mean_excess_nll": -1.0740582823753357,
+          "std_excess_nll": 1.3702105847394634
+        },
+        {
+          "problem_id": "math_train_06021",
+          "n_steps": 5,
+          "spearman_3b_14b": 0.7999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.137910869717598,
+          "std_excess_nll": 1.4942690679511723
+        },
+        {
+          "problem_id": "math_train_00135",
+          "n_steps": 4,
+          "spearman_3b_14b": 0.9999999999999998,
+          "top_quarter_overlap": 1.0,
+          "mean_excess_nll": -1.132595045492053,
+          "std_excess_nll": 1.5775452313181806
+        }
+      ]
+    },
+    "manual_inspection": [
+      {
+        "problem_id": "math_train_02766",
+        "question": "Compute $\\cos 90^\\circ$.",
+        "gold_answer": "0",
+        "n_steps": 7,
+        "all_steps": [
+          {
+            "step_index": 0,
+            "text": "To find the value of \\(\\cos 90^\\circ\\), we can use the unit circle, which is a circle with a radius of 1 centered at the origin of the coordinate plane.",
+            "nll_3b": 0.19742721319198608,
+            "nll_14b": 0.4979826509952545,
+            "excess_nll": -0.30055543780326843
+          },
+          {
+            "step_index": 1,
+            "text": "1. On the unit circle, an angle of \\(90^\\circ\\) corresponds to the point where the terminal side of the angle intersects the circle.",
+            "nll_3b": 0.4097476005554199,
+            "nll_14b": 0.22302430868148804,
+            "excess_nll": 0.18672329187393188
+          },
+          {
+            "step_index": 2,
+            "text": "2. The coordinates of this point are \\((0, 1)\\).",
+            "nll_3b": 0.20392432808876038,
+            "nll_14b": 0.17519842088222504,
+            "excess_nll": 0.02872590720653534
+          },
+          {
+            "step_index": 3,
+            "text": "3. The cosine of an angle in the unit circle is the x-coordinate of the corresponding point.",
+            "nll_3b": 0.1976286619901657,
+            "nll_14b": 0.3032345175743103,
+            "excess_nll": -0.10560585558414459
+          },
+          {
+            "step_index": 4,
+            "text": "4. Therefore, \\(\\cos 90^\\circ\\) is the x-coordinate of the point \\((0, 1)\\).",
+            "nll_3b": 0.23101425170898438,
+            "nll_14b": 0.08055351674556732,
+            "excess_nll": 0.15046073496341705
+          },
+          {
+            "step_index": 5,
+            "text": "Thus, \\(\\cos 90^\\circ = 0\\).",
+            "nll_3b": 0.11973509192466736,
+            "nll_14b": 0.12067948281764984,
+            "excess_nll": -0.0009443908929824829
+          },
+          {
+            "step_index": 6,
+            "text": "Final answer: \\boxed{0}",
+            "nll_3b": 1.6871824264526367,
+            "nll_14b": 1.822700023651123,
+            "excess_nll": -0.13551759719848633
+          }
+        ],
+        "hardest_3b": [
+          {
+            "step_index": 6,
+            "score": 1.6871824264526367,
+            "text": "Final answer: \\boxed{0}"
+          },
+          {
+            "step_index": 1,
+            "score": 0.4097476005554199,
+            "text": "1. On the unit circle, an angle of \\(90^\\circ\\) corresponds to the point where the terminal side of the angle intersects the circle."
+          },
+          {
+            "step_index": 4,
+            "score": 0.23101425170898438,
+            "text": "4. Therefore, \\(\\cos 90^\\circ\\) is the x-coordinate of the point \\((0, 1)\\)."
+          }
+        ],
+        "hardest_14b": [
+          {
+            "step_index": 6,
+            "score": 1.822700023651123,
+            "text": "Final answer: \\boxed{0}"
+          },
+          {
+            "step_index": 0,
+            "score": 0.4979826509952545,
+            "text": "To find the value of \\(\\cos 90^\\circ\\), we can use the unit circle, which is a circle with a radius of 1 centered at the origin of the coordinate plane."
+          },
+          {
+            "step_index": 3,
+            "score": 0.3032345175743103,
+            "text": "3. The cosine of an angle in the unit circle is the x-coordinate of the corresponding point."
+          }
+        ],
+        "hardest_excess": [
+          {
+            "step_index": 1,
+            "score": 0.18672329187393188,
+            "text": "1. On the unit circle, an angle of \\(90^\\circ\\) corresponds to the point where the terminal side of the angle intersects the circle."
+          },
+          {
+            "step_index": 4,
+            "score": 0.15046073496341705,
+            "text": "4. Therefore, \\(\\cos 90^\\circ\\) is the x-coordinate of the point \\((0, 1)\\)."
+          },
+          {
+            "step_index": 2,
+            "score": 0.02872590720653534,
+            "text": "2. The coordinates of this point are \\((0, 1)\\)."
+          }
+        ],
+        "spearman_3b_14b": 0.24999999999999997
+      },
+      {
+        "problem_id": "math_train_06347",
+        "question": "Suppose we flip four coins simultaneously: a penny, a nickel, a dime, and a quarter.  What is the probability that the penny and nickel both come up heads?",
+        "gold_answer": "\\dfrac{1}{4}",
+        "n_steps": 13,
+        "all_steps": [
+          {
+            "step_index": 0,
+            "text": "To solve the problem, we need to determine the probability that both the penny and the nickel come up heads when four coins are flipped simultaneously.",
+            "nll_3b": 0.33880889415740967,
+            "nll_14b": 0.32284989953041077,
+            "excess_nll": 0.0159589946269989
+          },
+          {
+            "step_index": 1,
+            "text": "1. **Determine the total number of possible outcomes:**",
+            "nll_3b": 0.3107486963272095,
+            "nll_14b": 0.42775586247444153,
+            "excess_nll": -0.11700716614723206
+          },
+          {
+            "step_index": 2,
+            "text": "Each coin has 2 possible outcomes (heads or tails). Since there are four coins, the total number of possible outcomes is:",
+            "nll_3b": 0.18236273527145386,
+            "nll_14b": 0.22957517206668854,
+            "excess_nll": -0.04721243679523468
+          },
+          {
+            "step_index": 3,
+            "text": "\\[\n2 \\times 2 \\times 2 \\times 2 = 16\n\\]",
+            "nll_3b": 0.07355891168117523,
+            "nll_14b": 0.10922206938266754,
+            "excess_nll": -0.03566315770149231
+          },
+          {
+            "step_index": 4,
+            "text": "2. **Determine the number of favorable outcomes:**",
+            "nll_3b": 0.0157392006367445,
+            "nll_14b": 0.06973627209663391,
+            "excess_nll": -0.05399707145988941
+          },
+          {
+            "step_index": 5,
+            "text": "We need the penny and the nickel to both come up heads. The outcomes of the dime and the quarter can be either heads or tails, so there are:",
+            "nll_3b": 0.5794433355331421,
+            "nll_14b": 0.3617253005504608,
+            "excess_nll": 0.21771803498268127
+          },
+          {
+            "step_index": 6,
+            "text": "\\[\n2 \\times 2 = 4\n\\]",
+            "nll_3b": 0.014329833909869194,
+            "nll_14b": 0.012436013668775558,
+            "excess_nll": 0.0018938202410936356
+          },
+          {
+            "step_index": 7,
+            "text": "favorable outcomes for the dime and the quarter. Therefore, the number of favorable outcomes where the penny and nickel are both heads is:",
+            "nll_3b": 0.5924903154373169,
+            "nll_14b": 0.34295880794525146,
+            "excess_nll": 0.24953150749206543
+          },
+          {
+            "step_index": 8,
+            "text": "\\[\n1 \\times 1 \\times 2 \\times 2 = 4\n\\]",
+            "nll_3b": 0.14551299810409546,
+            "nll_14b": 0.0595061257481575,
+            "excess_nll": 0.08600687235593796
+          },
+          {
+            "step_index": 9,
+            "text": "3. **Calculate the probability:**",
+            "nll_3b": 0.00021294000907801092,
+            "nll_14b": 0.0003075318527407944,
+            "excess_nll": -9.45918436627835e-05
+          },
+          {
+            "step_index": 10,
+            "text": "The probability is the number of favorable outcomes divided by the total number of possible outcomes:",
+            "nll_3b": 0.055472999811172485,
+            "nll_14b": 0.0800316110253334,
+            "excess_nll": -0.02455861121416092
+          },
+          {
+            "step_index": 11,
+            "text": "\\[\n\\frac{4}{16} = \\frac{1}{4}\n\\]",
+            "nll_3b": 0.003577980911359191,
+            "nll_14b": 0.059378765523433685,
+            "excess_nll": -0.055800784612074494
+          },
+          {
+            "step_index": 12,
+            "text": "Final answer: \\boxed{\\frac{1}{4}}",
+            "nll_3b": 1.3587045669555664,
+            "nll_14b": 1.549125075340271,
+            "excess_nll": -0.1904205083847046
+          }
+        ],
+        "hardest_3b": [
+          {
+            "step_index": 12,
+            "score": 1.3587045669555664,
+            "text": "Final answer: \\boxed{\\frac{1}{4}}"
+          },
+          {
+            "step_index": 7,
+            "score": 0.5924903154373169,
+            "text": "favorable outcomes for the dime and the quarter. Therefore, the number of favorable outcomes where the penny and nickel are both heads is:"
+          },
+          {
+            "step_index": 5,
+            "score": 0.5794433355331421,
+            "text": "We need the penny and the nickel to both come up heads. The outcomes of the dime and the quarter can be either heads or tails, so there are:"
+          }
+        ],
+        "hardest_14b": [
+          {
+            "step_index": 12,
+            "score": 1.549125075340271,
+            "text": "Final answer: \\boxed{\\frac{1}{4}}"
+          },
+          {
+            "step_index": 1,
+            "score": 0.42775586247444153,
+            "text": "1. **Determine the total number of possible outcomes:**"
+          },
+          {
+            "step_index": 5,
+            "score": 0.3617253005504608,
+            "text": "We need the penny and the nickel to both come up heads. The outcomes of the dime and the quarter can be either heads or tails, so there are:"
+          }
+        ],
+        "hardest_excess": [
+          {
+            "step_index": 7,
+            "score": 0.24953150749206543,
+            "text": "favorable outcomes for the dime and the quarter. Therefore, the number of favorable outcomes where the penny and nickel are both heads is:"
+          },
+          {
+            "step_index": 5,
+            "score": 0.21771803498268127,
+            "text": "We need the penny and the nickel to both come up heads. The outcomes of the dime and the quarter can be either heads or tails, so there are:"
+          },
+          {
+            "step_index": 8,
+            "score": 0.08600687235593796,
+            "text": "\\[\n1 \\times 1 \\times 2 \\times 2 = 4\n\\]"
+          }
+        ],
+        "spearman_3b_14b": 0.9230769230769231
+      },
+      {
+        "problem_id": "math_train_07343",
+        "question": "Compute $\\tan \\left (\\operatorname{arccot} \\frac{4}{7} \\right).$",
+        "gold_answer": "\\frac{7}{4}",
+        "n_steps": 6,
+        "all_steps": [
+          {
+            "step_index": 0,
+            "text": "Let \\( \\theta = \\operatorname{arccot} \\frac{4}{7} \\). By definition, this means that \\( \\cot \\theta = \\frac{4}{7} \\).",
+            "nll_3b": 0.3134090006351471,
+            "nll_14b": 0.33553504943847656,
+            "excess_nll": -0.022126048803329468
+          },
+          {
+            "step_index": 1,
+            "text": "Recall that \\( \\cot \\theta = \\frac{1}{\\tan \\theta} \\). Therefore, we have:",
+            "nll_3b": 0.1361830234527588,
+            "nll_14b": 0.1864558607339859,
+            "excess_nll": -0.05027283728122711
+          },
+          {
+            "step_index": 2,
+            "text": "\\[\n\\cot \\theta = \\frac{4}{7} \\implies \\tan \\theta = \\frac{1}{\\cot \\theta} = \\frac{1}{\\frac{4}{7}} = \\frac{7}{4}\n\\]",
+            "nll_3b": 0.10249674320220947,
+            "nll_14b": 0.09231717139482498,
+            "excess_nll": 0.010179571807384491
+          },
+          {
+            "step_index": 3,
+            "text": "Thus, we have:",
+            "nll_3b": 0.9016156196594238,
+            "nll_14b": 0.8758099675178528,
+            "excess_nll": 0.025805652141571045
+          },
+          {
+            "step_index": 4,
+            "text": "\\[\n\\tan \\left( \\operatorname{arccot} \\frac{4}{7} \\right) = \\tan \\theta = \\frac{7}{4}\n\\]",
+            "nll_3b": 0.023865552619099617,
+            "nll_14b": 0.01375028770416975,
+            "excess_nll": 0.010115264914929867
+          },
+          {
+            "step_index": 5,
+            "text": "Final answer: \\boxed{\\frac{7}{4}}",
+            "nll_3b": 1.2166112661361694,
+            "nll_14b": 1.2422631978988647,
+            "excess_nll": -0.025651931762695312
+          }
+        ],
+        "hardest_3b": [
+          {
+            "step_index": 5,
+            "score": 1.2166112661361694,
+            "text": "Final answer: \\boxed{\\frac{7}{4}}"
+          },
+          {
+            "step_index": 3,
+            "score": 0.9016156196594238,
+            "text": "Thus, we have:"
+          },
+          {
+            "step_index": 0,
+            "score": 0.3134090006351471,
+            "text": "Let \\( \\theta = \\operatorname{arccot} \\frac{4}{7} \\). By definition, this means that \\( \\cot \\theta = \\frac{4}{7} \\)."
+          }
+        ],
+        "hardest_14b": [
+          {
+            "step_index": 5,
+            "score": 1.2422631978988647,
+            "text": "Final answer: \\boxed{\\frac{7}{4}}"
+          },
+          {
+            "step_index": 3,
+            "score": 0.8758099675178528,
+            "text": "Thus, we have:"
+          },
+          {
+            "step_index": 0,
+            "score": 0.33553504943847656,
+            "text": "Let \\( \\theta = \\operatorname{arccot} \\frac{4}{7} \\). By definition, this means that \\( \\cot \\theta = \\frac{4}{7} \\)."
+          }
+        ],
+        "hardest_excess": [
+          {
+            "step_index": 3,
+            "score": 0.025805652141571045,
+            "text": "Thus, we have:"
+          },
+          {
+            "step_index": 2,
+            "score": 0.010179571807384491,
+            "text": "\\[\n\\cot \\theta = \\frac{4}{7} \\implies \\tan \\theta = \\frac{1}{\\cot \\theta} = \\frac{1}{\\frac{4}{7}} = \\frac{7}{4}\n\\]"
+          },
+          {
+            "step_index": 4,
+            "score": 0.010115264914929867,
+            "text": "\\[\n\\tan \\left( \\operatorname{arccot} \\frac{4}{7} \\right) = \\tan \\theta = \\frac{7}{4}\n\\]"
+          }
+        ],
+        "spearman_3b_14b": 1.0
+      },
+      {
+        "problem_id": "math_train_00974",
+        "question": "Evaluate: $(2^2)^3$.",
+        "gold_answer": "64",
+        "n_steps": 3,
+        "all_steps": [
+          {
+            "step_index": 0,
+            "text": "First, evaluate the expression inside the parentheses: $2^2 = 4$.",
+            "nll_3b": 0.6307533383369446,
+            "nll_14b": 0.9341941475868225,
+            "excess_nll": -0.30344080924987793
+          },
+          {
+            "step_index": 1,
+            "text": "Next, raise the result to the power of 3: $4^3 = 4 \\times 4 \\times 4 = 64$.",
+            "nll_3b": 0.1484495997428894,
+            "nll_14b": 0.34670013189315796,
+            "excess_nll": -0.19825053215026855
+          },
+          {
+            "step_index": 2,
+            "text": "Final answer: \\boxed{64}.",
+            "nll_3b": 1.5407124757766724,
+            "nll_14b": 4.48690938949585,
+            "excess_nll": -2.9461969137191772
+          }
+        ],
+        "hardest_3b": [
+          {
+            "step_index": 2,
+            "score": 1.5407124757766724,
+            "text": "Final answer: \\boxed{64}."
+          },
+          {
+            "step_index": 0,
+            "score": 0.6307533383369446,
+            "text": "First, evaluate the expression inside the parentheses: $2^2 = 4$."
+          },
+          {
+            "step_index": 1,
+            "score": 0.1484495997428894,
+            "text": "Next, raise the result to the power of 3: $4^3 = 4 \\times 4 \\times 4 = 64$."
+          }
+        ],
+        "hardest_14b": [
+          {
+            "step_index": 2,
+            "score": 4.48690938949585,
+            "text": "Final answer: \\boxed{64}."
+          },
+          {
+            "step_index": 0,
+            "score": 0.9341941475868225,
+            "text": "First, evaluate the expression inside the parentheses: $2^2 = 4$."
+          },
+          {
+            "step_index": 1,
+            "score": 0.34670013189315796,
+            "text": "Next, raise the result to the power of 3: $4^3 = 4 \\times 4 \\times 4 = 64$."
+          }
+        ],
+        "hardest_excess": [
+          {
+            "step_index": 1,
+            "score": -0.19825053215026855,
+            "text": "Next, raise the result to the power of 3: $4^3 = 4 \\times 4 \\times 4 = 64$."
+          },
+          {
+            "step_index": 0,
+            "score": -0.30344080924987793,
+            "text": "First, evaluate the expression inside the parentheses: $2^2 = 4$."
+          },
+          {
+            "step_index": 2,
+            "score": -2.9461969137191772,
+            "text": "Final answer: \\boxed{64}."
+          }
+        ],
+        "spearman_3b_14b": 0.9999999999999998
+      },
+      {
+        "problem_id": "math_train_04809",
+        "question": "Emily ordered her playing cards by suit in the order $$A,2,3,4,5,6,7,8,9,10,J,Q,K,A,2,3,\\cdots.$$What is the $42$nd card?",
+        "gold_answer": "3",
+        "n_steps": 10,
+        "all_steps": [
+          {
+            "step_index": 0,
+            "text": "To determine the 42nd card in Emily's ordered deck, we need to understand the repeating pattern of the cards. The cards are ordered by suit in the sequence \\(A, 2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K\\).",
+            "nll_3b": 0.2613487243652344,
+            "nll_14b": 0.23604102432727814,
+            "excess_nll": 0.025307700037956238
+          },
+          {
+            "step_index": 1,
+            "text": "First, we note that this sequence has 13 cards. To find the position of the 42nd card within this repeating sequence, we can use modular arithmetic. Specifically, we need to find the remainder when 42 is divided by 13.",
+            "nll_3b": 0.4908737540245056,
+            "nll_14b": 0.3458626866340637,
+            "excess_nll": 0.1450110673904419
+          },
+          {
+            "step_index": 2,
+            "text": "Calculate the division:",
+            "nll_3b": 1.672390341758728,
+            "nll_14b": 0.9101895093917847,
+            "excess_nll": 0.7622008323669434
+          },
+          {
+            "step_index": 3,
+            "text": "\\[ 42 \\div 13 = 3 \\text{ remainder } 3 \\]",
+            "nll_3b": 0.09804456681013107,
+            "nll_14b": 0.09653665870428085,
+            "excess_nll": 0.0015079081058502197
+          },
+          {
+            "step_index": 4,
+            "text": "This means:",
+            "nll_3b": 1.6352375745773315,
+            "nll_14b": 0.5036588907241821,
+            "excess_nll": 1.1315786838531494
+          },
+          {
+            "step_index": 5,
+            "text": "\\[ 42 = 13 \\times 3 + 3 \\]",
+            "nll_3b": 0.02695690654218197,
+            "nll_14b": 0.011166917160153389,
+            "excess_nll": 0.01578998938202858
+          },
+          {
+            "step_index": 6,
+            "text": "The remainder is 3, which tells us that the 42nd card corresponds to the 3rd card in the sequence \\(A, 2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K\\).",
+            "nll_3b": 0.05663391947746277,
+            "nll_14b": 0.02917453646659851,
+            "excess_nll": 0.027459383010864258
+          },
+          {
+            "step_index": 7,
+            "text": "The 3rd card in this sequence is the 3.",
+            "nll_3b": 0.7960467338562012,
+            "nll_14b": 0.6583130955696106,
+            "excess_nll": 0.13773363828659058
+          },
+          {
+            "step_index": 8,
+            "text": "Therefore, the 42nd card is:",
+            "nll_3b": 0.16079173982143402,
+            "nll_14b": 0.2088700383901596,
+            "excess_nll": -0.048078298568725586
+          },
+          {
+            "step_index": 9,
+            "text": "\\[ \\boxed{3} \\]",
+            "nll_3b": 0.3281855881214142,
+            "nll_14b": 0.1421106606721878,
+            "excess_nll": 0.18607492744922638
+          }
+        ],
+        "hardest_3b": [
+          {
+            "step_index": 2,
+            "score": 1.672390341758728,
+            "text": "Calculate the division:"
+          },
+          {
+            "step_index": 4,
+            "score": 1.6352375745773315,
+            "text": "This means:"
+          },
+          {
+            "step_index": 7,
+            "score": 0.7960467338562012,
+            "text": "The 3rd card in this sequence is the 3."
+          }
+        ],
+        "hardest_14b": [
+          {
+            "step_index": 2,
+            "score": 0.9101895093917847,
+            "text": "Calculate the division:"
+          },
+          {
+            "step_index": 7,
+            "score": 0.6583130955696106,
+            "text": "The 3rd card in this sequence is the 3."
+          },
+          {
+            "step_index": 4,
+            "score": 0.5036588907241821,
+            "text": "This means:"
+          }
+        ],
+        "hardest_excess": [
+          {
+            "step_index": 4,
+            "score": 1.1315786838531494,
+            "text": "This means:"
+          },
+          {
+            "step_index": 2,
+            "score": 0.7622008323669434,
+            "text": "Calculate the division:"
+          },
+          {
+            "step_index": 9,
+            "score": 0.18607492744922638,
+            "text": "\\[ \\boxed{3} \\]"
+          }
+        ],
+        "spearman_3b_14b": 0.9515151515151515
+      }
+    ]
+  },
+  "boxed_format_breakdown": {
+    "trace_count": 6434,
+    "final_step_contains_boxed_trace_count": 6363,
+    "final_step_contains_boxed_trace_fraction": 0.9889648741063102,
+    "groups": {
+      "all": {
+        "step_count": 129218,
+        "mean_student_nll": 0.2150220647423461,
+        "mean_reference_nll": 0.20843290817387136,
+        "mean_excess_nll": 0.006589156568475956,
+        "negative_excess_fraction": 0.3563435434691761
+      },
+      "boxed": {
+        "step_count": 6371,
+        "mean_student_nll": 1.015019681321423,
+        "mean_reference_nll": 1.3119769272560415,
+        "mean_excess_nll": -0.2969572459346189,
+        "negative_excess_fraction": 0.63820436352221
+      },
+      "nonboxed": {
+        "step_count": 122847,
+        "mean_student_nll": 0.1735331816990054,
+        "mean_reference_nll": 0.1512017267402783,
+        "mean_excess_nll": 0.022331454958727365,
+        "negative_excess_fraction": 0.3417258866720392
+      },
+      "final": {
+        "step_count": 6434,
+        "mean_student_nll": 1.0102093642737375,
+        "mean_reference_nll": 1.305602017763043,
+        "mean_excess_nll": -0.2953926534893064,
+        "negative_excess_fraction": 0.6359962698165993
+      },
+      "nonfinal": {
+        "step_count": 122784,
+        "mean_student_nll": 0.17335348345174678,
+        "mean_reference_nll": 0.15094018883668708,
+        "mean_excess_nll": 0.02241329461505994,
+        "negative_excess_fraction": 0.3416894709408392
+      },
+      "final_boxed": {
+        "step_count": 6363,
+        "mean_student_nll": 1.015576336695801,
+        "mean_reference_nll": 1.3132127793337343,
+        "mean_excess_nll": -0.29763644263793365,
+        "negative_excess_fraction": 0.6388495992456389
+      },
+      "final_nonboxed": {
+        "step_count": 71,
+        "mean_student_nll": 0.5292228076316309,
+        "mean_reference_nll": 0.6235277096742425,
+        "mean_excess_nll": -0.09430490204261158,
+        "negative_excess_fraction": 0.38028169014084506
+      }
+    },
+    "selected_boxed_step_fraction": {
+      "nll": 0.11726046350743688,
+      "excess_nll": 0.01772742995503286,
+      "depth_sat": 0.09714055113570852
+    }
+  },
+  "gsm8k_baseline": {
+    "source": "results/excess_nll_sign_diagnostic.md",
+    "overall_mean_excess_nll": -0.2037,
+    "final_step_mean_excess_nll": -1.8622,
+    "nonfinal_step_mean_excess_nll": -0.0306,
+    "global_spearman_student_reference": 0.9563,
+    "median_within_trace_spearman": 0.9451
+  },
+  "inspection_ids": [
+    "math_train_02766",
+    "math_train_06347",
+    "math_train_07343",
+    "math_train_00974",
+    "math_train_04809"
+  ]
+}

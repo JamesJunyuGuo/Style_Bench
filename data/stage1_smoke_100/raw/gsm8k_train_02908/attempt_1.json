@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02908",
+  "source_index": 2908,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:38.784529+00:00",
+  "response_id": "gen-1785629128-NYPbgGAmXa6JwHi88XIO",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629128,
+  "finish_reason": "stop",
+  "trace_text": "First, we determine the total amount of money earned from the bake sale.\nAndrew earns a total of $400 from the bake sale.\n\nNext, we subtract the cost of ingredients from the total earnings.\nThe cost of ingredients is $100, so the remaining amount is:\n400 - 100 = 300\n\nNow, we divide the remaining amount equally between the local homeless shelter and the local food bank.\nEach organization receives half of the remaining $300:\n300 / 2 = 150\n\nAdditionally, Andrew donates $10 from his own piggy bank to the local homeless shelter.\n\nTo find the total donation to the local homeless shelter, we add the amount from the bake sale and the amount from Andrew's piggy bank:\n150 + 10 = 160\n\nFinal answer: 160",
+  "usage": {
+    "prompt_tokens": 148,
+    "completion_tokens": 184,
+    "total_tokens": 332
+  },
+  "extracted_answer_text": "160",
+  "extracted_answer": "160",
+  "gold_answer": "160",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02722",
+  "source_index": 2722,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:35.372799+00:00",
+  "response_id": "gen-1785629124-l0tN87aLOdNQ3xr7Hiow",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629124,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to calculate the total distance Jim drives to and from work.\nJim's workplace is 10 miles away from his house.\nTherefore, the round trip distance is 10 miles * 2 = 20 miles.\nNext, we determine how much gas Jim used for the round trip.\nJim's tank is 12 gallons and he has 2/3 of it left after the trip.\nThe amount of gas used is 12 gallons * (1 - 2/3) = 12 gallons * 1/3 = 4 gallons.\nNow, we calculate the miles per gallon.\nMiles per gallon = Total miles driven / Gallons of gas used = 20 miles / 4 gallons = 5 miles per gallon.\nFinal answer: 5.",
+  "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 164,
+    "total_tokens": 279
+  },
+  "extracted_answer_text": "5.",
+  "extracted_answer": "5",
+  "gold_answer": "5",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

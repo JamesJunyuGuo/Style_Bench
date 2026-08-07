@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00201",
+  "source_index": 201,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:57.328684+00:00",
+  "response_id": "gen-1785629017-ncRuPy1hgAbwircmGBbV",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629017,
+  "finish_reason": "stop",
+  "trace_text": "First, we calculate the number of apples Archibald eats in the first two weeks.\nHe eats 1 apple a day for 14 days.\n14 days * 1 apple/day = 14 apples\n\nNext, we calculate the number of apples he eats over the next three weeks.\nHe eats the same number of apples as the total of the first two weeks, which is 14 apples.\n\nThen, we calculate the number of apples he eats over the next two weeks.\nHe eats 3 apples a day for 14 days.\n14 days * 3 apples/day = 42 apples\n\nNow, we find the total number of apples eaten over the 7 weeks.\nTotal apples = 14 apples (first two weeks) + 14 apples (next three weeks) + 42 apples (last two weeks)\nTotal apples = 14 + 14 + 42 = 70 apples\n\nNext, we calculate the average number of apples per week over the 7 weeks.\nAverage apples per week = Total apples / 7 weeks\nAverage apples per week = 70 apples / 7 weeks = 10 apples/week\n\nFinal answer: 10.",
+  "usage": {
+    "prompt_tokens": 119,
+    "completion_tokens": 252,
+    "total_tokens": 371
+  },
+  "extracted_answer_text": "10.",
+  "extracted_answer": "10",
+  "gold_answer": "10",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

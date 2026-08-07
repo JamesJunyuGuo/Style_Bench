@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05108",
+  "source_index": 5108,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:26.672795+00:00",
+  "response_id": "gen-1785629231-NLvIpevVKUMH6ltJkdDC",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629231,
+  "finish_reason": "stop",
+  "trace_text": "To find the cost of the burger, we need to break down the total cost and account for the known prices of the salad and fries.\n\n1. Identify the cost of one pack of fries: $2.\n2. Determine the cost of the salad, which is three times the cost of one pack of fries:\n   \\[\n   \\text{Cost of salad} = 3 \\times 2 = 6\n   \\]\n3. Calculate the total cost of the two packs of fries:\n   \\[\n   \\text{Total cost of fries} = 2 \\times 2 = 4\n   \\]\n4. Sum the costs of the salad and the two packs of fries:\n   \\[\n   \\text{Total cost of salad and fries} = 6 + 4 = 10\n   \\]\n5. Subtract the total cost of the salad and fries from the overall total cost to find the cost of the burger:\n   \\[\n   \\text{Cost of burger} = 15 - 10 = 5\n   \\]\n\nFinal answer: 5",
+  "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 225,
+    "total_tokens": 339
+  },
+  "extracted_answer_text": "5",
+  "extracted_answer": "5",
+  "gold_answer": "5",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

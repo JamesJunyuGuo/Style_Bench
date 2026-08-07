@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01713",
+  "source_index": 1713,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:45.274406+00:00",
+  "response_id": "gen-1785629076-PlhIySU4IyRxPQZxspGN",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629076,
+  "finish_reason": "stop",
+  "trace_text": "The hobby store normally sells 21,122 trading cards per month.\nIn June, the hobby store sold 3,922 more trading cards than normal.\nThe number of trading cards sold in June is 21,122 + 3,922 = 25,044.\nIn July, the hobby store sold the regular number of trading cards, which is 21,122.\nThe total number of trading cards sold in June and July combined is 25,044 + 21,122 = 46,166.\nFinal answer: 46,166.",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 140,
+    "total_tokens": 260
+  },
+  "extracted_answer_text": "46,166.",
+  "extracted_answer": "46166",
+  "gold_answer": "46166",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

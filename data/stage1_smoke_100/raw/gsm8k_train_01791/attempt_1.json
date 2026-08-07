@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01791",
+  "source_index": 1791,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:54.894945+00:00",
+  "response_id": "gen-1785629079-rvzIojoYVIhKwQKDnov2",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629079,
+  "finish_reason": "stop",
+  "trace_text": "First, determine the number of delegates who arrived with pre-printed name badges. This is given as 16 delegates.\n\nNext, find the number of delegates remaining after those with pre-printed badges are accounted for:\n36 total delegates - 16 pre-printed badge delegates = 20 remaining delegates.\n\nNow, calculate how many of these remaining delegates made their own hand-written name badges. Half of the remaining delegates made hand-written badges:\n20 remaining delegates / 2 = 10 hand-written badge delegates.\n\nFinally, determine the number of delegates who were not wearing any name badges by subtracting the delegates with pre-printed badges and those with hand-written badges from the total number of delegates:\n36 total delegates - 16 pre-printed badge delegates - 10 hand-written badge delegates = 10 delegates without badges.\n\nFinal answer: 10.",
+  "usage": {
+    "prompt_tokens": 98,
+    "completion_tokens": 180,
+    "total_tokens": 278
+  },
+  "extracted_answer_text": "10.",
+  "extracted_answer": "10",
+  "gold_answer": "10",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

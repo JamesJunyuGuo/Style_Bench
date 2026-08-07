@@ -1,0 +1,42 @@
+# --- Reproducible / oversized artifacts -------------------------------------
+# Model checkpoints: ~620 GB. Regenerable from the specs + configs in this repo.
+checkpoints/
+logs/
+outputs/
+
+# Nested upstream verl checkout — it has its own remote (verl-project/verl).
+# Must never be committed into this repository.
+verl/
+
+# Raw model generations (~191 MB). The analysis that matters lives in the *.md
+# reports and *.json summaries under results/, which ARE tracked.
+**/all_generations.jsonl
+**/generations.jsonl
+
+# Derived training data — a deterministic function of the tracked teacher traces,
+# the placement signals, and the code in src/. Regenerate rather than store.
+*.parquet
+**/signals_*.jsonl
+**/hard_steps*.jsonl
+
+# Superset of the teacher traces, including failed attempts. The retained traces
+# below are the useful subset and ARE tracked.
+**/raw_attempts.jsonl
+**/failed_problems.jsonl
+**/transient_*.jsonl
+
+# NOTE: data/**/retained_traces.jsonl is deliberately NOT ignored. Those traces
+# cost real OpenRouter spend and cannot be reproduced exactly — routes served
+# under a given model name change over time.
+
+# --- Caches ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.ruff_cache/
+
+# --- OS / editor -------------------------------------------------------------
+.DS_Store
+*.swp

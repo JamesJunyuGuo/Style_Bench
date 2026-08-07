@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02150",
+  "source_index": 2150,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:09.403310+00:00",
+  "response_id": "gen-1785629096-tEqrZzajm6cs7cZmGHPn",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629096,
+  "finish_reason": "stop",
+  "trace_text": "Rhea buys 2 trays of eggs every week.\nEach tray has 24 eggs.\nSo, the total number of eggs bought every week is 2 * 24 = 48 eggs.\n\nRhea's son and daughter eat 2 eggs every morning.\nThere are 7 days in a week, so the son and daughter eat 2 * 7 = 14 eggs per week.\n\nRhea and her husband eat 4 eggs every night.\nSo, they eat 4 * 7 = 28 eggs per week.\n\nThe total number of eggs eaten by the family every week is 14 (by the children) + 28 (by Rhea and her husband) = 42 eggs.\n\nThe total number of eggs bought is 48, and the total number of eggs eaten is 42.\nSo, the number of eggs not being eaten every week is 48 - 42 = 6 eggs.\n\nFinal answer: 6.",
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 203,
+    "total_tokens": 315
+  },
+  "extracted_answer_text": "6.",
+  "extracted_answer": "6",
+  "gold_answer": "6",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

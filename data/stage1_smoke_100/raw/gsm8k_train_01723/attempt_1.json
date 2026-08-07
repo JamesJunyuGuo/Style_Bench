@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01723",
+  "source_index": 1723,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:44.190603+00:00",
+  "response_id": "gen-1785629077-fdK1wpxylD0E0ZX9X1Nz",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629077,
+  "finish_reason": "stop",
+  "trace_text": "Emani has $150.\nEmani has $30 more than Howard.\nSo, Howard has $150 - $30 = $120.\nThe total amount of money they have together is $150 + $120 = $270.\nWhen they share the money equally, each gets $270 / 2 = $135.\nFinal answer: 135.",
+  "usage": {
+    "prompt_tokens": 93,
+    "completion_tokens": 90,
+    "total_tokens": 183
+  },
+  "extracted_answer_text": "135.",
+  "extracted_answer": "135",
+  "gold_answer": "135",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

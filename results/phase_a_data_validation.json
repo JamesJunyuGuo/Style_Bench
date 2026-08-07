@@ -1,0 +1,53 @@
+{
+  "status": "ok",
+  "data_dir": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a",
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/base_mean_initialized",
+  "pad_mode": "no_padding",
+  "loss_mask_dtype": "torch.float32",
+  "max_length": 2048,
+  "overall_observed_max_token_length": 1177,
+  "files": {
+    "train_pause_uniform_k2.parquet": {
+      "row_count": 2441,
+      "max_token_length": 931,
+      "total_pause_tokens": 51844,
+      "weighted_dataset_samples_checked": 3
+    },
+    "train_pause_uniform_k4.parquet": {
+      "row_count": 2441,
+      "max_token_length": 1013,
+      "total_pause_tokens": 103688,
+      "weighted_dataset_samples_checked": 3
+    },
+    "train_pause_uniform_k8.parquet": {
+      "row_count": 2441,
+      "max_token_length": 1177,
+      "total_pause_tokens": 207376,
+      "weighted_dataset_samples_checked": 3
+    },
+    "train_reweight_nll_lambda_2.parquet": {
+      "row_count": 2441,
+      "max_token_length": 849,
+      "total_pause_tokens": 0,
+      "weighted_dataset_samples_checked": 3
+    },
+    "train_reweight_nll_lambda_4.parquet": {
+      "row_count": 2441,
+      "max_token_length": 849,
+      "total_pause_tokens": 0,
+      "weighted_dataset_samples_checked": 3
+    },
+    "train_reweight_nll_lambda_8.parquet": {
+      "row_count": 2441,
+      "max_token_length": 849,
+      "total_pause_tokens": 0,
+      "weighted_dataset_samples_checked": 3
+    },
+    "train_standard.parquet": {
+      "row_count": 2441,
+      "max_token_length": 849,
+      "total_pause_tokens": 0,
+      "weighted_dataset_samples_checked": 3
+    }
+  }
+}

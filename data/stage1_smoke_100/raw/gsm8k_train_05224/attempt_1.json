@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05224",
+  "source_index": 5224,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:36.761131+00:00",
+  "response_id": "gen-1785629235-2FKWsEjtDW2QLj7aJf7G",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629235,
+  "finish_reason": "stop",
+  "trace_text": "To determine the weight of each of the remaining two statues, we need to follow these steps:\n\n1. Calculate the total weight of the marble used for the statues.\n2. Subtract the weight of the discarded marble from the original block of marble to find the weight used for the statues.\n3. Subtract the weights of the first and second statues from the total weight used for the statues.\n4. Divide the remaining weight by 2 to find the weight of each of the remaining statues.\n\nLet's go through these steps in detail:\n\n1. The original block of marble weighed 80 pounds.\n2. The marble discarded after carving weighed 22 pounds.\n3. The weight of the marble used for the statues is:\n   \\[\n   80 \\text{ pounds} - 22 \\text{ pounds} = 58 \\text{ pounds}\n   \\]\n4. The first statue weighed 10 pounds and the second statue weighed 18 pounds. The total weight of these two statues is:\n   \\[\n   10 \\text{ pounds} + 18 \\text{ pounds} = 28 \\text{ pounds}\n   \\]\n5. The weight of the marble used for the remaining two statues is:\n   \\[\n   58 \\text{ pounds} - 28 \\text{ pounds} = 30 \\text{ pounds}\n   \\]\n6. Since the remaining two statues weigh the same amount, the weight of each statue is:\n   \\[\n   \\frac{30 \\text{ pounds}}{2} = 15 \\text{ pounds}\n   \\]\n\nFinal answer: 15.",
+  "usage": {
+    "prompt_tokens": 139,
+    "completion_tokens": 343,
+    "total_tokens": 482
+  },
+  "extracted_answer_text": "15.",
+  "extracted_answer": "15",
+  "gold_answer": "15",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

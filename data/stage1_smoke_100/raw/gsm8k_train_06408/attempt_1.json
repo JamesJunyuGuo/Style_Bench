@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06408",
+  "source_index": 6408,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:09:00.294663+00:00",
+  "response_id": "gen-1785629319-h9yzLiK1biMuE6EdeOcb",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629319,
+  "finish_reason": "stop",
+  "trace_text": "Let's define the variables first:\nLet \\( p \\) be the time Annie spent planning the diorama in minutes.\nLet \\( b \\) be the time Annie spent building the diorama in minutes.\n\nAccording to the problem, the time spent building the diorama is three times the time spent planning minus 5 minutes:\n\\[ b = 3p - 5 \\]\n\nThe total time spent on the diorama is the sum of the time spent planning and the time spent building:\n\\[ p + b = 67 \\]\n\nNow, substitute the expression for \\( b \\) from the first equation into the second equation:\n\\[ p + (3p - 5) = 67 \\]\n\nCombine like terms:\n\\[ 4p - 5 = 67 \\]\n\nAdd 5 to both sides to isolate the term with \\( p \\):\n\\[ 4p = 72 \\]\n\nDivide both sides by 4 to solve for \\( p \\):\n\\[ p = 18 \\]\n\nNow that we know \\( p \\), we can find \\( b \\) using the first equation:\n\\[ b = 3p - 5 \\]\n\\[ b = 3(18) - 5 \\]\n\\[ b = 54 - 5 \\]\n\\[ b = 49 \\]\n\nTherefore, the time Annie spent building the diorama is:\nFinal answer: 49.",
+  "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 290,
+    "total_tokens": 405
+  },
+  "extracted_answer_text": "49.",
+  "extracted_answer": "49",
+  "gold_answer": "49",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

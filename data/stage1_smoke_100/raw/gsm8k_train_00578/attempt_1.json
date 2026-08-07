@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00578",
+  "source_index": 578,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:58.127963+00:00",
+  "response_id": "gen-1785629024-ngamhyYaQFVXP3gI4g8F",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629024,
+  "finish_reason": "stop",
+  "trace_text": "First, determine the number of trout Bucky caught this Sunday.\n60% of 5 fish are trout: 5 * 0.60 = 3 trout\n\nNext, determine the number of blue-gill Bucky caught this Sunday.\nThe rest of the fish were blue-gill: 5 - 3 = 2 blue-gill\n\nCalculate the money earned from the trout.\nMoney from trout: 3 trout * $5/trout = $15\n\nCalculate the money earned from the blue-gill.\nMoney from blue-gill: 2 blue-gill * $4/blue-gill = $8\n\nFind the total money earned this Sunday.\nTotal money earned this Sunday: $15 + $8 = $23\n\nAdd the money earned this Sunday to the money earned last weekend.\nTotal money earned so far: $35 + $23 = $58\n\nDetermine how much more money Bucky needs to save to buy the game.\nCost of the game: $60\nMoney needed: $60 - $58 = $2\n\nFinal answer: 2",
+  "usage": {
+    "prompt_tokens": 144,
+    "completion_tokens": 229,
+    "total_tokens": 373
+  },
+  "extracted_answer_text": "2",
+  "extracted_answer": "2",
+  "gold_answer": "2",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

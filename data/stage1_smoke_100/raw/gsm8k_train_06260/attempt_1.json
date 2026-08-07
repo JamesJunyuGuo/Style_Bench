@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06260",
+  "source_index": 6260,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:08:34.044166+00:00",
+  "response_id": "gen-1785629300-BruRmT8ljtRosh50hoFJ",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629300,
+  "finish_reason": "stop",
+  "trace_text": "Sandra initially saved $10.\nHer mother gave her an additional $4.\nHer father gave her twice as much as her mother, which is 2 * $4 = $8.\nThe total amount of money Sandra has is $10 + $4 + $8 = $22.\nOne candy costs $0.5, and Sandra wants to buy 14 candies, so the total cost for candies is 14 * $0.5 = $7.\nOne jelly bean costs $0.2, and Sandra wants to buy 20 jelly beans, so the total cost for jelly beans is 20 * $0.2 = $4.\nThe total cost for both candies and jelly beans is $7 + $4 = $11.\nAfter the purchase, Sandra will be left with $22 - $11 = $11.\nFinal answer: 11.",
+  "usage": {
+    "prompt_tokens": 135,
+    "completion_tokens": 186,
+    "total_tokens": 321
+  },
+  "extracted_answer_text": "11.",
+  "extracted_answer": "11",
+  "gold_answer": "11",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

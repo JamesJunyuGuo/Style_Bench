@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03239",
+  "source_index": 3239,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:56.892578+00:00",
+  "response_id": "gen-1785629139-iZmPmOV6289SQtcwFCJs",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629139,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to determine the total cost of the accident.\nThe total cost is the sum of the property damage and the medical bills.\nThe property damage is $40,000.\nThe medical bills are $70,000.\nTherefore, the total cost is $40,000 + $70,000 = $110,000.\nCarl's insurance company will pay 80% of the total cost.\nTo find out how much the insurance will pay, we calculate 80% of $110,000.\n80% of $110,000 is 0.80 * $110,000 = $88,000.\nCarl is responsible for paying the remaining 20%.\nTo find out how much Carl has to pay, we calculate 20% of $110,000.\n20% of $110,000 is 0.20 * $110,000 = $22,000.\nTherefore, Carl personally owes $22,000.\nFinal answer: $22,000.",
+  "usage": {
+    "prompt_tokens": 119,
+    "completion_tokens": 258,
+    "total_tokens": 377
+  },
+  "extracted_answer_text": "$22,000.",
+  "extracted_answer": "22000",
+  "gold_answer": "22000",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

@@ -1,0 +1,96 @@
+{
+  "created_at_utc": "2026-08-02T03:28:13.582788+00:00",
+  "finished_at_utc": "2026-08-02T05:09:33.383933+00:00",
+  "limit": 3000,
+  "selected_problem_count": 3000,
+  "seed": 20260801,
+  "num_shards": 10,
+  "teacher_model": "qwen/qwen-2.5-72b-instruct",
+  "student_tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+  "student_tokenizer_resolved": "/anvil/scratch/x-jguo7/cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "gsm8k_train_arrow": "/anvil/scratch/x-jguo7/cache/huggingface/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-train.arrow",
+  "attempted_problems": 3000,
+  "retained_problems": 2941,
+  "failed_problems": 59,
+  "retention_rate": 0.9803333333333333,
+  "total_api_attempts": 3243,
+  "api_error_attempts": 18,
+  "retry_count_distribution": {
+    "count": 2941,
+    "min": 0,
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 1.0,
+    "max": 3
+  },
+  "step_count_distribution": {
+    "count": 2941,
+    "min": 3,
+    "p50": 9.0,
+    "p90": 17.0,
+    "p95": 20.0,
+    "p99": 27.0,
+    "max": 41
+  },
+  "raw_step_count_distribution": {
+    "count": 2941,
+    "min": 3,
+    "p50": 9.0,
+    "p90": 18.0,
+    "p95": 21.0,
+    "p99": 31.0,
+    "max": 65
+  },
+  "merged_fragment_line_total": 785,
+  "split_status_counts": {
+    "merged_fragments": 130,
+    "ok": 2811
+  },
+  "trace_token_length_distribution": {
+    "count": 2941,
+    "min": 52,
+    "p50": 166.0,
+    "p90": 284.0,
+    "p95": 336.0,
+    "p99": 445.0,
+    "max": 733
+  },
+  "sft_standard_token_length_distribution": {
+    "count": 2941,
+    "min": 113,
+    "p50": 255.0,
+    "p90": 393.0,
+    "p95": 450.0,
+    "p99": 556.9999999999995,
+    "max": 849
+  },
+  "sft_pause_uniform_k8_token_length_distribution": {
+    "count": 2941,
+    "min": 153,
+    "p50": 333.0,
+    "p90": 523.0,
+    "p95": 599.0,
+    "p99": 785.3999999999992,
+    "max": 1177
+  },
+  "compaction": {
+    "raw_attempts_file": "raw_attempts.jsonl",
+    "raw_attempt_rows": 3243,
+    "individual_raw_files_removed": true
+  },
+  "step_reprocessing": {
+    "processed_at_utc": "2026-08-02T06:23:43.355563+00:00",
+    "rule": "merge pure math delimiters or lines with fewer than 3 alphanumeric characters",
+    "overlap_fix": "pending math opener plus short formula anchors a new step",
+    "changed_problem_count": 5,
+    "changed_problem_ids": [
+      "gsm8k_train_00261",
+      "gsm8k_train_02116",
+      "gsm8k_train_02406",
+      "gsm8k_train_05301",
+      "gsm8k_train_05352"
+    ],
+    "remaining_overlapping_span_count": 0
+  }
+}

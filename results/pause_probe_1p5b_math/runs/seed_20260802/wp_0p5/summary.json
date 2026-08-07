@@ -1,0 +1,28 @@
+{
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_1p5b_math/seed_20260802/wp_0p5/global_step_100/huggingface",
+  "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe_1p5b_math/emission_eval.jsonl",
+  "pause_token_weight": 0.5,
+  "training_seed": 20260802,
+  "data_split_seed": 20260802,
+  "generation_mode": "greedy",
+  "sample_count": 64,
+  "parsed_sample_count": 64,
+  "unparsed_sample_count": 0,
+  "training_k": 8,
+  "sample_emission_rate": 0.0,
+  "mean_pause_tokens_per_step": 0.0,
+  "mean_to_training_k_ratio": 0.0,
+  "cap_activated_samples": 0,
+  "cap_activation_rate": 0.0,
+  "reliability_thresholds": {
+    "min_sample_emission_rate": 0.95,
+    "mean_to_training_k_ratio_interval": [
+      0.75,
+      1.25
+    ],
+    "required_cap_activated_samples": 0
+  },
+  "reliable_emission": false,
+  "accuracy_computed": false,
+  "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_1p5b_math/runs/seed_20260802/wp_0p5/generations.jsonl"
+}

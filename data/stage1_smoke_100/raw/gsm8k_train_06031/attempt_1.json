@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06031",
+  "source_index": 6031,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:08:13.671780+00:00",
+  "response_id": "gen-1785629280-YgVVFRYxnA53GwxwDjrk",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629280,
+  "finish_reason": "stop",
+  "trace_text": "Let Sam's age be represented by S.\nLet Drew's age be represented by D.\nWe know from the problem that the sum of their ages is 54, so we can write the equation: S + D = 54.\nWe also know that Sam is half of Drew's age, which gives us the equation: S = 0.5D.\nWe can substitute the second equation into the first equation to solve for D: 0.5D + D = 54.\nCombining like terms gives us: 1.5D = 54.\nTo find D, we divide both sides by 1.5: D = 54 / 1.5.\nCalculating the division, we get: D = 36.\nNow that we know Drew's age is 36, we can find Sam's age using the equation S = 0.5D: S = 0.5 * 36.\nCalculating the multiplication, we get: S = 18.\nFinal answer: 18.",
+  "usage": {
+    "prompt_tokens": 80,
+    "completion_tokens": 219,
+    "total_tokens": 299
+  },
+  "extracted_answer_text": "18.",
+  "extracted_answer": "18",
+  "gold_answer": "18",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

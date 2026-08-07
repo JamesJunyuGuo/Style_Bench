@@ -1,0 +1,20 @@
+{
+  "problem_count": 400,
+  "point_difference": 0.014166666666666668,
+  "ci95_low": -0.01083333333333333,
+  "ci95_high": 0.03916666666666667,
+  "bootstrap_seed": 20260802,
+  "bootstrap_replicates": 10000,
+  "standard_significantly_better": false,
+  "criterion": "paired problem-cluster bootstrap 95% CI lower bound > 0",
+  "base_accuracy": 0.7891666666666667,
+  "standard_accuracy": 0.8033333333333335,
+  "base_files": [
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/precondition/base/seed_20260802/generations.jsonl",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/precondition/base/seed_20260803/generations.jsonl"
+  ],
+  "standard_files": [
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/standard_diagnostic_test/lr2em6_steps114/seed_20260802/generations.jsonl",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/standard_diagnostic_test/lr2em6_steps114/seed_20260803/generations.jsonl"
+  ]
+}

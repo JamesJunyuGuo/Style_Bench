@@ -1,0 +1,718 @@
+{
+  "weights_in_ascending_order": [
+    0.01,
+    0.05,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "training_seeds": [
+    20260802,
+    20260803,
+    20260804
+  ],
+  "data_split_seed": 20260802,
+  "training_k": 8,
+  "eval_samples_per_seed_weight": 64,
+  "generation_mode": "greedy",
+  "reliability_rule": "every seed independently has emission_rate>=0.95, mean/k in [0.75,1.25], and zero consecutive-32 cap activations",
+  "selection_rule": "smallest weight reliable for every training seed; accuracy excluded",
+  "per_weight": [
+    {
+      "pause_token_weight": 0.01,
+      "training_seeds": [
+        20260802,
+        20260803,
+        20260804
+      ],
+      "seed_count": 3,
+      "sample_emission_rate": {
+        "mean": 0.9739583333333334,
+        "min": 0.9375,
+        "max": 1.0,
+        "range": 0.0625
+      },
+      "mean_pause_tokens_per_step": {
+        "mean": 6.770907731052536,
+        "min": 6.41409691629956,
+        "max": 6.976470588235294,
+        "range": 0.5623736719357346
+      },
+      "mean_to_training_k_ratio": {
+        "mean": 0.846363466381567,
+        "min": 0.801762114537445,
+        "max": 0.8720588235294118,
+        "range": 0.07029670899196683
+      },
+      "cap_activated_samples_total": 0,
+      "all_seeds_reliable": false,
+      "per_seed": [
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p01/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.01,
+          "training_seed": 20260802,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 0.984375,
+          "mean_pause_tokens_per_step": 6.922155688622754,
+          "mean_to_training_k_ratio": 0.8652694610778443,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260802/wp_0p01/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260803/wp_0p01/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.01,
+          "training_seed": 20260803,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 61,
+          "unparsed_sample_count": 3,
+          "training_k": 8,
+          "sample_emission_rate": 0.9375,
+          "mean_pause_tokens_per_step": 6.41409691629956,
+          "mean_to_training_k_ratio": 0.801762114537445,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": false,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260803/wp_0p01/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260804/wp_0p01/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.01,
+          "training_seed": 20260804,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 6.976470588235294,
+          "mean_to_training_k_ratio": 0.8720588235294118,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260804/wp_0p01/generations.jsonl"
+        }
+      ]
+    },
+    {
+      "pause_token_weight": 0.05,
+      "training_seeds": [
+        20260802,
+        20260803,
+        20260804
+      ],
+      "seed_count": 3,
+      "sample_emission_rate": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "range": 0.0
+      },
+      "mean_pause_tokens_per_step": {
+        "mean": 7.848162434735443,
+        "min": 7.749608763693271,
+        "max": 7.9258114374034,
+        "range": 0.17620267371012943
+      },
+      "mean_to_training_k_ratio": {
+        "mean": 0.9810203043419303,
+        "min": 0.9687010954616588,
+        "max": 0.990726429675425,
+        "range": 0.02202533421376618
+      },
+      "cap_activated_samples_total": 0,
+      "all_seeds_reliable": true,
+      "per_seed": [
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p05/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.05,
+          "training_seed": 20260802,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 7.869067103109656,
+          "mean_to_training_k_ratio": 0.983633387888707,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260802/wp_0p05/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260803/wp_0p05/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.05,
+          "training_seed": 20260803,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 7.9258114374034,
+          "mean_to_training_k_ratio": 0.990726429675425,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260803/wp_0p05/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260804/wp_0p05/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.05,
+          "training_seed": 20260804,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 7.749608763693271,
+          "mean_to_training_k_ratio": 0.9687010954616588,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260804/wp_0p05/generations.jsonl"
+        }
+      ]
+    },
+    {
+      "pause_token_weight": 0.2,
+      "training_seeds": [
+        20260802,
+        20260803,
+        20260804
+      ],
+      "seed_count": 3,
+      "sample_emission_rate": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "range": 0.0
+      },
+      "mean_pause_tokens_per_step": {
+        "mean": 6.687607046467806,
+        "min": 4.097812097812098,
+        "max": 8.057866184448462,
+        "range": 3.9600540866363643
+      },
+      "mean_to_training_k_ratio": {
+        "mean": 0.8359508808084758,
+        "min": 0.5122265122265123,
+        "max": 1.0072332730560578,
+        "range": 0.49500676082954553
+      },
+      "cap_activated_samples_total": 0,
+      "all_seeds_reliable": false,
+      "per_seed": [
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p2/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.2,
+          "training_seed": 20260802,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 4.097812097812098,
+          "mean_to_training_k_ratio": 0.5122265122265123,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": false,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260802/wp_0p2/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260803/wp_0p2/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.2,
+          "training_seed": 20260803,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 7.9071428571428575,
+          "mean_to_training_k_ratio": 0.9883928571428572,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260803/wp_0p2/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260804/wp_0p2/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.2,
+          "training_seed": 20260804,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 8.057866184448462,
+          "mean_to_training_k_ratio": 1.0072332730560578,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260804/wp_0p2/generations.jsonl"
+        }
+      ]
+    },
+    {
+      "pause_token_weight": 0.5,
+      "training_seeds": [
+        20260802,
+        20260803,
+        20260804
+      ],
+      "seed_count": 3,
+      "sample_emission_rate": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "range": 0.0
+      },
+      "mean_pause_tokens_per_step": {
+        "mean": 7.862147084578917,
+        "min": 7.603007518796993,
+        "max": 8.0,
+        "range": 0.39699248120300723
+      },
+      "mean_to_training_k_ratio": {
+        "mean": 0.9827683855723647,
+        "min": 0.9503759398496241,
+        "max": 1.0,
+        "range": 0.049624060150375904
+      },
+      "cap_activated_samples_total": 0,
+      "all_seeds_reliable": true,
+      "per_seed": [
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p5/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.5,
+          "training_seed": 20260802,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 7.603007518796993,
+          "mean_to_training_k_ratio": 0.9503759398496241,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260802/wp_0p5/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260803/wp_0p5/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.5,
+          "training_seed": 20260803,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 7.983433734939759,
+          "mean_to_training_k_ratio": 0.9979292168674698,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260803/wp_0p5/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260804/wp_0p5/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 0.5,
+          "training_seed": 20260804,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 8.0,
+          "mean_to_training_k_ratio": 1.0,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260804/wp_0p5/generations.jsonl"
+        }
+      ]
+    },
+    {
+      "pause_token_weight": 1.0,
+      "training_seeds": [
+        20260802,
+        20260803,
+        20260804
+      ],
+      "seed_count": 3,
+      "sample_emission_rate": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "range": 0.0
+      },
+      "mean_pause_tokens_per_step": {
+        "mean": 8.140633434773067,
+        "min": 8.0,
+        "max": 8.37370753323486,
+        "range": 0.3737075332348603
+      },
+      "mean_to_training_k_ratio": {
+        "mean": 1.0175791793466333,
+        "min": 1.0,
+        "max": 1.0467134416543575,
+        "range": 0.046713441654357535
+      },
+      "cap_activated_samples_total": 0,
+      "all_seeds_reliable": true,
+      "per_seed": [
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_1p0/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 1.0,
+          "training_seed": 20260802,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 8.048192771084338,
+          "mean_to_training_k_ratio": 1.0060240963855422,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260802/wp_1p0/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260803/wp_1p0/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 1.0,
+          "training_seed": 20260803,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 8.37370753323486,
+          "mean_to_training_k_ratio": 1.0467134416543575,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260803/wp_1p0/generations.jsonl"
+        },
+        {
+          "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260804/wp_1p0/global_step_100/huggingface",
+          "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+          "pause_token_weight": 1.0,
+          "training_seed": 20260804,
+          "data_split_seed": 20260802,
+          "generation_mode": "greedy",
+          "sample_count": 64,
+          "parsed_sample_count": 64,
+          "unparsed_sample_count": 0,
+          "training_k": 8,
+          "sample_emission_rate": 1.0,
+          "mean_pause_tokens_per_step": 8.0,
+          "mean_to_training_k_ratio": 1.0,
+          "cap_activated_samples": 0,
+          "cap_activation_rate": 0.0,
+          "reliability_thresholds": {
+            "min_sample_emission_rate": 0.95,
+            "mean_to_training_k_ratio_interval": [
+              0.75,
+              1.25
+            ],
+            "required_cap_activated_samples": 0
+          },
+          "reliable_emission": true,
+          "accuracy_computed": false,
+          "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260804/wp_1p0/generations.jsonl"
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "pause_token_weight": 0.05,
+    "training_seeds": [
+      20260802,
+      20260803,
+      20260804
+    ],
+    "seed_count": 3,
+    "sample_emission_rate": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "range": 0.0
+    },
+    "mean_pause_tokens_per_step": {
+      "mean": 7.848162434735443,
+      "min": 7.749608763693271,
+      "max": 7.9258114374034,
+      "range": 0.17620267371012943
+    },
+    "mean_to_training_k_ratio": {
+      "mean": 0.9810203043419303,
+      "min": 0.9687010954616588,
+      "max": 0.990726429675425,
+      "range": 0.02202533421376618
+    },
+    "cap_activated_samples_total": 0,
+    "all_seeds_reliable": true,
+    "per_seed": [
+      {
+        "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p05/global_step_100/huggingface",
+        "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+        "pause_token_weight": 0.05,
+        "training_seed": 20260802,
+        "data_split_seed": 20260802,
+        "generation_mode": "greedy",
+        "sample_count": 64,
+        "parsed_sample_count": 64,
+        "unparsed_sample_count": 0,
+        "training_k": 8,
+        "sample_emission_rate": 1.0,
+        "mean_pause_tokens_per_step": 7.869067103109656,
+        "mean_to_training_k_ratio": 0.983633387888707,
+        "cap_activated_samples": 0,
+        "cap_activation_rate": 0.0,
+        "reliability_thresholds": {
+          "min_sample_emission_rate": 0.95,
+          "mean_to_training_k_ratio_interval": [
+            0.75,
+            1.25
+          ],
+          "required_cap_activated_samples": 0
+        },
+        "reliable_emission": true,
+        "accuracy_computed": false,
+        "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260802/wp_0p05/generations.jsonl"
+      },
+      {
+        "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260803/wp_0p05/global_step_100/huggingface",
+        "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+        "pause_token_weight": 0.05,
+        "training_seed": 20260803,
+        "data_split_seed": 20260802,
+        "generation_mode": "greedy",
+        "sample_count": 64,
+        "parsed_sample_count": 64,
+        "unparsed_sample_count": 0,
+        "training_k": 8,
+        "sample_emission_rate": 1.0,
+        "mean_pause_tokens_per_step": 7.9258114374034,
+        "mean_to_training_k_ratio": 0.990726429675425,
+        "cap_activated_samples": 0,
+        "cap_activation_rate": 0.0,
+        "reliability_thresholds": {
+          "min_sample_emission_rate": 0.95,
+          "mean_to_training_k_ratio_interval": [
+            0.75,
+            1.25
+          ],
+          "required_cap_activated_samples": 0
+        },
+        "reliable_emission": true,
+        "accuracy_computed": false,
+        "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260803/wp_0p05/generations.jsonl"
+      },
+      {
+        "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe_multiseed/seed_20260804/wp_0p05/global_step_100/huggingface",
+        "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+        "pause_token_weight": 0.05,
+        "training_seed": 20260804,
+        "data_split_seed": 20260802,
+        "generation_mode": "greedy",
+        "sample_count": 64,
+        "parsed_sample_count": 64,
+        "unparsed_sample_count": 0,
+        "training_k": 8,
+        "sample_emission_rate": 1.0,
+        "mean_pause_tokens_per_step": 7.749608763693271,
+        "mean_to_training_k_ratio": 0.9687010954616588,
+        "cap_activated_samples": 0,
+        "cap_activation_rate": 0.0,
+        "reliability_thresholds": {
+          "min_sample_emission_rate": 0.95,
+          "mean_to_training_k_ratio_interval": [
+            0.75,
+            1.25
+          ],
+          "required_cap_activated_samples": 0
+        },
+        "reliable_emission": true,
+        "accuracy_computed": false,
+        "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/runs/seed_20260804/wp_0p05/generations.jsonl"
+      }
+    ]
+  },
+  "p_max": 328,
+  "pause_total_weight_C": 16.400000000000002,
+  "pause_count_fidelity_metric": "mean_to_training_k_ratio is tracked as an early indicator for SPEC section 3.4",
+  "all_generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe_multiseed/all_generations.jsonl",
+  "generation_row_count": 960,
+  "run_results_pruned_after_validation": true
+}

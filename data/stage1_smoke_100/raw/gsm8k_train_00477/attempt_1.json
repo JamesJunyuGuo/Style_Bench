@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00477",
+  "source_index": 477,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:45.621240+00:00",
+  "response_id": "gen-1785629017-5IfNA9OYfiqy6kqroyEj",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629017,
+  "finish_reason": "stop",
+  "trace_text": "First, calculate the total number of people invited by the bride and groom from their families.\nEach couple consists of 2 people.\nThe bride invited 20 couples, which is 20 * 2 = 40 people.\nThe groom also invited 20 couples, which is 20 * 2 = 40 people.\nAdd the number of family members invited by the bride and groom: 40 + 40 = 80 people.\nSubtract the number of family members from the total number of guests to find the number of friends: 180 - 80 = 100 friends.\nFinal answer: 100.",
+  "usage": {
+    "prompt_tokens": 98,
+    "completion_tokens": 140,
+    "total_tokens": 238
+  },
+  "extracted_answer_text": "100.",
+  "extracted_answer": "100",
+  "gold_answer": "100",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

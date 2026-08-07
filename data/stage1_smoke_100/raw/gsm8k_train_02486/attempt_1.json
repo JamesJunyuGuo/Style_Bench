@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02486",
+  "source_index": 2486,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:28.589673+00:00",
+  "response_id": "gen-1785629114-muJaD0Xu0ZiGjMu6rTXL",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629114,
+  "finish_reason": "stop",
+  "trace_text": "First, we calculate the total number of pages Joanna reads on Monday.\nJoanna reads 16 pages per hour, and she reads for 3 hours on Monday.\n16 pages/hour * 3 hours = 48 pages\n\nNext, we calculate the total number of pages Joanna reads on Tuesday.\nJoanna reads 16 pages per hour, and she reads for 6.5 hours on Tuesday.\n16 pages/hour * 6.5 hours = 104 pages\n\nThen, we find the total number of pages Joanna has read by the end of Tuesday.\n48 pages (Monday) + 104 pages (Tuesday) = 152 pages\n\nNow, we determine the number of pages left for Joanna to read.\n248 pages (total) - 152 pages (read) = 96 pages\n\nWe then calculate how many more hours Joanna needs to read to finish the book.\n96 pages / 16 pages/hour = 6 hours\n\nFinal answer: 6.",
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 216,
+    "total_tokens": 328
+  },
+  "extracted_answer_text": "6.",
+  "extracted_answer": "6",
+  "gold_answer": "6",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

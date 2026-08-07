@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00282",
+  "source_index": 282,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:44.142395+00:00",
+  "response_id": "gen-1785629017-9WnPjRKvLvKq8018LSYx",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629017,
+  "finish_reason": "stop",
+  "trace_text": "Kristoff has 85 stickers.\nRiku has 25 times more stickers than Kristoff.\nTo find out how many more stickers Riku has, we multiply Kristoff's number of stickers by 25: 85 * 25 = 2125.\nTo find the total number of stickers Riku has, we add the extra stickers to Kristoff's amount: 2125 + 85 = 2210.\nFinal answer: 2210.",
+  "usage": {
+    "prompt_tokens": 85,
+    "completion_tokens": 106,
+    "total_tokens": 191
+  },
+  "extracted_answer_text": "2210.",
+  "extracted_answer": "2210",
+  "gold_answer": "2210",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

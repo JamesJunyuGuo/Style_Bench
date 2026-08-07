@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00623",
+  "source_index": 623,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:17.669397+00:00",
+  "response_id": "gen-1785629032-af03UjvznylHlxFMEHgz",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629032,
+  "finish_reason": "stop",
+  "trace_text": "To find out how many cups of lemonade are in the pitcher, we first need to determine the total amount of each ingredient used per drink and then scale it to the total volume of the drink in the pitcher.\n\n1. Determine the total volume of one drink:\n   - Iced tea: \\( \\frac{1}{4} \\) cup\n   - Lemonade: \\( 1 \\frac{1}{4} \\) cups = \\( \\frac{5}{4} \\) cups\n   - Total volume of one drink: \\( \\frac{1}{4} + \\frac{5}{4} = \\frac{6}{4} = \\frac{3}{2} \\) cups\n\n2. Calculate the number of drinks in the pitcher:\n   - The pitcher contains 18 cups of the drink.\n   - Number of drinks: \\( \\frac{18 \\text{ cups}}{\\frac{3}{2} \\text{ cups per drink}} = 18 \\times \\frac{2}{3} = 12 \\) drinks\n\n3. Calculate the total amount of lemonade in the pitcher:\n   - Each drink contains \\( \\frac{5}{4} \\) cups of lemonade.\n   - Total lemonade: \\( 12 \\text{ drinks} \\times \\frac{5}{4} \\text{ cups per drink} = 12 \\times 1.25 = 15 \\) cups\n\nFinal answer: 15.",
+  "usage": {
+    "prompt_tokens": 125,
+    "completion_tokens": 312,
+    "total_tokens": 437
+  },
+  "extracted_answer_text": "15.",
+  "extracted_answer": "15",
+  "gold_answer": "15",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

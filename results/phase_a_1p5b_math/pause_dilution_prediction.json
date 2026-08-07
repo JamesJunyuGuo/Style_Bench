@@ -1,0 +1,44 @@
+{
+  "trace_count": 6434,
+  "pause_budget": 64,
+  "supervised_response_token_N": {
+    "mean": 467.9222878458191,
+    "std": 234.79251389132884,
+    "quantiles": {
+      "0.0": 50.0,
+      "0.25": 283.0,
+      "0.5": 422.0,
+      "0.75": 617.0,
+      "0.9": 831.0,
+      "0.95": 937.0,
+      "0.99": 1026.0,
+      "1.0": 1026.0
+    }
+  },
+  "per_sequence_dilution_N_over_N_plus_B": {
+    "mean": 0.8523613840054096,
+    "std": 0.07128055212088708,
+    "quantiles": {
+      "0.0": 0.43859649122807015,
+      "0.25": 0.8155619596541787,
+      "0.5": 0.8683127572016461,
+      "0.75": 0.9060205580029369,
+      "0.9": 0.9284916201117318,
+      "0.95": 0.936063936063936,
+      "0.99": 0.9412844036697248,
+      "1.0": 0.9412844036697248
+    }
+  },
+  "corpus_weighted_dilution_factor": 0.8796816725631342,
+  "selected_standard_lr": 4e-06,
+  "predicted_pause_lr_if_pure_dilution": 4.5470993937445274e-06,
+  "prediction_rule": "LR_pause*=LR_standard*/(sum(N)/sum(N+B))",
+  "schema_version": 1,
+  "status": "pre_registered_before_lower_LR_outputs",
+  "counts_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/reweight/supervised_response_token_counts.jsonl",
+  "rough_prior_from_N_approx_500": 4.5e-06,
+  "falsification_reading": {
+    "near_prediction": "supports denominator dilution as the main cause of the B=64 regression",
+    "far_from_prediction": "requires an additional mechanism beyond denominator dilution"
+  }
+}

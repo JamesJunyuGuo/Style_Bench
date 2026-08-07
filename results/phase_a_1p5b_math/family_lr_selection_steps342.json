@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "selection_split": "frozen_math_dev_500",
+  "selection_metric": "pooled exact-answer accuracy",
+  "optimizer_steps": 342,
+  "run_seeds": [
+    20260802,
+    20260803
+  ],
+  "samples_per_problem": 3,
+  "equal_tuning_budget_per_family": "2 LR candidates x 2 seeds",
+  "tie_break": "retain the declared family anchor",
+  "standard": {
+    "candidate_lrs": [
+      2e-06,
+      4e-06
+    ],
+    "candidates": [
+      {
+        "lr": 2e-06,
+        "seed_accuracies": [
+          0.5253333333333333,
+          0.5266666666666666
+        ],
+        "pooled_accuracy": 0.526,
+        "correct": 1578,
+        "sample_count": 3000,
+        "truncated": 7,
+        "truncation_rate": 0.0023333333333333335,
+        "summary_files": [
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/standard_duration/steps_342/seed_20260802/summary.json",
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/standard_duration/steps_342/seed_20260803/summary.json"
+        ]
+      },
+      {
+        "lr": 4e-06,
+        "seed_accuracies": [
+          0.54,
+          0.524
+        ],
+        "pooled_accuracy": 0.532,
+        "correct": 1596,
+        "sample_count": 3000,
+        "truncated": 5,
+        "truncation_rate": 0.0016666666666666668,
+        "summary_files": [
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/standard/lr4em6_steps342/seed_20260802/summary.json",
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/standard/lr4em6_steps342/seed_20260803/summary.json"
+        ]
+      }
+    ],
+    "selected": {
+      "lr": 4e-06,
+      "seed_accuracies": [
+        0.54,
+        0.524
+      ],
+      "pooled_accuracy": 0.532,
+      "correct": 1596,
+      "sample_count": 3000,
+      "truncated": 5,
+      "truncation_rate": 0.0016666666666666668,
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/standard/lr4em6_steps342/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/standard/lr4em6_steps342/seed_20260803/summary.json"
+      ]
+    }
+  },
+  "pause": {
+    "neutral_arm": "pause_uniform",
+    "pause_budget": 64,
+    "pause_weight": 1.0,
+    "candidate_lrs": [
+      1e-05,
+      2e-05
+    ],
+    "candidates": [
+      {
+        "lr": 1e-05,
+        "seed_accuracies": [
+          0.4713333333333333,
+          0.488
+        ],
+        "pooled_accuracy": 0.4796666666666667,
+        "correct": 1439,
+        "sample_count": 3000,
+        "truncated": 4,
+        "truncation_rate": 0.0013333333333333333,
+        "seed_pause_emission_rates": [
+          1.0,
+          1.0
+        ],
+        "pooled_pause_emission_rate": 1.0,
+        "seed_mean_pause_counts": [
+          68.54933333333334,
+          57.804
+        ],
+        "pooled_mean_pause_count": 63.17666666666667,
+        "pooled_mean_pause_count_over_B": 0.9871354166666667,
+        "cap_activated_samples": 2,
+        "all_seeds_nonzero_emission": true,
+        "pause_position_mean_nll": 0.04080422263331229,
+        "non_pause_position_mean_nll": 0.037470390385015304,
+        "loss_diagnostic_files": [
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260802/pause_position_loss.json",
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260803/pause_position_loss.json"
+        ],
+        "summary_files": [
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260802/summary.json",
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260803/summary.json"
+        ]
+      },
+      {
+        "lr": 2e-05,
+        "seed_accuracies": [
+          0.4046666666666667,
+          0.4166666666666667
+        ],
+        "pooled_accuracy": 0.4106666666666667,
+        "correct": 1232,
+        "sample_count": 3000,
+        "truncated": 5,
+        "truncation_rate": 0.0016666666666666668,
+        "seed_pause_emission_rates": [
+          1.0,
+          1.0
+        ],
+        "pooled_pause_emission_rate": 1.0,
+        "seed_mean_pause_counts": [
+          62.300666666666665,
+          62.216
+        ],
+        "pooled_mean_pause_count": 62.25833333333333,
+        "pooled_mean_pause_count_over_B": 0.9727864583333333,
+        "cap_activated_samples": 1,
+        "all_seeds_nonzero_emission": true,
+        "pause_position_mean_nll": 0.03842771459091665,
+        "non_pause_position_mean_nll": 0.028605773123062676,
+        "loss_diagnostic_files": [
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr2em5_steps342/seed_20260802/pause_position_loss.json",
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr2em5_steps342/seed_20260803/pause_position_loss.json"
+        ],
+        "summary_files": [
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr2em5_steps342/seed_20260802/summary.json",
+          "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr2em5_steps342/seed_20260803/summary.json"
+        ]
+      }
+    ],
+    "selected": {
+      "lr": 1e-05,
+      "seed_accuracies": [
+        0.4713333333333333,
+        0.488
+      ],
+      "pooled_accuracy": 0.4796666666666667,
+      "correct": 1439,
+      "sample_count": 3000,
+      "truncated": 4,
+      "truncation_rate": 0.0013333333333333333,
+      "seed_pause_emission_rates": [
+        1.0,
+        1.0
+      ],
+      "pooled_pause_emission_rate": 1.0,
+      "seed_mean_pause_counts": [
+        68.54933333333334,
+        57.804
+      ],
+      "pooled_mean_pause_count": 63.17666666666667,
+      "pooled_mean_pause_count_over_B": 0.9871354166666667,
+      "cap_activated_samples": 2,
+      "all_seeds_nonzero_emission": true,
+      "pause_position_mean_nll": 0.04080422263331229,
+      "non_pause_position_mean_nll": 0.037470390385015304,
+      "loss_diagnostic_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260802/pause_position_loss.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260803/pause_position_loss.json"
+      ],
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260803/summary.json"
+      ]
+    },
+    "ready_for_B_sweep": true,
+    "readiness_rule": "selected LR has nonzero emission in each seed"
+  }
+}

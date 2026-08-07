@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03722",
+  "source_index": 3722,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:04.989571+00:00",
+  "response_id": "gen-1785629157-1GSu9MCJijPNTXmLhXlM",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629157,
+  "finish_reason": "stop",
+  "trace_text": "In 2005, Jorge is 16 years old.\nJorge is 24 years younger than Simon, so in 2005, Simon would be 16 + 24 = 40 years old.\nFrom 2005 to 2010, 5 years pass.\nIn 2010, Simon would be 40 + 5 = 45 years old.\nFinal answer: 45.",
+  "usage": {
+    "prompt_tokens": 94,
+    "completion_tokens": 99,
+    "total_tokens": 193
+  },
+  "extracted_answer_text": "45.",
+  "extracted_answer": "45",
+  "gold_answer": "45",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

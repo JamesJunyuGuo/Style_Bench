@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06071",
+  "source_index": 6071,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:08:08.621818+00:00",
+  "response_id": "gen-1785629283-PY9JX4D9rw3UyiziuGZe",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629283,
+  "finish_reason": "stop",
+  "trace_text": "Bob orders a pizza with 8 slices.\nHe eats half of the pizza.\nHalf of 8 slices is 8 / 2 = 4 slices.\nEach slice is 300 calories.\nThe total calories Bob consumed is 4 slices * 300 calories/slice = 1200 calories.\nFinal answer: 1200.",
+  "usage": {
+    "prompt_tokens": 88,
+    "completion_tokens": 75,
+    "total_tokens": 163
+  },
+  "extracted_answer_text": "1200.",
+  "extracted_answer": "1200",
+  "gold_answer": "1200",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

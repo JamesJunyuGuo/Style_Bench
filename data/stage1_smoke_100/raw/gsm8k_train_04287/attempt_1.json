@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_04287",
+  "source_index": 4287,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:26.297677+00:00",
+  "response_id": "gen-1785629177-x7buzOdI7zpVPUmV5BwE",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629177,
+  "finish_reason": "stop",
+  "trace_text": "Carmen starts with 25 sprigs of parsley.\nShe decorates 8 plates with one whole sprig each.\nThis uses up 8 whole sprigs.\nShe decorates 12 plates with 1/2 a sprig each.\nThis uses up 12 * 1/2 = 6 whole sprigs.\nIn total, she uses 8 + 6 = 14 sprigs.\nShe started with 25 sprigs and used 14 sprigs.\nTherefore, she has 25 - 14 = 11 sprigs of parsley left.\nFinal answer: 11.",
+  "usage": {
+    "prompt_tokens": 185,
+    "completion_tokens": 131,
+    "total_tokens": 316
+  },
+  "extracted_answer_text": "11.",
+  "extracted_answer": "11",
+  "gold_answer": "11",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

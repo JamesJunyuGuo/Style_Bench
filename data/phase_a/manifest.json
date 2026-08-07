@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "source_traces": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_3000_seed20260801/retained_traces.jsonl",
+  "source_signals": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1b_signals_qwen25_3b/signals_qwen25_3b.jsonl",
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/base_mean_initialized",
+  "max_length": 2048,
+  "truncation": "error",
+  "pad_mode": "no_padding",
+  "split_seed": 20260802,
+  "random_placement_seed": 20260802,
+  "test_subset_seed": 20260802,
+  "gsm8k_test_arrow": "/anvil/scratch/x-jguo7/cache/huggingface/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-test.arrow",
+  "available_count": 2941,
+  "train_count": 2441,
+  "dev_count": 500,
+  "test_count": 400,
+  "train_problem_id_sha256": "66800038eaa8b1613bf0bba132917515fe174c05b4eb49b9a504ea6a37a1ab8c",
+  "dev_problem_id_sha256": "613ad8bbf039036652046add80d6da892189823a90cb87e73828eb5525bf0d77",
+  "test_problem_id_sha256": "06d58565a8edba85f4ee03420b4fa6ed2a336963a660c61379ae7c8bdf0a270c",
+  "shared_k": null,
+  "placement_files": {},
+  "core_files": {
+    "standard": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_standard.parquet",
+    "reweight_nll": {
+      "2": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_reweight_nll_lambda_2.parquet",
+      "4": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_reweight_nll_lambda_4.parquet",
+      "8": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_reweight_nll_lambda_8.parquet"
+    },
+    "pause_uniform": {
+      "2": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_pause_uniform_k2.parquet",
+      "4": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_pause_uniform_k4.parquet",
+      "8": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/train_pause_uniform_k8.parquet"
+    }
+  }
+}

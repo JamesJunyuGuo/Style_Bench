@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00701",
+  "source_index": 701,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:04.655885+00:00",
+  "response_id": "gen-1785629040-5HAb8SzbUHKM5Hfpyatv",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629040,
+  "finish_reason": "stop",
+  "trace_text": "First, we calculate the total number of pizza slices Kim has.\nKim buys 3 pizzas and each pizza has 12 slices.\n3 pizzas * 12 slices per pizza = 36 slices\n\nNext, we determine the cost per slice.\nThe total cost of the pizzas is $72.\n$72 total cost / 36 slices = $2 per slice\n\nNow, we calculate the cost of 5 slices.\n5 slices * $2 per slice = $10\n\nFinal answer: 10",
+  "usage": {
+    "prompt_tokens": 87,
+    "completion_tokens": 107,
+    "total_tokens": 194
+  },
+  "extracted_answer_text": "10",
+  "extracted_answer": "10",
+  "gold_answer": "10",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

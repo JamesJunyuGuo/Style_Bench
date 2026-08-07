@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02813",
+  "source_index": 2813,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:40.648206+00:00",
+  "response_id": "gen-1785629128-DCunNXOlirysy5w0lpDp",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629128,
+  "finish_reason": "stop",
+  "trace_text": "Let's denote the amount Leila spent at the supermarket as \\( S \\).\n\nAccording to the problem, the cost of fixing her automobile was $350, which was $50 more than thrice the amount she spent at the supermarket.\n\nWe can write this relationship as:\n\\[ 350 = 3S + 50 \\]\n\nTo find \\( S \\), we first subtract 50 from both sides of the equation:\n\\[ 350 - 50 = 3S \\]\n\\[ 300 = 3S \\]\n\nNext, we divide both sides by 3:\n\\[ S = \\frac{300}{3} \\]\n\\[ S = 100 \\]\n\nSo, Leila spent $100 at the supermarket.\n\nNow, we need to find the total amount she spent. This is the sum of the amount spent at the supermarket and the amount spent at the mechanic:\n\\[ \\text{Total spent} = S + 350 \\]\n\\[ \\text{Total spent} = 100 + 350 \\]\n\\[ \\text{Total spent} = 450 \\]\n\nFinal answer: 450.",
+  "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 251,
+    "total_tokens": 362
+  },
+  "extracted_answer_text": "450.",
+  "extracted_answer": "450",
+  "gold_answer": "450",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

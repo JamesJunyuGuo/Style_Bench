@@ -1,0 +1,72 @@
+{
+  "all_pass": true,
+  "dataset_runtime_assertions": {
+    "injected_weight_index": 42,
+    "injected_weight_value": 3.0,
+    "loss_mask_dtype": "torch.float32",
+    "pad_mode": "no_padding",
+    "sequence_tokens": 47,
+    "supervised_tokens": 10,
+    "tokenizer_model": "Qwen/Qwen2.5-3B-Instruct",
+    "tokenizer_resolved": "/anvil/scratch/x-jguo7/cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  "sanity_1_uniform_float_vs_integer": {
+    "absolute_diff": 0.0,
+    "float_loss": 2.695391335923945,
+    "integer_loss": 2.695391335923945,
+    "pass": true
+  },
+  "sanity_2_nonuniform_changes_loss": {
+    "absolute_diff": 0.47034635345898534,
+    "nonuniform_loss": 2.2250449824649596,
+    "pass": true,
+    "uniform_loss": 2.695391335923945
+  },
+  "sanity_3_pause_real_token_gradient": {
+    "C_rationale": "w_p_min=0.05 robust across three training seeds times P_max=41 merged steps times k_max=8 gives C=16.4",
+    "analytic_dilution_factor": 0.7960199004975124,
+    "analytic_relative_tolerance": 0.01,
+    "by_k": {
+      "2": {
+        "analytic_dilution_factor": 0.7960199004975124,
+        "analytic_match_pass": true,
+        "analytic_relative_error": 1.897859286392745e-08,
+        "mask_sum": 80.4000015258789,
+        "mean_real_grad_norm": 0.01269164460791516,
+        "measured_dilution_factor": 0.7960198853901748,
+        "n_pause": 8,
+        "pause_token_weight": 2.049999952316284,
+        "pause_total_weight": 16.399999618530273
+      },
+      "4": {
+        "analytic_dilution_factor": 0.7960199004975124,
+        "analytic_match_pass": true,
+        "analytic_relative_error": 1.897859286392745e-08,
+        "mask_sum": 80.4000015258789,
+        "mean_real_grad_norm": 0.01269164460791516,
+        "measured_dilution_factor": 0.7960198853901748,
+        "n_pause": 16,
+        "pause_token_weight": 1.024999976158142,
+        "pause_total_weight": 16.399999618530273
+      },
+      "8": {
+        "analytic_dilution_factor": 0.7960199004975124,
+        "analytic_match_pass": true,
+        "analytic_relative_error": 1.897859286392745e-08,
+        "mask_sum": 80.4000015258789,
+        "mean_real_grad_norm": 0.01269164460791516,
+        "measured_dilution_factor": 0.7960198853901748,
+        "n_pause": 32,
+        "pause_token_weight": 0.512499988079071,
+        "pause_total_weight": 16.399999618530273
+      }
+    },
+    "cross_k_relative_spread": 0.0,
+    "cross_k_relative_tolerance": 0.01,
+    "n_pause_sites": 4,
+    "n_real": 64,
+    "pass": true,
+    "pause_total_weight_C": 16.4,
+    "standard_mean_real_grad_norm": 0.015943878841285807
+  }
+}

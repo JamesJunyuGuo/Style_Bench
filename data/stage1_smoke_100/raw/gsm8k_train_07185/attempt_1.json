@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_07185",
+  "source_index": 7185,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:09:24.641585+00:00",
+  "response_id": "gen-1785629357-K1R6thhsoykn3yfYmYDm",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629357,
+  "finish_reason": "stop",
+  "trace_text": "First, determine the total number of eggs laid by the chickens.\nAvery has 20 chickens and each chicken lays 6 eggs.\nTotal eggs = 20 chickens * 6 eggs per chicken = 120 eggs.\n\nNext, determine how many egg cartons can be filled with the total number of eggs.\nEach egg carton holds 12 eggs.\nNumber of egg cartons = Total eggs / Eggs per carton = 120 eggs / 12 eggs per carton = 10 cartons.\n\nFinal answer: 10.",
+  "usage": {
+    "prompt_tokens": 107,
+    "completion_tokens": 117,
+    "total_tokens": 224
+  },
+  "extracted_answer_text": "10.",
+  "extracted_answer": "10",
+  "gold_answer": "10",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

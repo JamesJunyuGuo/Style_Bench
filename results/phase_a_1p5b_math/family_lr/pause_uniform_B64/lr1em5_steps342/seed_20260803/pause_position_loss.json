@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "diagnostic": "final_checkpoint_teacher_forced_training_example_nll",
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/phase_a_1p5b_math/family_lr/pause_uniform_B64/lr1em5_steps342/seed_20260803/global_step_342/huggingface",
+  "train_data": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/fixed_b/train_pause_uniform_B64.parquet",
+  "sample_seed": 20260802,
+  "sample_count": 64,
+  "sample_problem_id_sha256": "2fc443c3a571e5f94b0a0539856ba4ef866400f9082856f2f85b128a05965fe1",
+  "expected_pause_budget": 64,
+  "observed_pause_targets_per_sample_min": 64,
+  "observed_pause_targets_per_sample_max": 64,
+  "pause_target_count": 4096,
+  "non_pause_target_count": 28065,
+  "pause_mean_nll": 0.04605438558692754,
+  "non_pause_mean_nll": 0.03506090959934586,
+  "note": "This is a final-checkpoint split on a deterministic sample of training examples; it is not an online per-step training-loss curve."
+}

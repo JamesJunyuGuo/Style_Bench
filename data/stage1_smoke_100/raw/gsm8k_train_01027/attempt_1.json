@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01027",
+  "source_index": 1027,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:17.875563+00:00",
+  "response_id": "gen-1785629047-OHobFtlTkzyVJjb3Yrj4",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629047,
+  "finish_reason": "stop",
+  "trace_text": "The cost of a black and white drawing is $160.\nA color drawing is 50% more expensive than a black and white drawing.\nTo find the additional cost for a color drawing, we calculate 50% of $160: 0.50 * 160 = 80.\nThe total cost of the color drawing is the cost of the black and white drawing plus the additional cost: 160 + 80 = 240.\nJohn paid $240 for the color drawing.\nFinal answer: 240.",
+  "usage": {
+    "prompt_tokens": 109,
+    "completion_tokens": 122,
+    "total_tokens": 231
+  },
+  "extracted_answer_text": "240.",
+  "extracted_answer": "240",
+  "gold_answer": "240",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

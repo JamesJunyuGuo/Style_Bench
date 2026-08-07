@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_04104",
+  "source_index": 4104,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:24.209032+00:00",
+  "response_id": "gen-1785629173-qxZiEkqDU5HttAbjL0Xv",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629173,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to determine the total number of candies Annie had initially.\nAnnie gave 2 candies to each of her classmates.\nThere are 35 people in her class, including herself.\nSo, the number of classmates is 35 - 1 = 34.\nAnnie gave 2 candies to each of her 34 classmates, which totals 2 * 34 = 68 candies.\nAnnie was left with 12 candies.\nTherefore, the total number of candies Annie initially had is 68 + 12 = 80 candies.\nEach candy costs $0.1.\nThus, the total cost of the candies is 80 * 0.1 = $8.\nFinal answer: 8.",
+  "usage": {
+    "prompt_tokens": 129,
+    "completion_tokens": 156,
+    "total_tokens": 285
+  },
+  "extracted_answer_text": "8.",
+  "extracted_answer": "8",
+  "gold_answer": "8",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

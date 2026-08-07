@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_04933",
+  "source_index": 4933,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:04.561960+00:00",
+  "response_id": "gen-1785629215-ayo4fxBpWQCKLNpVNelP",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629215,
+  "finish_reason": "stop",
+  "trace_text": "Gloria has 350 dimes.\nThe number of dimes is five times the number of quarters. Therefore, the number of quarters is 350 / 5 = 70 quarters.\nGloria decides to put aside 2/5 of her quarters. The number of quarters she puts aside is 2/5 * 70 = 28 quarters.\nThe number of quarters she has left after putting some aside is 70 - 28 = 42 quarters.\nThe total number of dimes and quarters she has now is 350 dimes + 42 quarters = 392 coins.\nFinal answer: 392.",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 144,
+    "total_tokens": 264
+  },
+  "extracted_answer_text": "392.",
+  "extracted_answer": "392",
+  "gold_answer": "392",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

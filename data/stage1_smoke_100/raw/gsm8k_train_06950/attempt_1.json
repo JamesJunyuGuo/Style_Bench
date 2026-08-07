@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06950",
+  "source_index": 6950,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:09:23.545593+00:00",
+  "response_id": "gen-1785629350-daAJQ3U6ZJX9SozWLjIy",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629350,
+  "finish_reason": "stop",
+  "trace_text": "Let L represent the amount of money Lottie earned.\nJerusha earned 4 times as much money as Lottie, so Jerusha's earnings can be represented as 4L.\nTogether, they earned a total of $85, so the equation is L + 4L = 85.\nCombine like terms to get 5L = 85.\nTo find L, divide both sides of the equation by 5: L = 85 / 5.\nL = 17.\nSince Jerusha earned 4 times as much as Lottie, Jerusha's earnings are 4 * 17.\n4 * 17 = 68.\nFinal answer: 68.",
+  "usage": {
+    "prompt_tokens": 94,
+    "completion_tokens": 150,
+    "total_tokens": 244
+  },
+  "extracted_answer_text": "68.",
+  "extracted_answer": "68",
+  "gold_answer": "68",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

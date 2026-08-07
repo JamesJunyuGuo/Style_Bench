@@ -1,0 +1,3318 @@
+{
+  "schema_version": 1,
+  "problem_count": 400,
+  "run_seed_count": 2,
+  "samples_per_seed": 3,
+  "samples_per_problem": 6,
+  "sample_count": 2400,
+  "base_accuracy": 0.7891666666666667,
+  "remaining_headroom_points": 0.21083333333333332,
+  "outcome_counts": {
+    "correct": 1894,
+    "wrong": 505,
+    "truncated": 1
+  },
+  "exact_correct_count_distribution": {
+    "0": 27,
+    "1": 21,
+    "2": 20,
+    "3": 19,
+    "4": 30,
+    "5": 42,
+    "6": 241
+  },
+  "stable_hard_0_of_6": 27,
+  "ceiling_6_of_6": 241,
+  "stochastic_1_to_5_of_6": 132,
+  "reference_solution_length_quartiles": [
+    {
+      "quartile": 1,
+      "problem_count": 100,
+      "min_solution_char_length": 41,
+      "max_solution_char_length": 177,
+      "base_accuracy": 0.8833333333333333,
+      "stable_hard_count": 5
+    },
+    {
+      "quartile": 2,
+      "problem_count": 100,
+      "min_solution_char_length": 178,
+      "max_solution_char_length": 267,
+      "base_accuracy": 0.8133333333333334,
+      "stable_hard_count": 6
+    },
+    {
+      "quartile": 3,
+      "problem_count": 100,
+      "min_solution_char_length": 267,
+      "max_solution_char_length": 367,
+      "base_accuracy": 0.73,
+      "stable_hard_count": 9
+    },
+    {
+      "quartile": 4,
+      "problem_count": 100,
+      "min_solution_char_length": 367,
+      "max_solution_char_length": 896,
+      "base_accuracy": 0.73,
+      "stable_hard_count": 7
+    }
+  ],
+  "calculation_count_bins": [
+    {
+      "calculation_bin": "0_to_2",
+      "problem_count": 132,
+      "base_accuracy": 0.8497474747474747,
+      "stable_hard_count": 5
+    },
+    {
+      "calculation_bin": "3_to_4",
+      "problem_count": 199,
+      "base_accuracy": 0.7696817420435511,
+      "stable_hard_count": 15
+    },
+    {
+      "calculation_bin": "5_plus",
+      "problem_count": 69,
+      "base_accuracy": 0.7294685990338164,
+      "stable_hard_count": 7
+    }
+  ],
+  "stable_hard_problem_ids": [
+    "gsm8k_test_00008",
+    "gsm8k_test_00056",
+    "gsm8k_test_00087",
+    "gsm8k_test_00153",
+    "gsm8k_test_00157",
+    "gsm8k_test_00368",
+    "gsm8k_test_00494",
+    "gsm8k_test_00539",
+    "gsm8k_test_00555",
+    "gsm8k_test_00607",
+    "gsm8k_test_00610",
+    "gsm8k_test_00611",
+    "gsm8k_test_00675",
+    "gsm8k_test_00749",
+    "gsm8k_test_00768",
+    "gsm8k_test_00782",
+    "gsm8k_test_00823",
+    "gsm8k_test_00880",
+    "gsm8k_test_01006",
+    "gsm8k_test_01063",
+    "gsm8k_test_01088",
+    "gsm8k_test_01158",
+    "gsm8k_test_01183",
+    "gsm8k_test_01248",
+    "gsm8k_test_01254",
+    "gsm8k_test_01288",
+    "gsm8k_test_01309"
+  ],
+  "per_problem": [
+    {
+      "problem_id": "gsm8k_test_00005",
+      "source_index": 5,
+      "solution_char_length": 407,
+      "calculation_annotation_count": 5,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00008",
+      "source_index": 8,
+      "solution_char_length": 387,
+      "calculation_annotation_count": 7,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00009",
+      "source_index": 9,
+      "solution_char_length": 347,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00011",
+      "source_index": 11,
+      "solution_char_length": 316,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00019",
+      "source_index": 19,
+      "solution_char_length": 611,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00024",
+      "source_index": 24,
+      "solution_char_length": 171,
+      "calculation_annotation_count": 0,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00028",
+      "source_index": 28,
+      "solution_char_length": 188,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00029",
+      "source_index": 29,
+      "solution_char_length": 197,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00033",
+      "source_index": 33,
+      "solution_char_length": 155,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00034",
+      "source_index": 34,
+      "solution_char_length": 212,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00035",
+      "source_index": 35,
+      "solution_char_length": 187,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00040",
+      "source_index": 40,
+      "solution_char_length": 91,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00042",
+      "source_index": 42,
+      "solution_char_length": 188,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00044",
+      "source_index": 44,
+      "solution_char_length": 465,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00045",
+      "source_index": 45,
+      "solution_char_length": 468,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00046",
+      "source_index": 46,
+      "solution_char_length": 346,
+      "calculation_annotation_count": 1,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00047",
+      "source_index": 47,
+      "solution_char_length": 305,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00051",
+      "source_index": 51,
+      "solution_char_length": 147,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00053",
+      "source_index": 53,
+      "solution_char_length": 271,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00056",
+      "source_index": 56,
+      "solution_char_length": 128,
+      "calculation_annotation_count": 2,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00060",
+      "source_index": 60,
+      "solution_char_length": 208,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00067",
+      "source_index": 67,
+      "solution_char_length": 235,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00074",
+      "source_index": 74,
+      "solution_char_length": 504,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00075",
+      "source_index": 75,
+      "solution_char_length": 344,
+      "calculation_annotation_count": 5,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00076",
+      "source_index": 76,
+      "solution_char_length": 444,
+      "calculation_annotation_count": 5,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00082",
+      "source_index": 82,
+      "solution_char_length": 105,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00083",
+      "source_index": 83,
+      "solution_char_length": 202,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00087",
+      "source_index": 87,
+      "solution_char_length": 367,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00091",
+      "source_index": 91,
+      "solution_char_length": 129,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00096",
+      "source_index": 96,
+      "solution_char_length": 105,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00098",
+      "source_index": 98,
+      "solution_char_length": 365,
+      "calculation_annotation_count": 1,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00099",
+      "source_index": 99,
+      "solution_char_length": 340,
+      "calculation_annotation_count": 4,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00106",
+      "source_index": 106,
+      "solution_char_length": 334,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00107",
+      "source_index": 107,
+      "solution_char_length": 363,
+      "calculation_annotation_count": 2,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00109",
+      "source_index": 109,
+      "solution_char_length": 325,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00112",
+      "source_index": 112,
+      "solution_char_length": 172,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00113",
+      "source_index": 113,
+      "solution_char_length": 126,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00115",
+      "source_index": 115,
+      "solution_char_length": 301,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00120",
+      "source_index": 120,
+      "solution_char_length": 135,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00121",
+      "source_index": 121,
+      "solution_char_length": 179,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00122",
+      "source_index": 122,
+      "solution_char_length": 452,
+      "calculation_annotation_count": 5,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00126",
+      "source_index": 126,
+      "solution_char_length": 102,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00128",
+      "source_index": 128,
+      "solution_char_length": 399,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00131",
+      "source_index": 131,
+      "solution_char_length": 138,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00139",
+      "source_index": 139,
+      "solution_char_length": 114,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00140",
+      "source_index": 140,
+      "solution_char_length": 182,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00142",
+      "source_index": 142,
+      "solution_char_length": 190,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00145",
+      "source_index": 145,
+      "solution_char_length": 209,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00146",
+      "source_index": 146,
+      "solution_char_length": 333,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00148",
+      "source_index": 148,
+      "solution_char_length": 122,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00149",
+      "source_index": 149,
+      "solution_char_length": 99,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00153",
+      "source_index": 153,
+      "solution_char_length": 428,
+      "calculation_annotation_count": 5,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00154",
+      "source_index": 154,
+      "solution_char_length": 623,
+      "calculation_annotation_count": 7,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00156",
+      "source_index": 156,
+      "solution_char_length": 190,
+      "calculation_annotation_count": 2,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00157",
+      "source_index": 157,
+      "solution_char_length": 561,
+      "calculation_annotation_count": 6,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00173",
+      "source_index": 173,
+      "solution_char_length": 541,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00174",
+      "source_index": 174,
+      "solution_char_length": 407,
+      "calculation_annotation_count": 2,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00175",
+      "source_index": 175,
+      "solution_char_length": 293,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00176",
+      "source_index": 176,
+      "solution_char_length": 175,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00177",
+      "source_index": 177,
+      "solution_char_length": 585,
+      "calculation_annotation_count": 7,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00186",
+      "source_index": 186,
+      "solution_char_length": 606,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00189",
+      "source_index": 189,
+      "solution_char_length": 212,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00190",
+      "source_index": 190,
+      "solution_char_length": 110,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00191",
+      "source_index": 191,
+      "solution_char_length": 125,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00193",
+      "source_index": 193,
+      "solution_char_length": 434,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00199",
+      "source_index": 199,
+      "solution_char_length": 500,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00201",
+      "source_index": 201,
+      "solution_char_length": 246,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00202",
+      "source_index": 202,
+      "solution_char_length": 237,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00207",
+      "source_index": 207,
+      "solution_char_length": 244,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00214",
+      "source_index": 214,
+      "solution_char_length": 559,
+      "calculation_annotation_count": 2,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00216",
+      "source_index": 216,
+      "solution_char_length": 308,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00221",
+      "source_index": 221,
+      "solution_char_length": 238,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00222",
+      "source_index": 222,
+      "solution_char_length": 217,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00225",
+      "source_index": 225,
+      "solution_char_length": 134,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00226",
+      "source_index": 226,
+      "solution_char_length": 558,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00237",
+      "source_index": 237,
+      "solution_char_length": 172,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00240",
+      "source_index": 240,
+      "solution_char_length": 136,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00242",
+      "source_index": 242,
+      "solution_char_length": 226,
+      "calculation_annotation_count": 5,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00245",
+      "source_index": 245,
+      "solution_char_length": 184,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00248",
+      "source_index": 248,
+      "solution_char_length": 133,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00251",
+      "source_index": 251,
+      "solution_char_length": 161,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00253",
+      "source_index": 253,
+      "solution_char_length": 143,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00254",
+      "source_index": 254,
+      "solution_char_length": 358,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00257",
+      "source_index": 257,
+      "solution_char_length": 502,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00258",
+      "source_index": 258,
+      "solution_char_length": 237,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00263",
+      "source_index": 263,
+      "solution_char_length": 79,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00264",
+      "source_index": 264,
+      "solution_char_length": 181,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00265",
+      "source_index": 265,
+      "solution_char_length": 301,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00271",
+      "source_index": 271,
+      "solution_char_length": 158,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00275",
+      "source_index": 275,
+      "solution_char_length": 477,
+      "calculation_annotation_count": 5,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00276",
+      "source_index": 276,
+      "solution_char_length": 531,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00277",
+      "source_index": 277,
+      "solution_char_length": 488,
+      "calculation_annotation_count": 4,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00278",
+      "source_index": 278,
+      "solution_char_length": 202,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00279",
+      "source_index": 279,
+      "solution_char_length": 548,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00280",
+      "source_index": 280,
+      "solution_char_length": 134,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00283",
+      "source_index": 283,
+      "solution_char_length": 386,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00291",
+      "source_index": 291,
+      "solution_char_length": 309,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00297",
+      "source_index": 297,
+      "solution_char_length": 140,
+      "calculation_annotation_count": 2,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00299",
+      "source_index": 299,
+      "solution_char_length": 359,
+      "calculation_annotation_count": 6,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00300",
+      "source_index": 300,
+      "solution_char_length": 164,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00303",
+      "source_index": 303,
+      "solution_char_length": 428,
+      "calculation_annotation_count": 4,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00305",
+      "source_index": 305,
+      "solution_char_length": 77,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00307",
+      "source_index": 307,
+      "solution_char_length": 300,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00308",
+      "source_index": 308,
+      "solution_char_length": 277,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00310",
+      "source_index": 310,
+      "solution_char_length": 336,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00314",
+      "source_index": 314,
+      "solution_char_length": 139,
+      "calculation_annotation_count": 0,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00316",
+      "source_index": 316,
+      "solution_char_length": 360,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00317",
+      "source_index": 317,
+      "solution_char_length": 153,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00319",
+      "source_index": 319,
+      "solution_char_length": 538,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00320",
+      "source_index": 320,
+      "solution_char_length": 292,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00323",
+      "source_index": 323,
+      "solution_char_length": 223,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00324",
+      "source_index": 324,
+      "solution_char_length": 220,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00325",
+      "source_index": 325,
+      "solution_char_length": 534,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00326",
+      "source_index": 326,
+      "solution_char_length": 257,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00330",
+      "source_index": 330,
+      "solution_char_length": 165,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00336",
+      "source_index": 336,
+      "solution_char_length": 508,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00344",
+      "source_index": 344,
+      "solution_char_length": 148,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00350",
+      "source_index": 350,
+      "solution_char_length": 188,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00352",
+      "source_index": 352,
+      "solution_char_length": 114,
+      "calculation_annotation_count": 2,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00356",
+      "source_index": 356,
+      "solution_char_length": 325,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00358",
+      "source_index": 358,
+      "solution_char_length": 252,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00365",
+      "source_index": 365,
+      "solution_char_length": 134,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00366",
+      "source_index": 366,
+      "solution_char_length": 151,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00368",
+      "source_index": 368,
+      "solution_char_length": 207,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00382",
+      "source_index": 382,
+      "solution_char_length": 306,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00386",
+      "source_index": 386,
+      "solution_char_length": 211,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00387",
+      "source_index": 387,
+      "solution_char_length": 163,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00388",
+      "source_index": 388,
+      "solution_char_length": 216,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00390",
+      "source_index": 390,
+      "solution_char_length": 220,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00395",
+      "source_index": 395,
+      "solution_char_length": 318,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00397",
+      "source_index": 397,
+      "solution_char_length": 171,
+      "calculation_annotation_count": 1,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00405",
+      "source_index": 405,
+      "solution_char_length": 399,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00407",
+      "source_index": 407,
+      "solution_char_length": 541,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00409",
+      "source_index": 409,
+      "solution_char_length": 683,
+      "calculation_annotation_count": 7,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00412",
+      "source_index": 412,
+      "solution_char_length": 180,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00413",
+      "source_index": 413,
+      "solution_char_length": 384,
+      "calculation_annotation_count": 1,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00414",
+      "source_index": 414,
+      "solution_char_length": 197,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00416",
+      "source_index": 416,
+      "solution_char_length": 295,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00426",
+      "source_index": 426,
+      "solution_char_length": 245,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00429",
+      "source_index": 429,
+      "solution_char_length": 136,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00435",
+      "source_index": 435,
+      "solution_char_length": 125,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00439",
+      "source_index": 439,
+      "solution_char_length": 277,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00442",
+      "source_index": 442,
+      "solution_char_length": 606,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00443",
+      "source_index": 443,
+      "solution_char_length": 393,
+      "calculation_annotation_count": 7,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00445",
+      "source_index": 445,
+      "solution_char_length": 292,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00450",
+      "source_index": 450,
+      "solution_char_length": 366,
+      "calculation_annotation_count": 2,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00452",
+      "source_index": 452,
+      "solution_char_length": 320,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00455",
+      "source_index": 455,
+      "solution_char_length": 374,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00457",
+      "source_index": 457,
+      "solution_char_length": 269,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00459",
+      "source_index": 459,
+      "solution_char_length": 437,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00460",
+      "source_index": 460,
+      "solution_char_length": 273,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00463",
+      "source_index": 463,
+      "solution_char_length": 151,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00465",
+      "source_index": 465,
+      "solution_char_length": 307,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00466",
+      "source_index": 466,
+      "solution_char_length": 397,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00467",
+      "source_index": 467,
+      "solution_char_length": 522,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00469",
+      "source_index": 469,
+      "solution_char_length": 126,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00473",
+      "source_index": 473,
+      "solution_char_length": 362,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00477",
+      "source_index": 477,
+      "solution_char_length": 274,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00478",
+      "source_index": 478,
+      "solution_char_length": 268,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00481",
+      "source_index": 481,
+      "solution_char_length": 179,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00486",
+      "source_index": 486,
+      "solution_char_length": 90,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00487",
+      "source_index": 487,
+      "solution_char_length": 319,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00493",
+      "source_index": 493,
+      "solution_char_length": 318,
+      "calculation_annotation_count": 2,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00494",
+      "source_index": 494,
+      "solution_char_length": 388,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00495",
+      "source_index": 495,
+      "solution_char_length": 238,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00497",
+      "source_index": 497,
+      "solution_char_length": 201,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00499",
+      "source_index": 499,
+      "solution_char_length": 467,
+      "calculation_annotation_count": 0,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00501",
+      "source_index": 501,
+      "solution_char_length": 346,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00503",
+      "source_index": 503,
+      "solution_char_length": 127,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00504",
+      "source_index": 504,
+      "solution_char_length": 225,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00518",
+      "source_index": 518,
+      "solution_char_length": 391,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00519",
+      "source_index": 519,
+      "solution_char_length": 75,
+      "calculation_annotation_count": 0,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00523",
+      "source_index": 523,
+      "solution_char_length": 233,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00526",
+      "source_index": 526,
+      "solution_char_length": 543,
+      "calculation_annotation_count": 6,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00528",
+      "source_index": 528,
+      "solution_char_length": 503,
+      "calculation_annotation_count": 6,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00534",
+      "source_index": 534,
+      "solution_char_length": 410,
+      "calculation_annotation_count": 5,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00537",
+      "source_index": 537,
+      "solution_char_length": 190,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00539",
+      "source_index": 539,
+      "solution_char_length": 271,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00542",
+      "source_index": 542,
+      "solution_char_length": 268,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00546",
+      "source_index": 546,
+      "solution_char_length": 369,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00549",
+      "source_index": 549,
+      "solution_char_length": 208,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00555",
+      "source_index": 555,
+      "solution_char_length": 153,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00563",
+      "source_index": 563,
+      "solution_char_length": 183,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00567",
+      "source_index": 567,
+      "solution_char_length": 355,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00568",
+      "source_index": 568,
+      "solution_char_length": 344,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00571",
+      "source_index": 571,
+      "solution_char_length": 295,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00573",
+      "source_index": 573,
+      "solution_char_length": 391,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00574",
+      "source_index": 574,
+      "solution_char_length": 289,
+      "calculation_annotation_count": 3,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00576",
+      "source_index": 576,
+      "solution_char_length": 408,
+      "calculation_annotation_count": 5,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00577",
+      "source_index": 577,
+      "solution_char_length": 236,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00579",
+      "source_index": 579,
+      "solution_char_length": 87,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00580",
+      "source_index": 580,
+      "solution_char_length": 250,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00585",
+      "source_index": 585,
+      "solution_char_length": 452,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00587",
+      "source_index": 587,
+      "solution_char_length": 341,
+      "calculation_annotation_count": 5,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00589",
+      "source_index": 589,
+      "solution_char_length": 322,
+      "calculation_annotation_count": 2,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00593",
+      "source_index": 593,
+      "solution_char_length": 419,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00597",
+      "source_index": 597,
+      "solution_char_length": 129,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00598",
+      "source_index": 598,
+      "solution_char_length": 387,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00604",
+      "source_index": 604,
+      "solution_char_length": 206,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00606",
+      "source_index": 606,
+      "solution_char_length": 272,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00607",
+      "source_index": 607,
+      "solution_char_length": 242,
+      "calculation_annotation_count": 2,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00608",
+      "source_index": 608,
+      "solution_char_length": 281,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00610",
+      "source_index": 610,
+      "solution_char_length": 246,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00611",
+      "source_index": 611,
+      "solution_char_length": 417,
+      "calculation_annotation_count": 6,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00614",
+      "source_index": 614,
+      "solution_char_length": 429,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00616",
+      "source_index": 616,
+      "solution_char_length": 188,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00619",
+      "source_index": 619,
+      "solution_char_length": 404,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00621",
+      "source_index": 621,
+      "solution_char_length": 147,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00628",
+      "source_index": 628,
+      "solution_char_length": 100,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00630",
+      "source_index": 630,
+      "solution_char_length": 122,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00634",
+      "source_index": 634,
+      "solution_char_length": 82,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00640",
+      "source_index": 640,
+      "solution_char_length": 301,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00642",
+      "source_index": 642,
+      "solution_char_length": 309,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00643",
+      "source_index": 643,
+      "solution_char_length": 297,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00646",
+      "source_index": 646,
+      "solution_char_length": 162,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00650",
+      "source_index": 650,
+      "solution_char_length": 419,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00654",
+      "source_index": 654,
+      "solution_char_length": 282,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00655",
+      "source_index": 655,
+      "solution_char_length": 167,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00660",
+      "source_index": 660,
+      "solution_char_length": 350,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00664",
+      "source_index": 664,
+      "solution_char_length": 148,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00666",
+      "source_index": 666,
+      "solution_char_length": 473,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00671",
+      "source_index": 671,
+      "solution_char_length": 308,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00675",
+      "source_index": 675,
+      "solution_char_length": 185,
+      "calculation_annotation_count": 4,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00678",
+      "source_index": 678,
+      "solution_char_length": 149,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00679",
+      "source_index": 679,
+      "solution_char_length": 267,
+      "calculation_annotation_count": 2,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00685",
+      "source_index": 685,
+      "solution_char_length": 173,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00686",
+      "source_index": 686,
+      "solution_char_length": 252,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00688",
+      "source_index": 688,
+      "solution_char_length": 196,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00690",
+      "source_index": 690,
+      "solution_char_length": 725,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00691",
+      "source_index": 691,
+      "solution_char_length": 239,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00693",
+      "source_index": 693,
+      "solution_char_length": 467,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00695",
+      "source_index": 695,
+      "solution_char_length": 41,
+      "calculation_annotation_count": 0,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00696",
+      "source_index": 696,
+      "solution_char_length": 479,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00703",
+      "source_index": 703,
+      "solution_char_length": 249,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00704",
+      "source_index": 704,
+      "solution_char_length": 237,
+      "calculation_annotation_count": 5,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00705",
+      "source_index": 705,
+      "solution_char_length": 267,
+      "calculation_annotation_count": 2,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00710",
+      "source_index": 710,
+      "solution_char_length": 538,
+      "calculation_annotation_count": 7,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00717",
+      "source_index": 717,
+      "solution_char_length": 180,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00720",
+      "source_index": 720,
+      "solution_char_length": 149,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00723",
+      "source_index": 723,
+      "solution_char_length": 231,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00728",
+      "source_index": 728,
+      "solution_char_length": 348,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00731",
+      "source_index": 731,
+      "solution_char_length": 509,
+      "calculation_annotation_count": 5,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00734",
+      "source_index": 734,
+      "solution_char_length": 295,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00738",
+      "source_index": 738,
+      "solution_char_length": 127,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00739",
+      "source_index": 739,
+      "solution_char_length": 324,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00740",
+      "source_index": 740,
+      "solution_char_length": 244,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00745",
+      "source_index": 745,
+      "solution_char_length": 256,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00749",
+      "source_index": 749,
+      "solution_char_length": 121,
+      "calculation_annotation_count": 2,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00753",
+      "source_index": 753,
+      "solution_char_length": 367,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00755",
+      "source_index": 755,
+      "solution_char_length": 127,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00758",
+      "source_index": 758,
+      "solution_char_length": 131,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00761",
+      "source_index": 761,
+      "solution_char_length": 79,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00768",
+      "source_index": 768,
+      "solution_char_length": 292,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00769",
+      "source_index": 769,
+      "solution_char_length": 213,
+      "calculation_annotation_count": 2,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00772",
+      "source_index": 772,
+      "solution_char_length": 430,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00775",
+      "source_index": 775,
+      "solution_char_length": 457,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00782",
+      "source_index": 782,
+      "solution_char_length": 432,
+      "calculation_annotation_count": 6,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00785",
+      "source_index": 785,
+      "solution_char_length": 315,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00793",
+      "source_index": 793,
+      "solution_char_length": 235,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00800",
+      "source_index": 800,
+      "solution_char_length": 154,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00805",
+      "source_index": 805,
+      "solution_char_length": 147,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00806",
+      "source_index": 806,
+      "solution_char_length": 896,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00808",
+      "source_index": 808,
+      "solution_char_length": 296,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00816",
+      "source_index": 816,
+      "solution_char_length": 138,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00818",
+      "source_index": 818,
+      "solution_char_length": 434,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00823",
+      "source_index": 823,
+      "solution_char_length": 294,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00827",
+      "source_index": 827,
+      "solution_char_length": 385,
+      "calculation_annotation_count": 5,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_00829",
+      "source_index": 829,
+      "solution_char_length": 380,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00836",
+      "source_index": 836,
+      "solution_char_length": 336,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00837",
+      "source_index": 837,
+      "solution_char_length": 411,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_00838",
+      "source_index": 838,
+      "solution_char_length": 230,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00854",
+      "source_index": 854,
+      "solution_char_length": 363,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00856",
+      "source_index": 856,
+      "solution_char_length": 297,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00857",
+      "source_index": 857,
+      "solution_char_length": 267,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00862",
+      "source_index": 862,
+      "solution_char_length": 268,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00869",
+      "source_index": 869,
+      "solution_char_length": 128,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00875",
+      "source_index": 875,
+      "solution_char_length": 152,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00876",
+      "source_index": 876,
+      "solution_char_length": 783,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00880",
+      "source_index": 880,
+      "solution_char_length": 199,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_00882",
+      "source_index": 882,
+      "solution_char_length": 763,
+      "calculation_annotation_count": 8,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00883",
+      "source_index": 883,
+      "solution_char_length": 232,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00885",
+      "source_index": 885,
+      "solution_char_length": 137,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00888",
+      "source_index": 888,
+      "solution_char_length": 138,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00893",
+      "source_index": 893,
+      "solution_char_length": 127,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00896",
+      "source_index": 896,
+      "solution_char_length": 158,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00897",
+      "source_index": 897,
+      "solution_char_length": 234,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00898",
+      "source_index": 898,
+      "solution_char_length": 204,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00899",
+      "source_index": 899,
+      "solution_char_length": 195,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00902",
+      "source_index": 902,
+      "solution_char_length": 127,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00906",
+      "source_index": 906,
+      "solution_char_length": 303,
+      "calculation_annotation_count": 4,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00911",
+      "source_index": 911,
+      "solution_char_length": 239,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00915",
+      "source_index": 915,
+      "solution_char_length": 187,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00919",
+      "source_index": 919,
+      "solution_char_length": 223,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00920",
+      "source_index": 920,
+      "solution_char_length": 342,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00924",
+      "source_index": 924,
+      "solution_char_length": 169,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00934",
+      "source_index": 934,
+      "solution_char_length": 283,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00940",
+      "source_index": 940,
+      "solution_char_length": 178,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00942",
+      "source_index": 942,
+      "solution_char_length": 131,
+      "calculation_annotation_count": 2,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00950",
+      "source_index": 950,
+      "solution_char_length": 195,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00954",
+      "source_index": 954,
+      "solution_char_length": 382,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00955",
+      "source_index": 955,
+      "solution_char_length": 717,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_00959",
+      "source_index": 959,
+      "solution_char_length": 291,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00961",
+      "source_index": 961,
+      "solution_char_length": 217,
+      "calculation_annotation_count": 3,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00963",
+      "source_index": 963,
+      "solution_char_length": 176,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00968",
+      "source_index": 968,
+      "solution_char_length": 550,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00970",
+      "source_index": 970,
+      "solution_char_length": 165,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00971",
+      "source_index": 971,
+      "solution_char_length": 435,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00975",
+      "source_index": 975,
+      "solution_char_length": 300,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00986",
+      "source_index": 986,
+      "solution_char_length": 432,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_00987",
+      "source_index": 987,
+      "solution_char_length": 311,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_00997",
+      "source_index": 997,
+      "solution_char_length": 234,
+      "calculation_annotation_count": 2,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_01002",
+      "source_index": 1002,
+      "solution_char_length": 236,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01006",
+      "source_index": 1006,
+      "solution_char_length": 322,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01011",
+      "source_index": 1011,
+      "solution_char_length": 784,
+      "calculation_annotation_count": 8,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01015",
+      "source_index": 1015,
+      "solution_char_length": 228,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01016",
+      "source_index": 1016,
+      "solution_char_length": 237,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01018",
+      "source_index": 1018,
+      "solution_char_length": 144,
+      "calculation_annotation_count": 2,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01022",
+      "source_index": 1022,
+      "solution_char_length": 416,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01024",
+      "source_index": 1024,
+      "solution_char_length": 322,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01034",
+      "source_index": 1034,
+      "solution_char_length": 170,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01037",
+      "source_index": 1037,
+      "solution_char_length": 303,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01044",
+      "source_index": 1044,
+      "solution_char_length": 354,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01047",
+      "source_index": 1047,
+      "solution_char_length": 432,
+      "calculation_annotation_count": 1,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01054",
+      "source_index": 1054,
+      "solution_char_length": 268,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01057",
+      "source_index": 1057,
+      "solution_char_length": 182,
+      "calculation_annotation_count": 3,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_01059",
+      "source_index": 1059,
+      "solution_char_length": 281,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01060",
+      "source_index": 1060,
+      "solution_char_length": 167,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01063",
+      "source_index": 1063,
+      "solution_char_length": 164,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01068",
+      "source_index": 1068,
+      "solution_char_length": 383,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01070",
+      "source_index": 1070,
+      "solution_char_length": 548,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01071",
+      "source_index": 1071,
+      "solution_char_length": 476,
+      "calculation_annotation_count": 5,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01078",
+      "source_index": 1078,
+      "solution_char_length": 234,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01084",
+      "source_index": 1084,
+      "solution_char_length": 324,
+      "calculation_annotation_count": 0,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01086",
+      "source_index": 1086,
+      "solution_char_length": 745,
+      "calculation_annotation_count": 8,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01088",
+      "source_index": 1088,
+      "solution_char_length": 363,
+      "calculation_annotation_count": 6,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01089",
+      "source_index": 1089,
+      "solution_char_length": 353,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01096",
+      "source_index": 1096,
+      "solution_char_length": 615,
+      "calculation_annotation_count": 4,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_01098",
+      "source_index": 1098,
+      "solution_char_length": 86,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01108",
+      "source_index": 1108,
+      "solution_char_length": 151,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01109",
+      "source_index": 1109,
+      "solution_char_length": 590,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01111",
+      "source_index": 1111,
+      "solution_char_length": 223,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01114",
+      "source_index": 1114,
+      "solution_char_length": 143,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01118",
+      "source_index": 1118,
+      "solution_char_length": 345,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01119",
+      "source_index": 1119,
+      "solution_char_length": 386,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01124",
+      "source_index": 1124,
+      "solution_char_length": 186,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01129",
+      "source_index": 1129,
+      "solution_char_length": 309,
+      "calculation_annotation_count": 5,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01132",
+      "source_index": 1132,
+      "solution_char_length": 305,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01135",
+      "source_index": 1135,
+      "solution_char_length": 155,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01140",
+      "source_index": 1140,
+      "solution_char_length": 387,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01141",
+      "source_index": 1141,
+      "solution_char_length": 314,
+      "calculation_annotation_count": 3,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_01149",
+      "source_index": 1149,
+      "solution_char_length": 80,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01156",
+      "source_index": 1156,
+      "solution_char_length": 556,
+      "calculation_annotation_count": 8,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01157",
+      "source_index": 1157,
+      "solution_char_length": 252,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01158",
+      "source_index": 1158,
+      "solution_char_length": 330,
+      "calculation_annotation_count": 2,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01167",
+      "source_index": 1167,
+      "solution_char_length": 93,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01170",
+      "source_index": 1170,
+      "solution_char_length": 190,
+      "calculation_annotation_count": 2,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01173",
+      "source_index": 1173,
+      "solution_char_length": 592,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01175",
+      "source_index": 1175,
+      "solution_char_length": 463,
+      "calculation_annotation_count": 6,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01176",
+      "source_index": 1176,
+      "solution_char_length": 567,
+      "calculation_annotation_count": 6,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01181",
+      "source_index": 1181,
+      "solution_char_length": 77,
+      "calculation_annotation_count": 1,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01183",
+      "source_index": 1183,
+      "solution_char_length": 360,
+      "calculation_annotation_count": 4,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01186",
+      "source_index": 1186,
+      "solution_char_length": 200,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01188",
+      "source_index": 1188,
+      "solution_char_length": 139,
+      "calculation_annotation_count": 3,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_01189",
+      "source_index": 1189,
+      "solution_char_length": 137,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01192",
+      "source_index": 1192,
+      "solution_char_length": 319,
+      "calculation_annotation_count": 4,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01194",
+      "source_index": 1194,
+      "solution_char_length": 200,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01199",
+      "source_index": 1199,
+      "solution_char_length": 491,
+      "calculation_annotation_count": 5,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01202",
+      "source_index": 1202,
+      "solution_char_length": 293,
+      "calculation_annotation_count": 4,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01203",
+      "source_index": 1203,
+      "solution_char_length": 245,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01211",
+      "source_index": 1211,
+      "solution_char_length": 219,
+      "calculation_annotation_count": 4,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01212",
+      "source_index": 1212,
+      "solution_char_length": 233,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01215",
+      "source_index": 1215,
+      "solution_char_length": 330,
+      "calculation_annotation_count": 5,
+      "correct_count": 3,
+      "accuracy": 0.5
+    },
+    {
+      "problem_id": "gsm8k_test_01216",
+      "source_index": 1216,
+      "solution_char_length": 614,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01217",
+      "source_index": 1217,
+      "solution_char_length": 526,
+      "calculation_annotation_count": 7,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01218",
+      "source_index": 1218,
+      "solution_char_length": 275,
+      "calculation_annotation_count": 3,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01219",
+      "source_index": 1219,
+      "solution_char_length": 218,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01231",
+      "source_index": 1231,
+      "solution_char_length": 165,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01236",
+      "source_index": 1236,
+      "solution_char_length": 165,
+      "calculation_annotation_count": 3,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01239",
+      "source_index": 1239,
+      "solution_char_length": 360,
+      "calculation_annotation_count": 5,
+      "correct_count": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01243",
+      "source_index": 1243,
+      "solution_char_length": 168,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01245",
+      "source_index": 1245,
+      "solution_char_length": 389,
+      "calculation_annotation_count": 0,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01246",
+      "source_index": 1246,
+      "solution_char_length": 169,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01248",
+      "source_index": 1248,
+      "solution_char_length": 313,
+      "calculation_annotation_count": 2,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01254",
+      "source_index": 1254,
+      "solution_char_length": 230,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01256",
+      "source_index": 1256,
+      "solution_char_length": 258,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01257",
+      "source_index": 1257,
+      "solution_char_length": 198,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01258",
+      "source_index": 1258,
+      "solution_char_length": 183,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01259",
+      "source_index": 1259,
+      "solution_char_length": 392,
+      "calculation_annotation_count": 3,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01262",
+      "source_index": 1262,
+      "solution_char_length": 164,
+      "calculation_annotation_count": 3,
+      "correct_count": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "problem_id": "gsm8k_test_01263",
+      "source_index": 1263,
+      "solution_char_length": 548,
+      "calculation_annotation_count": 4,
+      "correct_count": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "problem_id": "gsm8k_test_01266",
+      "source_index": 1266,
+      "solution_char_length": 316,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01267",
+      "source_index": 1267,
+      "solution_char_length": 345,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01281",
+      "source_index": 1281,
+      "solution_char_length": 244,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01288",
+      "source_index": 1288,
+      "solution_char_length": 626,
+      "calculation_annotation_count": 7,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01293",
+      "source_index": 1293,
+      "solution_char_length": 192,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01296",
+      "source_index": 1296,
+      "solution_char_length": 201,
+      "calculation_annotation_count": 4,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01305",
+      "source_index": 1305,
+      "solution_char_length": 180,
+      "calculation_annotation_count": 2,
+      "correct_count": 6,
+      "accuracy": 1.0
+    },
+    {
+      "problem_id": "gsm8k_test_01309",
+      "source_index": 1309,
+      "solution_char_length": 161,
+      "calculation_annotation_count": 3,
+      "correct_count": 0,
+      "accuracy": 0.0
+    },
+    {
+      "problem_id": "gsm8k_test_01316",
+      "source_index": 1316,
+      "solution_char_length": 184,
+      "calculation_annotation_count": 4,
+      "correct_count": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "problem_id": "gsm8k_test_01317",
+      "source_index": 1317,
+      "solution_char_length": 177,
+      "calculation_annotation_count": 1,
+      "correct_count": 6,
+      "accuracy": 1.0
+    }
+  ],
+  "generation_files": [
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/precondition/base/seed_20260802/generations.jsonl",
+    "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/precondition/base/seed_20260803/generations.jsonl"
+  ],
+  "test_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/test_gsm8k_400.jsonl",
+  "gsm8k_arrow": "/anvil/scratch/x-jguo7/cache/huggingface/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-test.arrow"
+}

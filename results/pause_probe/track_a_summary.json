@@ -1,0 +1,167 @@
+{
+  "weights_in_ascending_order": [
+    0.01,
+    0.05,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "probe_summaries": [
+    {
+      "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p01/global_step_100/huggingface",
+      "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+      "pause_token_weight": 0.01,
+      "sample_count": 64,
+      "parsed_sample_count": 64,
+      "unparsed_sample_count": 0,
+      "training_k": 8,
+      "sample_emission_rate": 0.984375,
+      "mean_pause_tokens_per_step": 6.922155688622754,
+      "mean_to_training_k_ratio": 0.8652694610778443,
+      "cap_activated_samples": 0,
+      "cap_activation_rate": 0.0,
+      "reliability_thresholds": {
+        "min_sample_emission_rate": 0.95,
+        "mean_to_training_k_ratio_interval": [
+          0.75,
+          1.25
+        ],
+        "required_cap_activated_samples": 0
+      },
+      "reliable_emission": true,
+      "accuracy_computed": false,
+      "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/wp_0p01/generations.jsonl"
+    },
+    {
+      "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p05/global_step_100/huggingface",
+      "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+      "pause_token_weight": 0.05,
+      "sample_count": 64,
+      "parsed_sample_count": 64,
+      "unparsed_sample_count": 0,
+      "training_k": 8,
+      "sample_emission_rate": 1.0,
+      "mean_pause_tokens_per_step": 7.869067103109656,
+      "mean_to_training_k_ratio": 0.983633387888707,
+      "cap_activated_samples": 0,
+      "cap_activation_rate": 0.0,
+      "reliability_thresholds": {
+        "min_sample_emission_rate": 0.95,
+        "mean_to_training_k_ratio_interval": [
+          0.75,
+          1.25
+        ],
+        "required_cap_activated_samples": 0
+      },
+      "reliable_emission": true,
+      "accuracy_computed": false,
+      "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/wp_0p05/generations.jsonl"
+    },
+    {
+      "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p2/global_step_100/huggingface",
+      "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+      "pause_token_weight": 0.2,
+      "sample_count": 64,
+      "parsed_sample_count": 64,
+      "unparsed_sample_count": 0,
+      "training_k": 8,
+      "sample_emission_rate": 1.0,
+      "mean_pause_tokens_per_step": 4.097812097812098,
+      "mean_to_training_k_ratio": 0.5122265122265123,
+      "cap_activated_samples": 0,
+      "cap_activation_rate": 0.0,
+      "reliability_thresholds": {
+        "min_sample_emission_rate": 0.95,
+        "mean_to_training_k_ratio_interval": [
+          0.75,
+          1.25
+        ],
+        "required_cap_activated_samples": 0
+      },
+      "reliable_emission": false,
+      "accuracy_computed": false,
+      "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/wp_0p2/generations.jsonl"
+    },
+    {
+      "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p5/global_step_100/huggingface",
+      "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+      "pause_token_weight": 0.5,
+      "sample_count": 64,
+      "parsed_sample_count": 64,
+      "unparsed_sample_count": 0,
+      "training_k": 8,
+      "sample_emission_rate": 1.0,
+      "mean_pause_tokens_per_step": 7.603007518796993,
+      "mean_to_training_k_ratio": 0.9503759398496241,
+      "cap_activated_samples": 0,
+      "cap_activation_rate": 0.0,
+      "reliability_thresholds": {
+        "min_sample_emission_rate": 0.95,
+        "mean_to_training_k_ratio_interval": [
+          0.75,
+          1.25
+        ],
+        "required_cap_activated_samples": 0
+      },
+      "reliable_emission": true,
+      "accuracy_computed": false,
+      "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/wp_0p5/generations.jsonl"
+    },
+    {
+      "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_1p0/global_step_100/huggingface",
+      "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+      "pause_token_weight": 1.0,
+      "sample_count": 64,
+      "parsed_sample_count": 64,
+      "unparsed_sample_count": 0,
+      "training_k": 8,
+      "sample_emission_rate": 1.0,
+      "mean_pause_tokens_per_step": 8.048192771084338,
+      "mean_to_training_k_ratio": 1.0060240963855422,
+      "cap_activated_samples": 0,
+      "cap_activation_rate": 0.0,
+      "reliability_thresholds": {
+        "min_sample_emission_rate": 0.95,
+        "mean_to_training_k_ratio_interval": [
+          0.75,
+          1.25
+        ],
+        "required_cap_activated_samples": 0
+      },
+      "reliable_emission": true,
+      "accuracy_computed": false,
+      "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/wp_1p0/generations.jsonl"
+    }
+  ],
+  "selection_rule": "smallest weight passing emission reliability; accuracy excluded",
+  "selected": {
+    "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/pause_probe/wp_0p01/global_step_100/huggingface",
+    "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/pause_probe/emission_eval.jsonl",
+    "pause_token_weight": 0.01,
+    "sample_count": 64,
+    "parsed_sample_count": 64,
+    "unparsed_sample_count": 0,
+    "training_k": 8,
+    "sample_emission_rate": 0.984375,
+    "mean_pause_tokens_per_step": 6.922155688622754,
+    "mean_to_training_k_ratio": 0.8652694610778443,
+    "cap_activated_samples": 0,
+    "cap_activation_rate": 0.0,
+    "reliability_thresholds": {
+      "min_sample_emission_rate": 0.95,
+      "mean_to_training_k_ratio_interval": [
+        0.75,
+        1.25
+      ],
+      "required_cap_activated_samples": 0
+    },
+    "reliable_emission": true,
+    "accuracy_computed": false,
+    "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/wp_0p01/generations.jsonl"
+  },
+  "p_max": 328,
+  "pause_total_weight_C": 3.2800000000000002,
+  "C_rationale": "C = w_p_min * P_max, where P_max is max merged steps in retained Stage 1 times k=8",
+  "all_generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/pause_probe/all_generations.jsonl",
+  "generation_row_count": 320
+}

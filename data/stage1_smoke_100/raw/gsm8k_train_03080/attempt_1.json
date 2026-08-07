@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03080",
+  "source_index": 3080,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:42.565360+00:00",
+  "response_id": "gen-1785629135-BgQYQJpz2zCdbI6Rp85k",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629135,
+  "finish_reason": "stop",
+  "trace_text": "Tony starts with 2 fish.\nEvery year, he gains 2 fish and loses 1 fish, resulting in a net gain of 1 fish per year.\nIn five years, he will gain 1 fish per year for 5 years, which totals 5 fish.\nAdding the 5 fish gained over five years to the initial 2 fish gives a total of 7 fish.\nFinal answer: 7.",
+  "usage": {
+    "prompt_tokens": 86,
+    "completion_tokens": 85,
+    "total_tokens": 171
+  },
+  "extracted_answer_text": "7.",
+  "extracted_answer": "7",
+  "gold_answer": "7",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

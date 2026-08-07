@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03618",
+  "source_index": 3618,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:06:10.422991+00:00",
+  "response_id": "gen-1785629156-cZAWTyxSelxWARiHO1Zk",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629156,
+  "finish_reason": "stop",
+  "trace_text": "To solve this problem, we will break it down into clear steps.\n\n1. Calculate the base payment Maurice earns for finishing tasks:\n   - Maurice earns $2 for each task.\n   - He finishes 30 tasks.\n   - Base payment = 30 tasks * $2/task = $60.\n\n2. Calculate the number of bonuses Maurice earns:\n   - Maurice gets a $6 bonus for every 10 tasks he finishes.\n   - He finishes 30 tasks.\n   - Number of bonuses = 30 tasks / 10 tasks/bonus = 3 bonuses.\n\n3. Calculate the total bonus amount:\n   - Each bonus is $6.\n   - Total bonus = 3 bonuses * $6/bonus = $18.\n\n4. Calculate the total earnings:\n   - Total earnings = Base payment + Total bonus.\n   - Total earnings = $60 + $18 = $78.\n\nFinal answer: 78.",
+  "usage": {
+    "prompt_tokens": 96,
+    "completion_tokens": 197,
+    "total_tokens": 293
+  },
+  "extracted_answer_text": "78.",
+  "extracted_answer": "78",
+  "gold_answer": "78",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

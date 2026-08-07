@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/phase_a/standard_diagnostic/lr2em7_steps114/seed_20260802/global_step_114/huggingface",
+  "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a/dev_gsm8k_500.jsonl",
+  "arm": "standard_diagnostic_lr2em7_steps114",
+  "run_seed": 20260802,
+  "problem_count": 500,
+  "samples_per_problem": 3,
+  "sample_count": 1500,
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "max_new_tokens": 1024,
+  "max_consecutive_pause": 32,
+  "outcome_counts": {
+    "correct": 1341,
+    "wrong": 158,
+    "unparseable": 1,
+    "truncated": 0
+  },
+  "accuracy": 0.894,
+  "cap_activated_samples": 0,
+  "pause_emission_rate": 0.0,
+  "mean_pause_count": 0.0,
+  "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a/standard_diagnostic/lr2em7_steps114/seed_20260802/generations.jsonl"
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05989",
+  "source_index": 5989,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:08:00.252989+00:00",
+  "response_id": "gen-1785629271-19DUxCizwKPYDFhIKq6K",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629271,
+  "finish_reason": "stop",
+  "trace_text": "Sarah buys 2 toy cars for her sons, each costing $11.\nThe total cost for the toy cars is 2 * $11 = $22.\nShe also buys a scarf for her mother for $10.\nThe total cost now is $22 + $10 = $32.\nShe then buys a beanie for her brother for $14.\nThe total cost now is $32 + $14 = $46.\nAfter buying the beanie, she has $7 remaining.\nTherefore, the total amount of money she started with is $46 + $7 = $53.\nFinal answer: 53.",
+  "usage": {
+    "prompt_tokens": 136,
+    "completion_tokens": 137,
+    "total_tokens": 273
+  },
+  "extracted_answer_text": "53.",
+  "extracted_answer": "53",
+  "gold_answer": "53",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

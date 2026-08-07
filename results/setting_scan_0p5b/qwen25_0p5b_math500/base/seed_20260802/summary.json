@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/setting_scan/base_0p5b_mean_initialized",
+  "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/setting_scan_math500/test_math500_500.jsonl",
+  "cell": "qwen25_0p5b_math500",
+  "arm": "base",
+  "benchmark": "math",
+  "run_seed": 20260802,
+  "problem_count": 500,
+  "samples_per_problem": 5,
+  "sample_count": 2500,
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "max_new_tokens": 2048,
+  "max_consecutive_pause": 32,
+  "outcome_counts": {
+    "correct": 744,
+    "wrong": 1686,
+    "unparseable": 0,
+    "truncated": 70
+  },
+  "accuracy": 0.2976,
+  "unparseable_rate": 0.0,
+  "cap_activated_samples": 0,
+  "pause_emission_rate": 0.0,
+  "mean_pause_count": 0.0,
+  "by_level": {
+    "Level 1": {
+      "problem_count": 43,
+      "sample_count": 215,
+      "outcome_counts": {
+        "correct": 141,
+        "wrong": 72,
+        "unparseable": 0,
+        "truncated": 2
+      },
+      "accuracy": 0.6558139534883721
+    },
+    "Level 2": {
+      "problem_count": 90,
+      "sample_count": 450,
+      "outcome_counts": {
+        "correct": 203,
+        "wrong": 236,
+        "unparseable": 0,
+        "truncated": 11
+      },
+      "accuracy": 0.45111111111111113
+    },
+    "Level 3": {
+      "problem_count": 105,
+      "sample_count": 525,
+      "outcome_counts": {
+        "correct": 189,
+        "wrong": 330,
+        "unparseable": 0,
+        "truncated": 6
+      },
+      "accuracy": 0.36
+    },
+    "Level 4": {
+      "problem_count": 128,
+      "sample_count": 640,
+      "outcome_counts": {
+        "correct": 146,
+        "wrong": 468,
+        "unparseable": 0,
+        "truncated": 26
+      },
+      "accuracy": 0.228125
+    },
+    "Level 5": {
+      "problem_count": 134,
+      "sample_count": 670,
+      "outcome_counts": {
+        "correct": 65,
+        "wrong": 580,
+        "unparseable": 0,
+        "truncated": 25
+      },
+      "accuracy": 0.09701492537313433
+    }
+  },
+  "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/setting_scan_0p5b/qwen25_0p5b_math500/base/seed_20260802/generations.jsonl"
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00592",
+  "source_index": 592,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:52.778646+00:00",
+  "response_id": "gen-1785629025-i5qBFi7lIMZzDsSUEstF",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629025,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to calculate the total distance John plans to travel.\nThe total distance is the sum of the two trips: 30 km and 20 km.\n30 km + 20 km = 50 km\n\nNext, we calculate the total fuel consumption based on the total distance.\nJohn uses 5 liters of fuel per km.\nTherefore, for 50 km, the fuel consumption is:\n5 liters/km * 50 km = 250 liters\n\nFinal answer: 250.",
+  "usage": {
+    "prompt_tokens": 96,
+    "completion_tokens": 110,
+    "total_tokens": 206
+  },
+  "extracted_answer_text": "250.",
+  "extracted_answer": "250",
+  "gold_answer": "250",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

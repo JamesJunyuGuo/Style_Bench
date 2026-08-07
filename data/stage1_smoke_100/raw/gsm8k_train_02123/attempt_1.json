@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_02123",
+  "source_index": 2123,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:08.495362+00:00",
+  "response_id": "gen-1785629094-eydHYQEfnhIhL184eYfZ",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629094,
+  "finish_reason": "stop",
+  "trace_text": "First, calculate the total cost of the crayons.\n5 packs of crayons at $5 each cost 5 * 5 = $25.\n\nNext, calculate the total cost of the books.\n10 books at $5 each cost 10 * 5 = $50.\n\nThen, calculate the total cost of the calculators.\n3 calculators at $5 each cost 3 * 5 = $15.\n\nNow, add the costs of the crayons, books, and calculators to find the total cost.\nThe total cost is 25 + 50 + 15 = $90.\n\nSubtract the total cost from Bruce's initial amount to find the change.\nThe change is 200 - 90 = $110.\n\nDetermine how many bags Bruce can buy with the change.\nEach bag costs $10, so Bruce can buy 110 / 10 = 11 bags.\n\nFinal answer: 11.",
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 206,
+    "total_tokens": 318
+  },
+  "extracted_answer_text": "11.",
+  "extracted_answer": "11",
+  "gold_answer": "11",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

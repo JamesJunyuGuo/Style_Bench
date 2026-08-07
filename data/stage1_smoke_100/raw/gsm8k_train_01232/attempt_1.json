@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01232",
+  "source_index": 1232,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:26.080413+00:00",
+  "response_id": "gen-1785629057-yVfpUzfMTWt6HAhKiTjs",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629057,
+  "finish_reason": "stop",
+  "trace_text": "First, we determine Megan's daily earnings. She works 8 hours a day and earns $7.50 per hour.\nDaily earnings = 8 hours/day * $7.50/hour = $60/day\n\nNext, we calculate her monthly earnings. She works 20 days a month.\nMonthly earnings = $60/day * 20 days/month = $1200/month\n\nThen, we calculate her total earnings for two months.\nTotal earnings for two months = $1200/month * 2 months = $2400\n\nFinal answer: $2400.",
+  "usage": {
+    "prompt_tokens": 96,
+    "completion_tokens": 128,
+    "total_tokens": 224
+  },
+  "extracted_answer_text": "$2400.",
+  "extracted_answer": "2400",
+  "gold_answer": "2400",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_03415",
+  "source_index": 3415,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:05:57.292419+00:00",
+  "response_id": "gen-1785629140-cwirHht9YRhGExnUg0nw",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629140,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to determine how much Jose charges for adults. Since he charges twice the amount for adults as he does for kids, and the charge for kids is $3, the charge for adults is:\n2 * $3 = $6\n\nNext, we calculate the daily earnings from kids. Jose charges $3 per kid and 8 kids swim per day:\n8 kids * $3 per kid = $24\n\nThen, we calculate the daily earnings from adults. Jose charges $6 per adult and 10 adults swim per day:\n10 adults * $6 per adult = $60\n\nNow, we find the total daily earnings by adding the earnings from kids and adults:\n$24 (kids) + $60 (adults) = $84\n\nTo find the weekly earnings, we multiply the total daily earnings by the number of days in a week (7 days):\n$84 per day * 7 days = $588\n\nFinal answer: $588.",
+  "usage": {
+    "prompt_tokens": 100,
+    "completion_tokens": 207,
+    "total_tokens": 307
+  },
+  "extracted_answer_text": "$588.",
+  "extracted_answer": "588",
+  "gold_answer": "588",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_05094",
+  "source_index": 5094,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:07:20.204748+00:00",
+  "response_id": "gen-1785629224-ZL9DHkZnTqavSGqEsR9v",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629224,
+  "finish_reason": "stop",
+  "trace_text": "First, determine the amount of the bill for medication.\nThe medication cost is 50% of 5000$, which is 0.50 * 5000 = 2500$.\n\nNext, calculate the remaining bill after medication costs.\nThe remaining bill is 5000$ - 2500$ = 2500$.\n\nThen, determine the amount of the bill for overnight stays.\nThe overnight stays cost is 25% of the remaining 2500$, which is 0.25 * 2500 = 625$.\n\nNext, subtract the cost of overnight stays and food from the remaining bill.\nThe cost for overnight stays and food is 625$ + 175$ = 800$.\n\nNow, calculate the remaining amount, which is the cost for the ambulance ride.\nThe remaining amount is 2500$ - 800$ = 1700$.\n\nFinal answer: 1700.",
+  "usage": {
+    "prompt_tokens": 127,
+    "completion_tokens": 222,
+    "total_tokens": 349
+  },
+  "extracted_answer_text": "1700.",
+  "extracted_answer": "1700",
+  "gold_answer": "1700",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

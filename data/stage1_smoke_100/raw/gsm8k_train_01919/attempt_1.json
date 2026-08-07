@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01919",
+  "source_index": 1919,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:56.262367+00:00",
+  "response_id": "gen-1785629084-zOuF5qbQpaQfrQ7E3jv8",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629084,
+  "finish_reason": "stop",
+  "trace_text": "Roger bought a house for $100,000.\nHe paid 20% down.\n20% of $100,000 is calculated as 0.20 * $100,000 = $20,000.\nThe remaining balance after Roger's down payment is $100,000 - $20,000 = $80,000.\nRoger's parents paid off 30% of the remaining balance.\n30% of $80,000 is calculated as 0.30 * $80,000 = $24,000.\nThe remaining balance after his parents' contribution is $80,000 - $24,000 = $56,000.\nFinal answer: 56000.",
+  "usage": {
+    "prompt_tokens": 109,
+    "completion_tokens": 187,
+    "total_tokens": 296
+  },
+  "extracted_answer_text": "56000.",
+  "extracted_answer": "56000",
+  "gold_answer": "56000",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

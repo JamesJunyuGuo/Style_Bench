@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00609",
+  "source_index": 609,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:59.966038+00:00",
+  "response_id": "gen-1785629027-v2sjPOGetK1Pz2y3hd6A",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629027,
+  "finish_reason": "stop",
+  "trace_text": "First, we need to determine how much money Angie has after contributing to necessities.\nAngie's salary is $80 per month.\nShe contributes $42 a month for necessities.\n\nWe calculate her remaining money after paying for necessities:\n80 - 42 = 38\n\nSo, she has $38 left after paying for necessities.\n\nNext, we know that at the end of the month, she had $18 left over.\nTo find out how much she paid in taxes, we subtract the amount she had left at the end of the month from the amount she had after paying for necessities:\n38 - 18 = 20\n\nThus, she paid $20 in taxes this month.\nFinal answer: 20.",
+  "usage": {
+    "prompt_tokens": 123,
+    "completion_tokens": 154,
+    "total_tokens": 277
+  },
+  "extracted_answer_text": "20.",
+  "extracted_answer": "20",
+  "gold_answer": "20",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

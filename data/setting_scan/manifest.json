@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "benchmark": "MATH full difficulty",
+  "selection_role": "Addendum A setting qualification only; no pause results",
+  "test_parquet": "/anvil/scratch/x-jguo7/cache/huggingface/hub/datasets--DigitalLearningGmbH--MATH-lighteval/blobs/7dca8d6e41af88ecf82f2b5f36eb5530e083aaaa86ee325f62bd5c31535178c6",
+  "eval_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/setting_scan/test_math_full_400.jsonl",
+  "eval_count": 400,
+  "eval_seed": 20260802,
+  "population_level_counts": {
+    "Level 1": 437,
+    "Level 2": 894,
+    "Level 3": 1131,
+    "Level 4": 1214,
+    "Level 5": 1324
+  },
+  "eval_level_counts": {
+    "Level 1": 35,
+    "Level 2": 72,
+    "Level 3": 90,
+    "Level 4": 97,
+    "Level 5": 106
+  },
+  "eval_problem_id_sha256": "0c6a7949ec033dda53dc44ed0659a42c7df4098b274879f6a7bb2bb519d6feba",
+  "traces_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/retained_traces.jsonl",
+  "train_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/setting_scan/train_math_standard.parquet",
+  "retained_trace_count_before_length_filter": 6434,
+  "train_count": 6433,
+  "max_length": 2048,
+  "overlength_excluded_count": 1,
+  "overlength_excluded": [
+    {
+      "problem_id": "math_train_02616",
+      "level": "Level 5",
+      "sft_standard_token_length": 2324
+    }
+  ],
+  "train_problem_id_sha256": "ef4a412a28449142b12688179271f2c220dfc326236b02a8777928440a46fb55",
+  "train_level_counts": {
+    "Level 1": 558,
+    "Level 2": 1314,
+    "Level 3": 1499,
+    "Level 4": 1505,
+    "Level 5": 1555,
+    "Level ?": 2
+  }
+}

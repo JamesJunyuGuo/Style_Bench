@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_00059",
+  "source_index": 59,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:03:47.520272+00:00",
+  "response_id": "gen-1785629017-KmC73tSJmH9vpcQ7XWWi",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629017,
+  "finish_reason": "stop",
+  "trace_text": "Joanne collected 15 coins in the first hour.\nFor the next two hours, she collected 35 coins each hour. So for two hours, she collected 35 * 2 = 70 coins.\nIn the fourth hour, she collected 50 coins.\nBefore giving any coins to her coworker, Joanne had 15 (first hour) + 70 (next two hours) + 50 (fourth hour) = 135 coins.\nJoanne gave 15 coins to her coworker, so she had 135 - 15 = 120 coins left.\nFinal answer: 120.",
+  "usage": {
+    "prompt_tokens": 144,
+    "completion_tokens": 141,
+    "total_tokens": 285
+  },
+  "extracted_answer_text": "120.",
+  "extracted_answer": "120",
+  "gold_answer": "120",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

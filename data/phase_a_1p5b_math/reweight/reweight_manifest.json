@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "spec_addendum": "D/E/F",
+  "source_traces": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1_math_full/retained_traces.jsonl",
+  "source_signals": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/stage1b_signals_qwen25_1p5b_math/signals_qwen25_1p5b_math.jsonl",
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/setting_scan/base_1p5b_mean_initialized",
+  "trace_count": 6434,
+  "trace_problem_id_sha256": "bb9dc91521748e6de0b7f11e2bd82daa49d727713deb7fcbc8ab9a2372ac1f2b",
+  "lambdas": [
+    2,
+    4,
+    8
+  ],
+  "signal": "student_nll_top_25_percent_steps",
+  "max_length": 4096,
+  "truncation": "error",
+  "pad_mode": "no_padding",
+  "loss_mask_dtype": "torch.float32",
+  "maximum_sequence_length": 2324,
+  "selected_target_count": 650757,
+  "files": {
+    "2": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/reweight/train_reweight_nll_lambda_2.parquet",
+    "4": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/reweight/train_reweight_nll_lambda_4.parquet",
+    "8": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/reweight/train_reweight_nll_lambda_8.parquet"
+  },
+  "supervised_response_token_counts": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/phase_a_1p5b_math/reweight/supervised_response_token_counts.jsonl",
+  "dilution_prediction": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/pause_dilution_prediction.json"
+}

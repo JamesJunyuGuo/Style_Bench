@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01523",
+  "source_index": 1523,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:39.136238+00:00",
+  "response_id": "gen-1785629071-XeZX7TmyUNgz9ApblgDD",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629071,
+  "finish_reason": "stop",
+  "trace_text": "The cost of fixing the damage to the wall is 1/6th the cost of buying a replacement stove.\nThe cost to fix the wall is 1/6 * 1200 = $200.\nThe total cost is the cost of the replacement stove plus the cost to fix the wall, which is 1200 + 200 = $1400.\nFinal answer: 1400.",
+  "usage": {
+    "prompt_tokens": 99,
+    "completion_tokens": 92,
+    "total_tokens": 191
+  },
+  "extracted_answer_text": "1400.",
+  "extracted_answer": "1400",
+  "gold_answer": "1400",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

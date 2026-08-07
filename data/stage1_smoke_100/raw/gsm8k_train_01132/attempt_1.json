@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_01132",
+  "source_index": 1132,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:04:31.144965+00:00",
+  "response_id": "gen-1785629057-pmsyemwqGzoGGloDoX3Z",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629057,
+  "finish_reason": "stop",
+  "trace_text": "To find the current number of employees in the factory, we need to follow these steps:\n\n1. Determine the number of workers that have been hired.\n2. Add the number of new workers to the original number of employees.\n\nStep 1: Calculate the number of new workers hired.\n25% of 852 workers is calculated as:\n25% = 0.25\n0.25 * 852 = 213\n\nStep 2: Add the new workers to the original number of employees.\n852 + 213 = 1065\n\nFinal answer: 1065.",
+  "usage": {
+    "prompt_tokens": 87,
+    "completion_tokens": 134,
+    "total_tokens": 221
+  },
+  "extracted_answer_text": "1065.",
+  "extracted_answer": "1065",
+  "gold_answer": "1065",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}

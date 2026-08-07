@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "model_path": "/anvil/scratch/x-jguo7/agent_eval/stylebench/checkpoints/setting_scan/qwen25_1p5b_math_full/standard/seed_20260803/global_step_114/huggingface",
+  "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/setting_scan/test_math_full_400.jsonl",
+  "cell": "qwen25_1p5b_math_full",
+  "arm": "standard",
+  "benchmark": "math",
+  "run_seed": 20260803,
+  "problem_count": 400,
+  "samples_per_problem": 3,
+  "sample_count": 1200,
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "max_new_tokens": 1024,
+  "max_consecutive_pause": 32,
+  "outcome_counts": {
+    "correct": 570,
+    "wrong": 512,
+    "unparseable": 0,
+    "truncated": 118
+  },
+  "accuracy": 0.475,
+  "unparseable_rate": 0.0,
+  "cap_activated_samples": 0,
+  "pause_emission_rate": 0.0,
+  "mean_pause_count": 0.0,
+  "by_level": {
+    "Level 1": {
+      "problem_count": 35,
+      "sample_count": 105,
+      "outcome_counts": {
+        "correct": 77,
+        "wrong": 27,
+        "unparseable": 0,
+        "truncated": 1
+      },
+      "accuracy": 0.7333333333333333
+    },
+    "Level 2": {
+      "problem_count": 72,
+      "sample_count": 216,
+      "outcome_counts": {
+        "correct": 140,
+        "wrong": 70,
+        "unparseable": 0,
+        "truncated": 6
+      },
+      "accuracy": 0.6481481481481481
+    },
+    "Level 3": {
+      "problem_count": 90,
+      "sample_count": 270,
+      "outcome_counts": {
+        "correct": 149,
+        "wrong": 102,
+        "unparseable": 0,
+        "truncated": 19
+      },
+      "accuracy": 0.5518518518518518
+    },
+    "Level 4": {
+      "problem_count": 97,
+      "sample_count": 291,
+      "outcome_counts": {
+        "correct": 142,
+        "wrong": 122,
+        "unparseable": 0,
+        "truncated": 27
+      },
+      "accuracy": 0.4879725085910653
+    },
+    "Level 5": {
+      "problem_count": 106,
+      "sample_count": 318,
+      "outcome_counts": {
+        "correct": 62,
+        "wrong": 191,
+        "unparseable": 0,
+        "truncated": 65
+      },
+      "accuracy": 0.1949685534591195
+    }
+  },
+  "generations_file": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/setting_scan/qwen25_1p5b_math_full/standard/seed_20260803/generations.jsonl"
+}

@@ -1,0 +1,22 @@
+{
+  "problem_id": "gsm8k_train_06662",
+  "source_index": 6662,
+  "attempt_number": 1,
+  "teacher_model_requested": "qwen/qwen-2.5-72b-instruct",
+  "requested_at_utc": "2026-08-02T00:09:17.430090+00:00",
+  "response_id": "gen-1785629345-Gc1uUoi86jzhIw6viPOi",
+  "response_model": "qwen/qwen-2.5-72b-instruct",
+  "created": 1785629345,
+  "finish_reason": "stop",
+  "trace_text": "Queenie earns $150 per day for her regular work.\nShe works for 5 days, so her regular pay is 5 days * $150/day = $750.\nQueenie also earns an additional $5 per hour for overtime.\nShe works 4 hours of overtime, so her overtime pay is 4 hours * $5/hour = $20.\nHer total earnings will be the sum of her regular pay and her overtime pay: $750 + $20 = $770.\nFinal answer: 770.",
+  "usage": {
+    "prompt_tokens": 99,
+    "completion_tokens": 118,
+    "total_tokens": 217
+  },
+  "extracted_answer_text": "770.",
+  "extracted_answer": "770",
+  "gold_answer": "770",
+  "answer_extraction": "explicit_final_marker",
+  "is_correct": true
+}
