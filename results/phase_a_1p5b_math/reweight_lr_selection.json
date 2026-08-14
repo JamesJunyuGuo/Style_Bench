@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "family": "reweight_nll",
+  "neutral_lambda": 4,
+  "optimizer_steps": 342,
+  "run_seeds": [
+    20260802,
+    20260803
+  ],
+  "candidate_lrs": [
+    2e-06,
+    4e-06
+  ],
+  "selection_metric": "pooled frozen-dev exact-answer accuracy",
+  "candidates": [
+    {
+      "lr": 2e-06,
+      "tag": "lr2em6",
+      "seed_accuracies": [
+        0.5206666666666667,
+        0.51
+      ],
+      "pooled_accuracy": 0.5153333333333333,
+      "truncation_rate": 0.0016666666666666668,
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr2em6_steps342/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr2em6_steps342/seed_20260803/summary.json"
+      ]
+    },
+    {
+      "lr": 4e-06,
+      "tag": "lr4em6",
+      "seed_accuracies": [
+        0.5266666666666666,
+        0.5253333333333333
+      ],
+      "pooled_accuracy": 0.526,
+      "truncation_rate": 0.002,
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr4em6_steps342/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr4em6_steps342/seed_20260803/summary.json"
+      ]
+    }
+  ],
+  "selected": {
+    "lr": 4e-06,
+    "tag": "lr4em6",
+    "seed_accuracies": [
+      0.5266666666666666,
+      0.5253333333333333
+    ],
+    "pooled_accuracy": 0.526,
+    "truncation_rate": 0.002,
+    "summary_files": [
+      "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr4em6_steps342/seed_20260802/summary.json",
+      "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr4em6_steps342/seed_20260803/summary.json"
+    ]
+  }
+}

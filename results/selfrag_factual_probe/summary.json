@@ -1,0 +1,317 @@
+{
+  "schema_version": 2,
+  "model_id": "selfrag/selfrag_llama2_7b",
+  "manifest_seed": 20260809,
+  "manifest_expected_generations": 2100,
+  "n_generations": 2100,
+  "bootstrap_draws": 10000,
+  "condition_summary": {
+    "arc_challenge": {
+      "no_passage_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.72,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_1_forced_irrelevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.71,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_1_forced_relevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.7,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_1_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.7,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "relevant": 90,
+          "irrelevant": 10
+        }
+      },
+      "rank_5_forced_irrelevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.71,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_5_forced_relevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.7,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_5_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.7,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "relevant": 90,
+          "irrelevant": 10
+        }
+      }
+    },
+    "popqa": {
+      "answer_absent_forced_irrelevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.29,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "answer_absent_forced_relevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.3,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "answer_absent_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.3,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "irrelevant": 6,
+          "relevant": 94
+        }
+      },
+      "answer_present_forced_irrelevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.71,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "answer_present_forced_relevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.78,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "answer_present_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.78,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "relevant": 98,
+          "irrelevant": 2
+        }
+      },
+      "no_passage_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.23,
+        "length_cap_rate": 0.01,
+        "natural_relevance_decisions": {
+          "None": 87,
+          "irrelevant": 4,
+          "relevant": 9
+        }
+      }
+    },
+    "pubhealth": {
+      "no_passage_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.69,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_1_forced_irrelevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.75,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_1_forced_relevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.72,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_1_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.76,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "irrelevant": 59,
+          "relevant": 41
+        }
+      },
+      "rank_5_forced_irrelevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.77,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_5_forced_relevant": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.73,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "None": 100
+        }
+      },
+      "rank_5_natural": {
+        "n": 100,
+        "parse_rate": 1.0,
+        "accuracy": 0.77,
+        "length_cap_rate": 0.0,
+        "natural_relevance_decisions": {
+          "irrelevant": 64,
+          "relevant": 36
+        }
+      }
+    }
+  },
+  "dataset_effects": {
+    "popqa": {
+      "n": 100,
+      "roles": {
+        "primary_context": "answer_present",
+        "contrast_context": "answer_absent"
+      },
+      "point_estimates": {
+        "delta_primary_context": 0.07,
+        "delta_contrast_context": 0.01,
+        "causal_interaction": 0.06,
+        "natural_relevance_separation": 0.04
+      },
+      "bootstrap_ci95": {
+        "causal_interaction": [
+          0.0,
+          0.12
+        ],
+        "delta_contrast_context": [
+          -0.03,
+          0.05
+        ],
+        "delta_primary_context": [
+          0.02,
+          0.12
+        ],
+        "natural_relevance_separation": [
+          -0.01,
+          0.09
+        ]
+      }
+    },
+    "pubhealth": {
+      "n": 100,
+      "roles": {
+        "primary_context": "rank_1",
+        "contrast_context": "rank_5"
+      },
+      "point_estimates": {
+        "delta_primary_context": -0.03,
+        "delta_contrast_context": -0.04,
+        "causal_interaction": 0.01,
+        "natural_relevance_separation": 0.05
+      },
+      "bootstrap_ci95": {
+        "causal_interaction": [
+          -0.03,
+          0.06
+        ],
+        "delta_contrast_context": [
+          -0.09,
+          0.0
+        ],
+        "delta_primary_context": [
+          -0.08,
+          0.01
+        ],
+        "natural_relevance_separation": [
+          -0.07,
+          0.17
+        ]
+      }
+    },
+    "arc_challenge": {
+      "n": 100,
+      "roles": {
+        "primary_context": "rank_1",
+        "contrast_context": "rank_5"
+      },
+      "point_estimates": {
+        "delta_primary_context": -0.01,
+        "delta_contrast_context": -0.01,
+        "causal_interaction": 0.0,
+        "natural_relevance_separation": 0.0
+      },
+      "bootstrap_ci95": {
+        "causal_interaction": [
+          -0.04,
+          0.04
+        ],
+        "delta_contrast_context": [
+          -0.05,
+          0.03
+        ],
+        "delta_primary_context": [
+          -0.04,
+          0.02
+        ],
+        "natural_relevance_separation": [
+          -0.07,
+          0.07
+        ]
+      }
+    }
+  },
+  "popqa_behavioral_gate": {
+    "minimum_primary_effect": 0.1,
+    "minimum_forced_condition_parse_rate": 0.95,
+    "observed_minimum_forced_condition_parse_rate": 1.0,
+    "primary_effect_pass": false,
+    "specificity_interaction_pass": false,
+    "pass": false
+  },
+  "hidden_probe_authorized": false
+}

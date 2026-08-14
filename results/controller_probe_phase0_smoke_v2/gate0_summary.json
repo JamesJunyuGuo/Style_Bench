@@ -1,0 +1,172 @@
+{
+  "hidden_analysis_authorized": false,
+  "manifest_sha256": "9b217e8089320f9ec7fd7016f0524d31891a7fb53b71a6d91171c9256ba2c9dd",
+  "models": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+      "cells": {
+        "calibration_shift/induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.0517578125e-05,
+            "chance_margin_ci_high": -3.0517578125e-05,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.25
+          }
+        },
+        "compositional_program/induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.5
+          }
+        },
+        "finite_state/explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.0
+          }
+        },
+        "finite_state/induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.125
+          }
+        }
+      },
+      "eligible_complex_cells": [],
+      "pass": false
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "cells": {
+        "calibration_shift/induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.0517578125e-05,
+            "chance_margin_ci_high": -3.0517578125e-05,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.0
+          }
+        },
+        "compositional_program/induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.25
+          }
+        },
+        "finite_state/explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.5
+          }
+        },
+        "finite_state/induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "n_pairs": 1,
+            "n_rows": 8,
+            "parse_rate": 0.0
+          }
+        }
+      },
+      "eligible_complex_cells": [],
+      "pass": false
+    }
+  },
+  "selected_model": null,
+  "status": "no_behavioral_substrate"
+}

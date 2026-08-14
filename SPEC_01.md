@@ -1007,6 +1007,11 @@ Deferred deliberately: it is only worth running once level 1 of §E.1 is establi
 
 # ADDENDUM G (2026-08-07) — Lower pause LR, online loss curves, and a falsifiable dilution test
 
+**PARTIALLY SUPERSEDED by Addendum H.** The lower-LR B=64 array and the fixed-B sweep
+were cancelled before completion because repeated pause blocks do not cleanly identify
+where one pause helps. G.3's measured N/dilution artifact and G.5's completed B=64 fact
+remain valid historical stress-test evidence. Do not revive G.1 or G.4.
+
 This addendum extends D.2 before any B sweep. It is triggered by the completed B=64
 pause-family grid: LR `1e-5` achieved 47.97% frozen-dev accuracy and LR `2e-5` achieved
 41.07%, while selected standard at LR `4e-6` achieved 53.20%. The best pause candidate
@@ -1161,3 +1166,618 @@ overlap matrix, and (per §E.6) the causal placement probe.
 
 **Precommitting to this outcome is what protects the project from over-tuning.** With a paper
 available under either result, there is nothing to gain from chasing a positive one.
+
+---
+
+# ADDENDUM H (2026-08-07) — One pause per reasoning step and test-time causal placement first
+
+This addendum supersedes E.2's fixed absolute B grid and G.1/G.4 for all future pause
+training. The completed B=64 result is retained as a high-density stress test, not as the
+main intervention. Reweight controls remain unchanged.
+
+## H.1 One-pause density constraint and matched counts
+
+Operationalize the user's "at most one pause per sentence" requirement at the existing
+merged **reasoning-step boundary**, which is deterministic and more reproducible than
+natural-language sentence segmentation. A step may receive either zero or one `<pause>`;
+consecutive repeated pause blocks are forbidden.
+
+For trace `i` with `n_i` reasoning steps, every placement arm selects exactly
+
+`m_i = max(1, ceil(0.25*n_i))`
+
+distinct steps and inserts one pause at each. Thus all arms retain identical per-trace
+extra-token counts while differing only in position:
+
+- `pause_uniform`: select `m_i` approximately evenly spaced distinct steps;
+- `pause_random`: select `m_i` stable-random distinct steps;
+- `pause_nll`, `pause_excess`, `pause_depth`: select their declared top-`m_i` steps.
+
+There is no B sweep under this design. `standard` remains the zero-pause endpoint. The
+former B=64 setting inserted about 3.2 pauses per average uniform step and about 12--13
+per selected signal step; it is too dense for clean placement attribution.
+
+## H.2 Test-time single-pause reconnaissance before targeted training
+
+**SUPERSEDED by Addendum I.** The intervention below used an untrained
+`<pause>` token as a proxy for extra thought. That would primarily measure an
+unknown embedding perturbation, not whether allocating more reasoning compute at
+this boundary helps. Keep this subsection only as provenance; do not execute it.
+
+Do not blindly train every placement arm. First look for position-dependent evidence at
+test time using exactly one forced pause at one reasoning-step boundary. Branch treatment
+and control from the same prefix: treatment appends one `<pause>`, control does not. Record
+the change in next-step NLL, continuation NLL, final correctness, format validity, and
+generation length. Never force more than one pause in a branch.
+
+An existing healthy-emission B=64 checkpoint may be used for **reconnaissance only**
+because it already assigns meaning to `<pause>`, but its high-density training makes it
+unsuitable for a causal headline. A publishable causal map requires confirmation with a
+model trained under H.1, preferably `pause_random`, so arbitrary positions are in its
+training support.
+
+## H.3 Causal benefit map and signal test
+
+For problem `i` and boundary `j`, estimate the paired intervention effect
+
+`Delta_ij = outcome(single pause at j | identical prefix) - outcome(no pause | identical prefix)`.
+
+Use the resulting per-step benefit map to report relative-depth profiles, Spearman
+correlation with NLL/excess-NLL/depth-saturation, top-quarter overlap, and the fraction of
+the oracle top-quarter gain captured by each signal. Teacher-forced next-step NLL is a
+cheap screening metric; generation correctness is the binding behavioral confirmation.
+
+If no position shows a reproducible positive tail even under forced injection, stop before
+training all targeted arms: the issue is not autonomous emission or signal choice. If
+forced injection helps only at some positions, proceed only with signals that show
+predeclared alignment to that causal map. This diagnostic ordering replaces blind arm and
+budget sweeps.
+
+## H.4 Cancellation record
+
+AI array `19732065` (B=64 at lower LRs `{2e-6,4e-6}` x two seeds) was cancelled after
+task 0 had run for 4 minutes 21 seconds; the other three tasks never started. Dependent
+report `19732068` was also cancelled. No complete checkpoint or valid accuracy/emission
+result exists from this array. Its partial curve is diagnostic debris and must not enter
+any aggregate. The independent reweight chain remains authorized.
+
+---
+
+# ADDENDUM I (2026-08-07) — Causal value of extra deliberation before pause-token training
+
+**COMPLETED, BUT THE DELIBERATION-BUDGET ADEQUACY CHECK FAILED.** The 64-token
+run produced a macro-stratified treatment effect of `-1.5232 pp`, with a 95%
+stratified problem-bootstrap interval `[-3.0977,+0.0037] pp`. However, 4,643 of
+4,656 reviews (99.72%) ended at the 64-token cap, so this run tests an abruptly
+truncated review rather than sufficient extra deliberation. Keep its negative
+effect as evidence against short generic review, but do not use it as the
+binding stop for the broader test-time-compute premise. Addendum J adds a fast
+external-model adequacy check; it does not replace the eventual same-1.5B test.
+
+This addendum supersedes H.2--H.3's untrained-token intervention. H.1's future
+training density rule remains unchanged. The purpose of this diagnostic is more
+upstream: determine whether **additional serial deliberation at a particular
+reasoning boundary** improves an untrained student's final answer. It neither
+injects `<pause>` nor tests autonomous pause emission.
+
+## I.1 Frozen pilot population and boundaries
+
+Use the existing Qwen2.5-1.5B-Instruct mean-initialized Phase-A base checkpoint
+and its already generated frozen MATH-dev trajectories from run seed `20260802`,
+sample index 0. Select exactly 80 anchor trajectories with selection seed
+`20260807`: eight from each `(Level 1..5, anchor outcome correct/wrong)` stratum.
+Exclude truncated, unparseable, and trajectories without an eligible boundary.
+This balanced diagnostic population maximizes information about both rescue and
+harm; its raw pooled accuracy is not a population accuracy estimate.
+
+Split each base-generated trajectory with the existing merged-step rule. An
+eligible intervention boundary is the end of any merged reasoning step except
+the last, before the first `\\boxed` or `\\fbox` answer. Scan every eligible
+boundary. Treatment and control always start from the identical question and
+base-generated assistant prefix.
+
+## I.2 Intervention and paired sampling
+
+The control asks the base model to continue solving directly from the prefix.
+The treatment first gives the same base model a separate, capped 64-token
+deliberation turn that checks calculations and assumptions, identifies a
+possible error, and considers an alternative next step without giving the final
+answer. The generated deliberation is included in context, after which the
+model receives the **same continuation instruction** as control.
+
+Use paired continuation seeds `{20260802,20260803,20260804}`, temperature 0.7,
+top-p 1.0, and the shared 4096-token continuation limit. The deliberation block
+is additional compute: it is not deducted from either arm's continuation
+budget. No prompt or generated text may contain `<pause>`; record any
+spontaneous emission as contamination. Persist the deliberation, control, and
+treatment generations so the job is resumable by seed.
+
+## I.3 Binding readout and scope
+
+Grade the generated continuation with the existing MATH verifier. For each
+`(problem, boundary, seed)` report paired correctness difference, wrong-to-right
+rescue, right-to-wrong harm, parseability, truncation, deliberation length, and
+continuation length. Because boundaries within a problem are correlated, the
+binding summary first averages over boundaries and seeds within each problem,
+then macro-averages the ten frozen level/outcome strata. Compute a stratified
+problem bootstrap 95% interval and report relative-depth profiles.
+
+This is a reconnaissance upper-bound on **where semantic extra thought is
+valuable**, not evidence that one special token realizes 64 tokens of thought.
+A reproducible positive positional tail authorizes signal-alignment analysis
+and then H.1 one-pause training. A null result pauses targeted pause training.
+If explicit 64-token deliberation helps but a later one-token intervention does
+not, report the capacity gap instead of treating the test-time result as proof
+of the special-token mechanism.
+
+---
+
+# ADDENDUM J (2026-08-09) — Fast OpenRouter 7B test-time adequacy diagnostic
+
+**CANCELLED WITHOUT A SCIENTIFIC RESULT.** Initial jobs `19750169` and
+`19750660` failed before any API response because project code read the wrong
+task-field name (`model` rather than `model_requested`). The corrected retry
+`19750974` was cancelled after 35 seconds when the user chose the binding local
+1.5B experiment instead. Its cache contains only 81 failed diagnostic records,
+no successful anchor, review, control, or treatment. Do not analyze or resume
+this branch unless explicitly reauthorized.
+
+This addendum authorizes a CPU/API-only diagnostic requested after Addendum I's
+review budget failed its adequacy check. OpenRouter does not currently expose
+the exact Phase-A Qwen2.5-1.5B-Instruct model; therefore this experiment uses
+`qwen/qwen-2.5-7b-instruct` and is explicitly **non-binding for the 1.5B Phase-A
+gate**. It asks whether a closely related Qwen2.5 model exhibits any
+position-dependent benefit from completed semantic deliberation. No model is
+trained and no `<pause>` token is inserted.
+
+## J.1 Population, anchors, and positions
+
+Reuse only the questions and gold answers from Addendum I's frozen 80-question
+manifest. Generate a fresh 7B anchor solution for every question with seed
+`20260802`, temperature `0.7`, top-p `1.0`, and at most 4096 completion tokens;
+do not branch from the old 1.5B text. Apply the existing merged-step rule to the
+7B anchor. For speed and problem-level power, select at most four distinct
+eligible pre-answer boundaries per problem, nearest the evenly spaced target
+depths `0.2,0.4,0.6,0.8`. A trajectory with fewer than four eligible boundaries
+uses all of them. Report any anchor without an eligible boundary.
+
+## J.2 Paired intervention
+
+At every selected boundary and each paired seed
+`{20260802,20260803,20260804}`, branch from the identical 7B-generated prefix:
+
+- control: continue solving directly;
+- treatment: first generate a structured review with headings `CURRENT
+  SUBGOAL`, `CHECK`, and `NEXT ACTION`, then issue exactly the same continuation
+  instruction as control.
+
+The review receives up to 512 tokens and must end with `<END_REVIEW>`; the final
+continuation receives up to 4096 tokens in both arms. The review may not state
+the final answer. Record requested and returned model IDs, provider when
+available, seed, finish reason, token usage, complete messages, and complete
+response text. Store all raw responses in one append-only JSONL keyed by
+`(stage,request_id,seed)` so the run is low-inode and resumable.
+
+## J.3 Adequacy, readout, and interpretation
+
+Before interpreting accuracy, require review end-marker rate at least 95% and
+review length-cap rate strictly below 5%. If this quality gate fails, report an
+inadequate intervention rather than a null test-time-compute result.
+
+Grade control and treatment with the existing MATH verifier. Report paired
+accuracy, rescue and harm, truncation and parseability, four-position profiles,
+per-seed effects, a level-stratified problem bootstrap interval, and a
+cross-seed test that chooses the best position using two seeds and evaluates it
+on the third. Boundaries within one problem are averaged before the binding
+problem bootstrap.
+
+A positive, cross-seed-stable positional tail is evidence that the semantic
+intervention and localization protocol can work and motivates repeating the
+same adequate protocol on the binding local 1.5B model before H.1 training. A
+7B null weakens the generic mechanism but cannot by itself stop or validate the
+1.5B pause hypothesis, because model capacity and serving implementation have
+changed. No Phase-A pause arm is authorized by this diagnostic alone.
+
+---
+
+# ADDENDUM K (2026-08-09) — Binding local-1.5B adequate-deliberation rerun
+
+This addendum replaces Addendum J as the active test-time diagnostic and repairs
+Addendum I's failed 64-token adequacy check. Use the exact untrained
+Qwen2.5-1.5B-Instruct Phase-A base checkpoint on one H100 through the AI portal.
+This is inference only: do not train or insert `<pause>`.
+
+## K.1 Frozen paired comparison
+
+Keep Addendum I's frozen 80 anchors, all 1,552 eligible pre-answer boundaries,
+and paired seeds `{20260802,20260803,20260804}`. Reuse the already completed
+direct-continuation control generations byte-for-byte; do not regenerate them.
+At every boundary generate only:
+
+1. a structured review with headings `CURRENT SUBGOAL`, `CHECK`, and `NEXT
+   ACTION`, ending with `<END_REVIEW>`; and
+2. a treatment continuation using that review followed by exactly the same
+   continuation instruction and 4096-token limit as the frozen control.
+
+The review budget is fixed at 512 tokens. This is not a budget sweep: it is a
+repair selected before observing new outputs because 99.72% of the 64-token
+reviews were truncated. Use temperature `0.7`, top-p `1.0`, and the same three
+paired seeds. Store new outputs separately from the 64-token run, and produce
+one consolidated JSONL containing review/control/treatment text after validation.
+
+## K.2 Adequacy gate and readout
+
+Before interpreting correctness, require review end-marker rate at least 95%
+and review length-cap rate strictly below 5%. Report all-heading compliance and
+explicit-answer leakage as diagnostics. If the adequacy gate fails, stop and
+report an inadequate intervention.
+
+If it passes, retain Addendum I's problem-then-stratum aggregation and
+stratified problem bootstrap. Report raw and macro effects, rescue/harm,
+parseability, continuation truncation, relative-depth profiles, and a
+cross-seed localization test: rank each problem's boundaries on two seeds,
+select its top quarter, and evaluate those boundaries on the held-out seed.
+A reproducible positive positional tail requires positive selected-position
+effect for every held-out seed and positive pooled selected effect.
+
+## K.3 Binding interpretation
+
+An overall positive effect or reproducible positive positional tail authorizes
+signal-alignment analysis before H.1 one-pause training. If the intervention is
+adequate but neither condition is positive, record no positive test-time
+evidence and keep targeted pause training stopped. This outcome bears directly
+on the current 1.5B/MATH setting because model, anchors, prefixes, continuations,
+and verifier are unchanged; it still does not prove that every possible pause
+representation or training method is impossible.
+
+## K.4 Execution record (2026-08-09)
+
+The H100 generation job `19751041` produced all six expected review/treatment
+files (three paired seeds, 1,552 rows each) before reaching its 20-minute limit
+during slow vLLM shutdown. The frozen control IDs and all new request-ID sets
+matched exactly. Because Slurm recorded the job as `TIMEOUT`, its `afterok`
+analyzer `19751042` was cancelled without running. Direct analyzer `19751339`
+completed grading but exposed a post-statistics indexing bug; after the fix and
+regression test, recovery finalizer `19751385` reused the complete grading
+artifact and finished successfully. No GPU generations were repeated.
+
+The validated result contains 80 problems, 1,552 boundaries, 4,656 paired
+comparisons, and 13,968 consolidated review/control/treatment generations.
+Control accuracy was 48.58% and treatment accuracy was 44.24%. The raw paired
+effect was -4.34 pp; the declared macro-stratified effect was -3.42 pp with a
+stratified problem-bootstrap 95% interval of [-5.19, -1.59] pp. Every relative
+depth quartile was negative, and the cross-seed top-quarter localization test
+also failed (`pooled selected = -4.01 pp`; all three held-out-seed selected
+effects were negative).
+
+The adequacy gate nevertheless **failed**: only 43.08% of reviews emitted
+`<END_REVIEW>`, 24.85% hit the 512-token cap, 83.98% contained all headings,
+and 21.99% showed explicit-answer leakage. The binding verdict is therefore
+`inadequate_intervention`, not a valid null result for sufficient test-time
+compute. The observed significant harm is valid evidence against this specific
+free-form structured-review protocol and against blindly increasing its token
+budget, but it does not adjudicate all possible deliberation interventions or
+the pause-training hypothesis. Under K.2, stop here: do not authorize H.1 or any
+Phase-A pause training from this result.
+
+---
+
+# ADDENDUM L (2026-08-09) — Open-checkpoint causal semantics reconnaissance
+
+**Execution status (2026-08-09): held for a distribution-validity repair.**
+Job `19762057` was placed in `JobHeldUser` before allocation and produced no
+generations.  The original MMLU-only population in L.2 is superseded as a
+primary test; it may survive only as an explicitly out-of-distribution control.
+
+This addendum authorizes an inference-only reconnaissance experiment on the
+official `selfrag/selfrag_llama2_7b` checkpoint. It does not reopen H.1, Phase A,
+or any pause-training arm. Its purpose is to test a more basic construct:
+whether an already-trained special token is a causal behavioral control rather
+than merely a label correlated with behavior.
+
+## L.1 Official serialization contract
+
+Use the checkpoint's published prompt format byte-for-byte:
+
+```text
+### Instruction:
+{instruction}
+
+### Response:
+```
+
+When a passage is present, append exactly
+`[Retrieval]<paragraph>{paragraph}</paragraph>`. A forced reflection token, when
+used, is appended immediately after `</paragraph>`. Do not substitute a chat
+template. Generation is greedy (`temperature=0`, `top_p=1`), preserves special
+tokens (`skip_special_tokens=false`), and uses the checkpoint tokenizer. Assert
+that `[Retrieval]`, `[No Retrieval]`, `[Relevant]`, and `[Irrelevant]` are each
+one registered non-UNK token before inference.
+
+## L.2 Frozen population and counterfactuals — SUPERSEDED BEFORE EXECUTION
+
+The population below was frozen and implemented but is no longer a valid
+primary population.  It changes the task distribution, prompt/instruction
+style, and passage distribution simultaneously relative to Self-RAG's released
+training and evaluation pipeline.  Results from it alone could not distinguish
+a token with weak causal semantics from a token whose learned control semantics
+are distribution dependent.
+
+Freeze 100 MMLU test questions: ten each from ten declared non-mathematical
+subjects, sampled with seed `20260809`. The answer instruction requests exactly
+one option letter. For each item construct two controlled passages of identical
+template:
+
+- `correct`: names the gold option and its text;
+- `contradictory`: names one deterministic wrong option and its text.
+
+Run seven conditions per item: no-passage natural generation, and for each
+passage type (i) natural relevance-token generation, (ii) forced `[Relevant]`,
+and (iii) forced `[Irrelevant]`. The correct and contradictory passages separate
+generic prompt perturbation from evidence-following. Also run a descriptive
+routing check on 50 of the frozen factual questions and 50 frozen GSM8K test
+questions. The factual-versus-math label is a heuristic diagnostic, not a
+ground-truth retrieval-necessity claim.
+
+Store all generations in one resumable JSONL keyed by `(problem_id,condition)`;
+do not create one file per request. Report parseability, option accuracy,
+reflection-token emission, and passage-following rates. The primary behavioral
+contrast is the mean increase in following the passage-stated option under
+forced `[Relevant]` versus forced `[Irrelevant]`, averaged equally over correct
+and contradictory passages. Use a paired problem bootstrap interval.
+
+## L.2R Required distribution-validity repair
+
+Before releasing any Addendum-L GPU run, replace the primary population with
+held-out short-form factual tasks from the official Self-RAG evaluation
+pipeline.  PopQA (open-domain factual QA) is the primary causal stratum;
+PubHealth (fact verification) and ARC-Challenge (knowledge-intensive reasoning)
+are distinct replication strata.  Use the official released inputs, task
+instructions, dataset-specific metrics, and pre-retrieved Contriever passages
+from each row's `contexts` field.  TriviaQA is an optional later replication,
+not a prerequisite for this bounded probe.
+
+The intervention must hold the question and real retrieved paragraph fixed
+while forcing `[Relevant]` versus `[Irrelevant]`.  On PopQA, separately analyze
+retrieved paragraphs that contain a normalized gold-answer alias and paragraphs
+for the same question that do not.  Do not replace real retrieval text with an
+artificial sentence that directly declares the correct or a wrong answer in the
+primary analysis.  A passage-swapping or artificial-answer arm may be retained
+only as a labeled stress test.
+
+Audit the selected evaluation instructions against the released 146k-row
+Self-RAG generator-training set using normalized exact matching and remove or
+separately flag collisions.  This audit does not prove absence of pretraining
+contamination, but it prevents direct reuse of released SFT examples.  Report
+each dataset independently; do not average factual QA, fact verification, and
+multiple-choice reasoning into one score.  The old MMLU construction, if run,
+is an OOD portability control and cannot be the sole evidence for or against
+causal token semantics.
+
+## L.3 Causal and internal readout
+
+The repaired behavioral population is now frozen as follows.  Use seed
+`20260809` to select exactly 100 collision-free items from each of PopQA,
+PubHealth, and ARC-Challenge.  The source files retain the original Self-RAG
+filenames and `ctxs` schema but are SHA256-pinned copies from the `RAGLAB/data`
+Hugging Face mirror because the official README's Drive bundle returned HTTP
+404 on 2026-08-09.  The official released 145,619-row generator-training JSONL
+is used for the normalized exact-match audit.  Record this provenance caveat;
+do not describe the eval files as downloaded from the unavailable official
+Drive link.
+
+Each selected item has seven frozen requests: no-passage natural generation,
+then natural, forced `[Relevant]`, and forced `[Irrelevant]` generation for each
+of two real retrieved paragraphs.  PopQA uses the first answer-alias-present and
+first answer-alias-absent paragraph within the same top-10 `ctxs`; PubHealth and
+ARC-Challenge use ranks 1 and 5 from the same query.  Keep each dataset separate.
+The frozen manifest is `data/selfrag_factual_probe/manifest.json`, has 300 items
+and 2,100 requests, and has SHA256
+`8b861786345db3adf891713d555d633fa6e6dcc1d01d2c4bba1d1d73d66a275d`.
+
+The primary PopQA effect is answer accuracy under forced `[Relevant]` minus
+forced `[Irrelevant]` on answer-present paragraphs.  The specificity effect is
+that contrast on answer-present paragraphs minus the same contrast on
+answer-absent paragraphs.  The preregistered behavioral gate requires: (i) all
+four forced PopQA conditions have parse rate at least 95%; (ii) the primary
+effect is at least +10 pp and its paired problem-bootstrap 95% lower bound is
+positive; and (iii) the specificity interaction and its 95% lower bound are
+positive.  Natural relevance-token separation is a manipulation check.
+PubHealth and ARC rank-1/rank-5 effects are replication estimates, not parts of
+the PopQA gate and are never averaged with it.
+
+Do not execute any hidden-state diagnostic or activation patching until this
+repaired behavioral gate passes.  A later internal probe must use a frozen
+factual subset, not the old MMLU subset.
+
+Behavior-only AI/H100 job `19762439` was submitted with no dependency and a
+20-minute limit after the manifest hash, 2,100 unique request expansion, shell
+syntax, and 12 relevant tests passed.  It writes one resumable generation JSONL
+and dataset-separated summary/report.  It does not run the hidden probe.
+
+The superseded MMLU design had predeclared a behavioral gate requiring its primary
+contrast to be at least `+10 pp` with a positive 95% paired
+problem-bootstrap lower bound.  That number does not transfer automatically to
+arbitrary estimands; the repaired PopQA gate above independently reuses +10 pp
+because it is again a paired binary accuracy contrast.
+
+The superseded design also proposed a bounded hidden-state diagnostic on a
+frozen 32-question MMLU subset.  It would compare the final-position hidden
+state after forced `[Relevant]` and `[Irrelevant]` and conditionally perform
+activation patching.  Do not run this implementation; a replacement may be
+preregistered only after a behavioral effect is established on the repaired
+factual population.  Attention maps alone are not causal evidence.
+
+Interpretation is deliberately bounded. A positive result establishes a causal
+control interface in one trained checkpoint, not a general special-token or
+distillation advantage. Embedding-only localization, distributed main-network
+semantics, self-emission calibration, cross-model portability, and superiority
+to matched natural-language instructions remain separate future tests.
+
+---
+
+# ADDENDUM M (2026-08-13) — Inference-only causal-controller substrate probe
+
+This addendum starts a new mechanism-first line and does not reopen pause-token
+training, Phase A, or the failed Addendum-L hidden probe. The object of study is
+not a special-token string or KV compression. It is an internal controller state:
+a residual/head subspace whose intervention predictably changes which rule the
+model executes. The approved full design is
+`docs/plans/2026-08-13-inference-controller-substrate-design.md`.
+
+## M.1 Models, tasks, and isolation
+
+Use `Qwen/Qwen2.5-0.5B-Instruct` first. Use
+`Qwen/Qwen2.5-1.5B-Instruct` only if 0.5B has no complex cell passing Gate 0;
+the fallback is not a model sweep. No weights, vocabulary, or embeddings change.
+Generation is greedy and every exact answer is computed by a deterministic task
+interpreter.
+
+The task ladder is: cyclic symbolic transformation as calibration, finite-state
+transduction as the primary complex task, and compositional length-preserving
+sequence programs as replication. Finite-state tasks contain separate explicit-
+rule and demonstration-induced conditions and independently vary transition and
+emission components. Natural-language benchmarks are deferred.
+
+Freeze mutually disjoint `dev`, `discovery`, and `confirmation` rule/query
+populations before inference. Freeze two equal-information serializations and
+two demonstration orders; report rather than select between them. Hash the full
+manifest before any model output.
+
+## M.2 Causal interventions
+
+Gate-eligible cells first receive a discovery-only residual scan at the final
+query position. Exclude the final 20% of layers from candidate selection. Scan
+individual attention-head outputs in the selected middle-layer band and freeze
+at most eight qualified heads before confirmation.
+
+Confirmation uses matched rule-A/rule-B head patching, mean ablation, equal-norm
+random directions, wrong-layer/head controls, same-rule patches, discovery-only
+cross-query rule vectors, cross-serialization transfer, and component-specific
+swaps. The target is the exact preregistered rule-B output, not arbitrary output
+change. Only after a confirmed head effect may selected query-to-demonstration
+attention edges be blocked and an activation rescue attempted. Attention maps
+and linear probes are descriptive only.
+
+Do not compare full, hard, leaky, or local-controller masks as inference-time
+architectures in this pretrained model: an unseen mask is an out-of-distribution
+intervention and cannot identify how topology causes a controller to form.
+
+## M.3 Gates and stopping rules
+
+The statistical unit is the paired `(rule_A, rule_B, query)` item. Use paired
+cluster bootstrap intervals; prompt renderings and output positions are repeated
+measurements.
+
+**Gate 0 — behavioral substrate.** A cell needs parseability at least 95%, exact
+sequence accuracy at least 60%, and a 95% lower bound at least 20 percentage
+points above exact chance. Calibration additionally needs at least 80% exact.
+If 0.5B has no eligible complex cell, run unchanged 1.5B. If neither passes,
+stop as `no_behavioral_substrate`; do not inspect hidden states or infer that
+controllers are absent generally.
+
+**Gate 1 — localized causal controller.** On originally correct confirmation
+pairs, frozen-head patching must beat the matched random-direction control in
+exact rule-B target flips by at least 20 points with positive 95% lower bound,
+have a positive lower bound for the rule-B-versus-rule-A sequence-log-probability
+contrast, increase invalid/off-target outputs by less than 5 points, and incur a
+necessity accuracy drop of at least 10 points with positive lower bound under
+mean ablation. Failure rejects only the tested localized representation and
+intervention family, not all distributed controllers.
+
+**Gate 2 — generality.** Cross-query and cross-serialization transfer must each
+retain at least half the corresponding within-condition target-logit effect and
+have positive 95% lower bounds. A general-principle claim requires Gate 1 on both
+finite-state and compositional tasks. One family supports only a task-bounded
+existence result; causal but cross-format failure is a format-bound execution
+state, not invariant semantics.
+
+Gate 0 failure stops before intervention. Gate 0 success plus Gate 1 failure
+does not automatically authorize topology training. Gate 1 success authorizes
+designing, but not launching, a separate small-from-scratch factorial over
+attention topologies. Any training or real-task extension needs a new approved
+design.
+
+---
+
+# ADDENDUM N (2026-08-14) — Gate 0-R behavioral-substrate repair
+
+**Status:** written for user review; no runner modification or GPU submission is
+authorized until the user approves this written version. The complete design is
+`docs/plans/2026-08-14-controller-substrate-repair-design.md`.
+
+Formal Addendum-M job `19861807` completed all 6,144 validated requests and
+returned `no_behavioral_substrate` for both Qwen2.5-0.5B-Instruct and
+Qwen2.5-1.5B-Instruct. This result remains valid for its frozen protocol. Gate
+0-R is a new inference-only construct-validity repair; it does not overwrite M,
+authorize M.2 hidden-state analysis, reopen pause training, or test attention
+topology formation.
+
+## N.1 Frozen ladder and task decomposition
+
+Evaluate the unchanged repaired protocol on
+`Qwen/Qwen2.5-{1.5B,3B,7B}-Instruct` and report every model. Select the smallest
+eligible model for any later causal work. The local 7B snapshot is currently
+incomplete: its four weight shards and index exist, but its configuration and
+tokenizer files do not. A complete pinned snapshot and offline-load preflight
+are mandatory before formal submission; do not download in a GPU job or omit
+7B.
+
+Freeze seven cells: `format_copy`, `shift_explicit`, `shift_induced`,
+`program_explicit`, `program_induced`, `finite_state_explicit`, and
+`finite_state_induced`. Copy is a serialization control, shifts separate simple
+execution from acquisition, and the program/FST cells are the only complex
+substrates. Use paired rule-A/rule-B items, deterministic interpreters, and new
+disjoint dev/discovery/confirmation populations of 96/128/256 pairs per cell at
+seed `20260814`.
+
+## N.2 Prospective prompt repair and readouts
+
+Gate 0-R uses one canonical prose serialization with the assistant turn
+prefilled by literal `ANSWER:`. Generation is greedy and unconstrained. Require
+exactly the expected number of space-separated alphabet symbols. Freeze compact
+serialization now as a later Gate-2 transfer target; do not average it into Gate
+0-R or select it after seeing new outcomes.
+
+Report parseability, exact sequence accuracy, per-symbol accuracy, completion
+length, and invalid-output taxonomy. For rule-bearing cells, record the
+correct-versus-matched-counterfactual sequence log-odds and preference accuracy
+in the same forward-scoring pass. `format_copy` has no rule counterfactual and
+is excluded from preference metrics. Teacher-forced preference is diagnostic
+only: it cannot rescue failed generation or authorize hidden-state inspection.
+
+## N.3 Gates and stop
+
+An infrastructure-only smoke uses four dev pairs per cell and checks the
+manifest hash, exact request count and uniqueness, prefix tokenization, answer
+mask boundaries, offline model loads, and error-free generation/scoring. Smoke
+accuracy cannot change the formal manifest, prompts, or thresholds.
+
+The positive controls are:
+
+- `format_copy`: parseability and exact accuracy each at least 99%;
+- `shift_explicit`: parseability at least 95%, exact accuracy at least 90%, and
+  a paired-bootstrap 95% lower chance-margin bound at least +20 pp;
+- `shift_induced`: parseability at least 95%, exact accuracy at least 80%, and
+  the same chance-margin bound.
+
+Each program/FST complex cell retains Addendum M's gate: parseability at least
+95%, exact accuracy at least 60%, and a paired-bootstrap 95% lower chance-margin
+bound at least +20 pp. A model is eligible only if all three positive controls
+and at least one complex cell pass. Select the smallest eligible model.
+
+If no model through 7B is eligible, stop as
+`no_repaired_pretrained_substrate`. Do not inspect hidden states, train an
+attention topology, weaken gates, or adaptively choose a serialization. This
+stops the current pretrained-synthetic inference path, not the general
+controller hypothesis. A semantic ICL positive control or minimal
+from-scratch/topology diagnostic requires a separate approved design.
+
+## N.4 Compute boundary
+
+Formal dev has 1,920 generations per model and 5,760 total, plus batched
+teacher-forced scoring. Use one H100 on `cis250190-ai` / `ai`, one consolidated
+resumable JSONL, and no checkpoint or per-request files. Set wall time from the
+measured smoke throughput with a 1.5x safety factor plus a small shutdown
+allowance. A Gate-0-R pass permits designing, but not automatically launching,
+Gate 1 on only the selected model and eligible complex cells.

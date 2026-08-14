@@ -1,0 +1,147 @@
+{
+  "manifest_path": "data/selfrag_factual_probe/manifest.json",
+  "manifest_sha256": "8b861786345db3adf891713d555d633fa6e6dcc1d01d2c4bba1d1d73d66a275d",
+  "seed": 20260809,
+  "n_items": 300,
+  "n_expected_generations": 2100,
+  "datasets": {
+    "popqa": {
+      "source_rows": 1399,
+      "eligible_after_exclusions": 1036,
+      "selected": 100,
+      "selection_rate_from_source": 0.07147962830593281,
+      "exclusions": {
+        "context_ineligible": 359,
+        "duplicate_eval_query": 4
+      },
+      "context_character_lengths": {
+        "min": 18,
+        "p25": 206,
+        "median": 304.0,
+        "p75": 575,
+        "max": 1835
+      },
+      "context_rank_by_role": {
+        "answer_absent": {
+          "1": 46,
+          "2": 32,
+          "3": 13,
+          "6": 3,
+          "10": 1,
+          "5": 2,
+          "4": 3
+        },
+        "answer_present": {
+          "9": 1,
+          "1": 54,
+          "8": 7,
+          "2": 9,
+          "7": 5,
+          "4": 4,
+          "3": 10,
+          "6": 8,
+          "5": 2
+        }
+      }
+    },
+    "pubhealth": {
+      "source_rows": 987,
+      "eligible_after_exclusions": 987,
+      "selected": 100,
+      "selection_rate_from_source": 0.10131712259371833,
+      "exclusions": {},
+      "context_character_lengths": {
+        "min": 567,
+        "p25": 626,
+        "median": 652.0,
+        "p75": 680,
+        "max": 813
+      },
+      "context_rank_by_role": {
+        "rank_1": {
+          "1": 100
+        },
+        "rank_5": {
+          "5": 100
+        }
+      }
+    },
+    "arc_challenge": {
+      "source_rows": 1172,
+      "eligible_after_exclusions": 1166,
+      "selected": 100,
+      "selection_rate_from_source": 0.08532423208191127,
+      "exclusions": {
+        "duplicate_eval_query": 2,
+        "invalid_schema": 4
+      },
+      "context_character_lengths": {
+        "min": 523,
+        "p25": 602,
+        "median": 633.0,
+        "p75": 671,
+        "max": 747
+      },
+      "context_rank_by_role": {
+        "rank_1": {
+          "1": 100
+        },
+        "rank_5": {
+          "5": 100
+        }
+      }
+    }
+  },
+  "released_train_audit": {
+    "rows": 145619,
+    "normalized_unique_instruction_or_input_hashes": 133570,
+    "dataset_name_counts": {
+      "arc_easy": 2147,
+      "asqa": 3897,
+      "fever": 9966,
+      "flan_v2": 17817,
+      "gpt4_alpaca": 26168,
+      "nq": 15535,
+      "oasst1": 9464,
+      "obqa": 4699,
+      "sharegpt": 13406,
+      "stanford_alpaca": 25153,
+      "wow": 17367
+    },
+    "collision_rule": "exclude when normalized exact question or official formatted instruction equals a released training instruction or input"
+  },
+  "source_metadata": {
+    "popqa": {
+      "path": "data/selfrag_factual_probe/source/popqa_longtail_w_gs.jsonl",
+      "url": "https://huggingface.co/datasets/RAGLAB/data/resolve/main/eval_datasets/PopQA/popqa_longtail_w_gs.jsonl",
+      "provenance": "RAGLAB/data mirror using the original Self-RAG filename and ctxs schema; the official README Drive bundle returned HTTP 404 on 2026-08-09",
+      "sha256": "3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3",
+      "bytes": 20332067,
+      "rows": 1399
+    },
+    "pubhealth": {
+      "path": "data/selfrag_factual_probe/source/health_claims_processed.jsonl",
+      "url": "https://huggingface.co/datasets/RAGLAB/data/resolve/main/eval_datasets/PubHealth/health_claims_processed.jsonl",
+      "provenance": "RAGLAB/data mirror using the original Self-RAG filename and ctxs schema; the official README Drive bundle returned HTTP 404 on 2026-08-09",
+      "sha256": "64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0",
+      "bytes": 14559643,
+      "rows": 987
+    },
+    "arc_challenge": {
+      "path": "data/selfrag_factual_probe/source/arc_challenge_processed.jsonl",
+      "url": "https://huggingface.co/datasets/RAGLAB/data/resolve/main/eval_datasets/Arc_Challenge/arc_challenge_processed.jsonl",
+      "provenance": "RAGLAB/data mirror using the original Self-RAG filename and ctxs schema; the official README Drive bundle returned HTTP 404 on 2026-08-09",
+      "sha256": "6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a",
+      "bytes": 17117423,
+      "rows": 1172
+    },
+    "selfrag_train": {
+      "path": "data/selfrag_factual_probe/source/selfrag_train.jsonl",
+      "url": "https://huggingface.co/datasets/selfrag/selfrag_train_data/resolve/main/train.jsonl",
+      "provenance": "official selfrag/selfrag_train_data Hugging Face release",
+      "sha256": "c58e3687be56240ee3b6876f954723dcc1d572f94bb29def40be7d3c3cc26ef1",
+      "bytes": 255748659,
+      "rows": 145619
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "paired_seeds": [
+    20260802,
+    20260803,
+    20260804
+  ],
+  "problem_count": 80,
+  "boundary_count": 1552,
+  "pair_count": 4656,
+  "control_accuracy": 0.48582474226804123,
+  "treatment_accuracy": 0.4424398625429553,
+  "raw_paired_delta": -0.04338487972508591,
+  "macro_stratified_paired_delta": -0.03424164257896075,
+  "macro_stratified_bootstrap_95_ci": [
+    -0.05190860060233713,
+    -0.015918555882633047
+  ],
+  "rescue_count": 371,
+  "harm_count": 573,
+  "control_truncated": 44,
+  "treatment_truncated": 110,
+  "control_unparseable": 0,
+  "treatment_unparseable": 1,
+  "pause_string_contamination": 0,
+  "mean_review_tokens": 303.7792096219931,
+  "mean_control_tokens": 473.03006872852234,
+  "mean_treatment_tokens": 437.06378865979383,
+  "stratum_effects": {
+    "Level 1|correct": -0.04949580842437985,
+    "Level 1|wrong": 0.0388570783791372,
+    "Level 2|correct": -0.0036874073638779523,
+    "Level 2|wrong": -0.07726070226070227,
+    "Level 3|correct": -0.05846131637540306,
+    "Level 3|wrong": -0.05531607704245376,
+    "Level 4|correct": -0.05933305442772845,
+    "Level 4|wrong": -0.03819888917335154,
+    "Level 5|correct": -0.038708089391228925,
+    "Level 5|wrong": -0.0008121597096188737
+  },
+  "by_relative_depth": {
+    "Q1": {
+      "pair_count": 1062,
+      "control_accuracy": 0.5065913370998116,
+      "treatment_accuracy": 0.4576271186440678,
+      "paired_delta": -0.04896421845574388,
+      "rescue_rate": 0.10263653483992467,
+      "harm_rate": 0.15160075329566855
+    },
+    "Q2": {
+      "pair_count": 1212,
+      "control_accuracy": 0.49504950495049505,
+      "treatment_accuracy": 0.4389438943894389,
+      "paired_delta": -0.056105610561056105,
+      "rescue_rate": 0.08003300330033003,
+      "harm_rate": 0.13613861386138615
+    },
+    "Q3": {
+      "pair_count": 1257,
+      "control_accuracy": 0.48448687350835323,
+      "treatment_accuracy": 0.44311853619729513,
+      "paired_delta": -0.04136833731105807,
+      "rescue_rate": 0.07000795544948289,
+      "harm_rate": 0.11137629276054097
+    },
+    "Q4": {
+      "pair_count": 1125,
+      "control_accuracy": 0.4577777777777778,
+      "treatment_accuracy": 0.4311111111111111,
+      "paired_delta": -0.02666666666666667,
+      "rescue_rate": 0.06844444444444445,
+      "harm_rate": 0.0951111111111111
+    }
+  },
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20260809,
+  "graded_pairs": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/extra_deliberation_scan_1p5b_math_512/raw/graded_pairs.jsonl",
+  "scope": "binding_local_1p5b_adequate_deliberation_diagnostic",
+  "review_max_tokens": 512,
+  "review_quality": {
+    "mean_tokens": 303.7792096219931,
+    "max_tokens": 512,
+    "end_marker_rate": 0.43084192439862545,
+    "cap_rate": 0.24849656357388317,
+    "all_headings_rate": 0.8397766323024055,
+    "answer_leakage_rate": 0.21993127147766323,
+    "adequacy_gate": false,
+    "gate_rule": "end_marker_rate >= 0.95 and cap_rate < 0.05"
+  },
+  "cross_seed_position_selection": {
+    "heldout": [
+      {
+        "heldout_seed": 20260802,
+        "problem_count": 80,
+        "selected_delta": -0.01431578837828838,
+        "unselected_delta": -0.02874163546894357
+      },
+      {
+        "heldout_seed": 20260803,
+        "problem_count": 80,
+        "selected_delta": -0.054367472804972804,
+        "unselected_delta": -0.038803406109169415
+      },
+      {
+        "heldout_seed": 20260804,
+        "problem_count": 80,
+        "selected_delta": -0.05168033355533355,
+        "unselected_delta": -0.02427746439355926
+      }
+    ],
+    "pooled_selected_delta": -0.040121198246198246,
+    "stable_positive_tail": false,
+    "rule": "pooled selected delta > 0 and every held-out seed selected delta > 0"
+  },
+  "consolidated_generation_count": 13968,
+  "consolidated_generations": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/extra_deliberation_scan_1p5b_math_512/all_generations.jsonl",
+  "verdict": "inadequate_intervention"
+}

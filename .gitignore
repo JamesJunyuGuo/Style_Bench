@@ -29,6 +29,18 @@ verl/
 # cost real OpenRouter spend and cannot be reproduced exactly — routes served
 # under a given model name change over time.
 
+# Third-party corpora downloaded into the workspace (Self-RAG train split, PopQA,
+# ARC-Challenge, health claims — ~295 MB). Publicly available; do not vendor.
+data/**/source/
+
+# Per-sample raw dumps from probes and scans. The graded summaries and *.md
+# reports beside them ARE tracked.
+results/**/raw/
+**/rows.jsonl
+**/graded_pairs.jsonl
+**/treatment_seed_*.jsonl
+**/control_seed_*.jsonl
+
 # --- Caches ------------------------------------------------------------------
 __pycache__/
 *.py[cod]

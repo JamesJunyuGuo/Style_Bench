@@ -26,12 +26,19 @@ Report the empirical distribution of supervised response tokens `N`, the distrib
 `N/(N+64)`, the corpus-weighted dilution factor, the pre-registered predicted pause LR,
 the empirical best nonzero-emission LR, and whether it equals the nearest tested candidate.
 
-## B sweep and falsification
+## One-pause placement design and causal reconnaissance
 
-Treat standard as B=0 and report `{0,16,32,64,128}` together. If performance monotonically
-improves toward B=0 and the best positive point is B=16, record this as evidence against
-the pause-compute hypothesis—not as a successful hyperparameter choice. Evidence for the
-hypothesis requires an interior positive-B optimum and frozen-test confirmation.
+Report that the fixed-B sweep was withdrawn. Under Addendum H, every step receives at
+most one pause and every placement arm selects the same
+`m_i=max(1,ceil(0.25*n_i))` distinct steps. Keep B=64 only as a high-density historical
+stress test.
+
+Before targeted arm training, report paired test-time single-pause interventions at each
+reasoning-step boundary: next-step/continuation NLL, final correctness, format validity,
+and generation length relative to the identical-prefix no-pause control. Include the
+per-step causal benefit map, signal correlations, top-quarter overlap, and captured-oracle
+gain. If no reproducible positive positions exist under forced injection, record the stop
+before training all targeted arms.
 
 ## Ordered Phase-A gates
 

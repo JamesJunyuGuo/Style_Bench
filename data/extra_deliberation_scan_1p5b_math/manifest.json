@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "input": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/base/seed_20260802/generations.jsonl",
+  "output": "/anvil/scratch/x-jguo7/agent_eval/stylebench/data/extra_deliberation_scan_1p5b_math/anchors.jsonl",
+  "output_sha256": "ec85da5a1b77bc29626503e7ceff6115ef8e21ce2eba9c20d02f6036deb14427",
+  "selection_seed": 20260807,
+  "per_stratum": 8,
+  "anchor_count": 80,
+  "stratum_counts": {
+    "Level 1|correct": 8,
+    "Level 1|wrong": 8,
+    "Level 2|correct": 8,
+    "Level 2|wrong": 8,
+    "Level 3|correct": 8,
+    "Level 3|wrong": 8,
+    "Level 4|correct": 8,
+    "Level 4|wrong": 8,
+    "Level 5|correct": 8,
+    "Level 5|wrong": 8
+  },
+  "request_count_per_seed": 1552,
+  "paired_seed_count": 3,
+  "total_continuation_generations": 9312,
+  "total_deliberation_generations": 4656,
+  "boundary_count": {
+    "min": 5,
+    "median": 18.0,
+    "mean": 19.4,
+    "max": 49,
+    "sum": 1552
+  }
+}

@@ -30,6 +30,43 @@ original pilot cell: Phase A is now Qwen2.5-1.5B-Instruct trained on retained
 full-difficulty MATH traces and evaluated in-domain on MATH-500. Phase B is not
 authorized until both ordered pilot gates pass and the user explicitly approves it.
 
+## Research reasoning and epistemic discipline
+
+- Treat every idea from the user or an agent as a hypothesis to test, not a
+  conclusion to defend. Do not agree merely because the user proposed it. State
+  disagreements directly and explain the evidence and trade-off.
+- Before launching a new experimental family, report: existing supporting
+  evidence, the strongest counterargument, hidden assumptions and confounds,
+  the cheapest discriminating or falsifying experiment, and the result that
+  would make us abandon or revise the idea. Clearly distinguish verified fact,
+  inference, and proposal.
+- SFT and weighted-SFT data construction must have an explicit causal or
+  mechanistic rationale. Motivation alone, an attractive narrative, or a
+  correlational placement score is insufficient.
+- Whenever a construct-valid test-time analogue exists, run an inference probe
+  before expensive training. Test the aggregate effect, positional
+  heterogeneity, and cross-seed reproducibility. Derive any training placement
+  policy on data disjoint from the final evaluation set; guard against
+  evaluation leakage, adaptive prompt search, and winner's curse.
+- A sufficiently powered, adequate, and construct-valid negative test-time
+  result normally stops the corresponding training proposal. An inadequate
+  intervention is neither positive evidence nor a binding null, and it is not
+  permission to keep changing prompts or budgets until a favorable result
+  appears.
+- Test-time evidence is a strong default prerequisite, not an absolute veto.
+  A minimal training diagnostic may proceed after a negative or unavailable
+  inference probe only if the train-test mechanism mismatch is stated
+  concretely (for example, an untrained special token has no learned semantics),
+  with a preregistered prediction, success threshold, compute cap, and stopping
+  rule. Do not silently use this exception to rescue a favored hypothesis.
+- Prefer the smallest experiment that separates competing explanations. Do not
+  launch broad arm grids while the intervention, measurement, or causal premise
+  is unresolved. Preserve negative results and failed gates as first-class
+  evidence.
+- `SPEC_01.md` remains authoritative for concrete frozen experiments and gates.
+  If these general principles imply a design change, update and obtain approval
+  for the SPEC before executing the changed experiment.
+
 ## Non-negotiable experimental boundaries
 
 - Do not modify anything under `verl/`. Put project code under root-level paths
@@ -63,11 +100,11 @@ authorized until both ordered pilot gates pass and the user explicitly approves 
   `standard@2e-5` is forbidden. Freeze plausible replacement candidates before
   observing their outputs and preserve the equal candidate/seed budget. Select family LR on its neutral tuning arm, then sweep standard
   duration `{114,228,342}` and carry the selected optimizer-step count to every
-  trained arm. Addendum G extends the fixed per-trace grid to
-  `B in {16,32,64,128}`; sweep it only on 2-seed
-  `pause_uniform` at the selected pause LR and use that one LR and exact B for
-  every nominal placement arm. Emission rate, emitted pause count versus B, and
-  cap activations remain diagnostics, not a weight-calibration gate.
+  trained arm. Addendum H supersedes the fixed-B axis: every step receives at
+  most one pause and every placement arm selects the same
+  `m_i=max(1,ceil(0.25*n_i))` distinct steps per trace. Do not run a B sweep.
+  Emission rate, emitted pause count, and cap activations remain diagnostics,
+  not a weight-calibration gate.
   Sweep `lambda in {2,4,8}` only on 2-seed `reweight_nll` at the selected
   reweight LR. MATH-500, GSM8K, MMLU, and IFEval never select hyperparameters.
 - Do not average the four evaluation roles together: in-domain, transfer,
@@ -164,16 +201,75 @@ Use the existing loss. Do not introduce a replacement loss implementation.
 
 ## Current execution status
 
-As of 2026-08-07:
+As of 2026-08-09:
 
-- SPEC Addenda E/F/G are current. E/G replace per-selected-step k with exact per-trace
-  `B in {16,32,64,128}`, selected on two-seed `pause_uniform` dev runs and then shared
-  by every pause-placement arm. Balanced integer allocation must sum to exactly B.
+- SPEC Addendum L's original MMLU-only causal-semantics probe is superseded as a
+  primary test because task, prompt, and artificial-passage distribution shift
+  were confounded with token semantics.  Job `19762057` was put in
+  `JobHeldUser` before allocation and has produced no generations; do not
+  release it.  Its manifest (100 MMLU plus 50 GSM8K routing controls, seed
+  `20260809`, SHA256
+  `b5a944b99554ce36f56c694615084c20245fa8f68f7511a2adbd401b9d0e0bcb`)
+  is retained only as provenance and a possible OOD control.  Before any new
+  Addendum-L run, preregister a repaired primary test using official held-out
+  PopQA, PubHealth, and ARC-Challenge inputs, task formats, dataset metrics, and
+  released Contriever `contexts`; keep each dataset separate, audit normalized
+  exact collisions against the released Self-RAG generator-training data, and
+  force `[Relevant]` versus `[Irrelevant]` while holding the real question and
+  paragraph fixed.  This repair is prepared: seed `20260809`, 100 items each
+  from PopQA/PubHealth/ARC-Challenge, 300 total items and 2,100 requests.  The
+  manifest is `data/selfrag_factual_probe/manifest.json`, SHA256
+  `8b861786345db3adf891713d555d633fa6e6dcc1d01d2c4bba1d1d73d66a275d`;
+  the complete data audit is `results/selfrag_factual_probe_data_prep.md`.
+  Normalized exact matching found no selected-item collision with the official
+  145,619-row released generator-training JSONL.  Eval files are pinned
+  `RAGLAB/data` mirrors of the original filenames/schema because the official
+  Drive link returned HTTP 404; disclose this provenance.  The PopQA gate uses
+  the answer-present forced-token effect and its answer-present-minus-absent
+  specificity interaction.  Do not run the old hidden-state probe or activation
+  patching; a factual hidden probe is allowed only if the repaired behavior gate
+  passes.  Behavior-only AI/H100 job `19762439` was submitted with no dependency
+  and a 20-minute limit after 12 tests passed; it expands the manifest to 2,100
+  unique requests and writes one resumable JSONL.  The superseded job `19762057`
+  remains in `JobHeldUser` and must not be released.
+
+- SPEC Addendum H supersedes the fixed-B pause design for future training. Every
+  reasoning step may receive at most one pause; each arm selects exactly
+  `m_i=max(1,ceil(0.25*n_i))` distinct steps per trace. Do not run a B sweep or
+  revive high-density repeated-pause blocks. E/G remain historical provenance;
+  F's success bar, tuning ledger, and stopping discipline remain binding.
   Every pause token has unit loss weight. Do not run or revive `C`, `w_p_min`, a
   pause-weight probe, sanity check 3, dilution compensation, or `pause_nll_lrcomp`.
   Record pause/non-pause token losses and the forced-injection `pause_uniform`
   evaluation during Phase A. Predeclare that placement differences below roughly
   1.5--2 pp are unresolved at the current sample size.
+- SPEC Addendum I's local 1.5B 64-token deliberation diagnostic completed on
+  jobs `19733008 -> 19733009`. It used 80 anchors, 1,552 boundaries, and three
+  paired seeds. The macro-stratified effect was -1.5232 pp with 95% interval
+  [-3.0977,+0.0037] pp, but 4,643/4,656 reviews (99.72%) hit the 64-token cap.
+  Interpret it as evidence against abruptly truncated generic review, not a
+  binding test that sufficient extra computation cannot help.
+- SPEC Addendum J was cancelled without a scientific result. Jobs `19750169` and
+  `19750660` failed before any API call because code read `task["model"]`
+  instead of the stored `model_requested`; corrected retry `19750974` was then
+  cancelled after 35 seconds when the user chose the binding local model. Its
+  cache has 81 error rows and zero successful responses. Do not resume it.
+- SPEC Addendum K's binding local-1.5B 512-token deliberation diagnostic is
+  complete. H100 job `19751041` generated all expected rows before timing out
+  only during slow vLLM shutdown; its `afterok` analyzer `19751042` therefore
+  never ran. Direct analyzer `19751339` finished grading but failed in a
+  post-statistics indexing bug; fixed recovery finalizer `19751385` reused that
+  grading and completed. The validated result has 80 problems, 1,552
+  boundaries, 4,656 pairs, and 13,968 consolidated generations. Control was
+  48.58%, treatment 44.24%; the macro-stratified delta was -3.42 pp with 95%
+  CI [-5.19,-1.59] pp, all depth bins were negative, and cross-seed selected
+  positions pooled at -4.01 pp. However only 43.08% of reviews emitted
+  `<END_REVIEW>` and 24.85% hit the 512-token cap, failing the preregistered
+  adequacy gate (>=95% marker, <5% cap). Binding verdict:
+  `inadequate_intervention`, not a sufficient-compute null. Do not authorize
+  H.1 or Phase-A pause training; the result supports stopping blind token-budget
+  increases for this free-form review protocol. Authoritative artifacts are
+  `results/extra_deliberation_scan_1p5b_math_512/{summary.json,report.md,all_generations.jsonl}`.
 - SPEC Addendum D supersedes the all-family shared-LR rule. Standard, pause, and
   reweight each receive two declared LR candidates with two seeds on frozen dev;
   nominal pause-placement arms then share the one selected pause LR and B. Frozen
@@ -222,6 +318,14 @@ As of 2026-08-07:
   The reweight chain is `19732067 -> 19732070 -> 19732072 -> 19732073`: select
   LR, run lambda `{2,8}` x two seeds while reusing lambda=4, then select lambda.
   Pause/reweight AI limits are 1:15/1:10. No B sweep or placement arm is queued.
+- The high-density pause branch was then withdrawn. Array `19732065` was cancelled
+  after task 0 ran 4m21s; its other three tasks never started. Dependent report
+  `19732068` was cancelled. There is no complete checkpoint or valid result from
+  this array; exclude its partial training curve from every aggregate. CPU job
+  `19732064` completed and its N/dilution statistics remain a valid B=64 stress-test
+  diagnostic. The independent reweight chain `19732067 -> 19732070 -> 19732072 ->
+  19732073` remains queued. Before any targeted pause training, prioritize an
+  exactly-one-pause test-time causal placement probe as specified by Addendum H.
 
 - SPEC Addendum C selects Qwen2.5-1.5B-Instruct/MATH-500 by the predeclared
   qualified-cell rule and largest qualified delta. Qwen2.5-0.5B/MATH is
@@ -390,6 +494,107 @@ As of 2026-08-07:
   `w_p_min=0.01` / `C=3.28` values and is historical only. Full Phase A arm
   training, evaluation gates, and Phase B have not run. Any future GPU work must
   use the AI portal (`cis250190-ai` / `ai`).
+- On 2026-08-13 the user approved SPEC Addendum M, an inference-only
+  causal-controller substrate probe. It replaces the broad claim that a special
+  token itself should be the controller with the narrower question of whether a
+  residual/head state causally controls rule execution and which native
+  attention paths transport it. The binding design is
+  `docs/plans/2026-08-13-inference-controller-substrate-design.md`; the execution
+  plan is `docs/plans/2026-08-13-inference-controller-substrate-implementation.md`.
+  Run Qwen2.5-0.5B-Instruct first and use 1.5B only after the frozen behavioral
+  fallback condition. Calibration is cyclic symbolic transformation; primary
+  and replication tasks are finite-state transduction and compositional sequence
+  programs. Dev/discovery/confirmation are disjoint. Do not inspect hidden
+  states before Gate 0, select candidates outside discovery, treat attention
+  maps as causal evidence, compare unseen masks as pretrained architectures, or
+  launch any training/real-task extension. No Addendum-M job has been submitted
+  yet. This last sentence is superseded by the submission record below.
+- Addendum-M execution began on 2026-08-13 with a fail-closed two-job Gate-0
+  chain. Non-scientific five-minute H100 smoke `19857319` validates local model
+  loading, exact output parsing, teacher-forced logprob, fallback wiring, and
+  consolidated resume behavior on 12 paired items. Formal Gate-0 job `19857362`
+  has `afterok:19857319`, a 20-minute limit, and uses the frozen 1,920-item
+  manifest `data/controller_probe_phase0/manifest.json`, file SHA256
+  `6585a30a3ed0081fb6eca88306ddaf3d31196c21ffe99f4c2d7bca436f0d1a44`.
+  The manifest has repeated rule-pair groups with distinct queries so
+  cross-query controller transfer is identifiable. Gate 0 evaluates 3,072 dev
+  requests per model and loads 1.5B only if 0.5B has no eligible complex cell.
+  No hidden-state, attention-path, training, or natural-language job is
+  submitted. A queued or submitted job is not a result.
+- The first Addendum-M smoke `19857319` is an infrastructure failure, not a
+  scientific result. It generated all 32 expected 0.5B smoke rows, then failed
+  in Gate-0 analysis because the module entrypoint called `main()` before the
+  later `gate0` definition was executed. Its rows are unique but use the
+  pre-repair smoke manifest/prompt and are excluded. The dependent formal job
+  `19857362` never allocated and was cancelled from
+  `DependencyNeverSatisfied`. The repair moves the entrypoint last, adds a
+  regression test, batches teacher-forced logprob scoring, uses SDPA for the
+  behavior-only stage, regenerates the isolated smoke manifest at SHA256
+  `9b217e8089320f9ec7fd7016f0524d31891a7fb53b71a6d91171c9256ba2c9dd`,
+  and writes to `results/controller_probe_phase0_smoke_v2`. Seventeen tests
+  pass. Corrected five-minute smoke `19857705` is queued; no replacement formal
+  job is submitted until its measured runtime is reviewed. This sentence is
+  superseded: `19857705` completed in 96 seconds with all 64 unique rows for
+  both models and validated the infrastructure. Its one-pair-per-cell outcomes
+  were 0% exact for both models and are a strong warning, not the formal Gate 0.
+  To keep the binding behavioral gate within its measured compute budget,
+  formal Gate 0 defers teacher-forced logprob until a cell becomes eligible;
+  this changes no prompts, outputs, samples, thresholds, or behavioral metric.
+  Eighteen tests pass. Formal behavior-only Gate-0 job `19861807` was submitted
+  without a dependency at 20 minutes using the unchanged 1,920-item manifest;
+  it runs 0.5B first and the frozen 1.5B fallback only after 0.5B has no eligible
+  complex cell. No hidden-state job is queued.
+- Formal Addendum-M behavior job `19861807` completed all 6,144 validated rows
+  (3,072 per model) in 2m26s and returned `no_behavioral_substrate`. Neither
+  Qwen2.5-0.5B-Instruct nor 1.5B-Instruct had an eligible complex cell; hidden
+  analysis remains unauthorized. The result is a protocol-bounded substrate
+  failure, not evidence that controllers are absent generally. The compact
+  serialization strongly reduced parseability, but prose-only exact accuracy
+  still peaked at only 4.17%, so format alone cannot rescue the result.
+- Addendum N now specifies a prospective inference-only Gate-0-R repair for
+  user review. It freezes a copy -> explicit/induced shift -> explicit/induced
+  program -> explicit/induced FST ladder, canonical prose with assistant
+  `ANSWER:` prefill, diagnostic matched-answer log-odds, new seed `20260814`,
+  and a 1.5B/3B/7B capacity ladder. All positive controls plus one complex cell
+  must pass; otherwise stop as `no_repaired_pretrained_substrate`. Do not change
+  the runner or submit the smoke until the user approves the written Addendum N.
+  The local 7B snapshot currently has weights/index only and must pass a complete
+  offline-load preflight before formal submission.
+- The user approved the written Addendum N on 2026-08-14. New project-local
+  modules `src/controller_probe_repair_tasks.py` and
+  `src/controller_probe_repair.py` preserve Addendum-M code and implement the
+  schema-v2 task ladder, canonical assistant prefill, unconstrained greedy
+  generation, matched teacher-forced log-odds, consolidated resume validation,
+  and fail-closed model gates. The focused plus legacy controller suite passed
+  38 tests. The frozen formal manifest has 3,360 items at seed `20260814`, SHA256
+  `eecc513e9f6f4956dc73d6bb6d93df46702ae6003f4a7a98af1c97c6ece9f515`,
+  and exactly 1,920 dev requests per model. The four-pair-per-cell smoke manifest
+  SHA256 is `0e8335e8e7676fb4ef639e8acd5bb57b76da21b585c720812e1c0cc94e4534f7`
+  with exactly 80 requests per model.
+- Shared-CPU job `19897412` completes only the missing pinned 7B metadata and
+  validates config/tokenizer plus all four existing weight shards offline.
+  AI/H100 smoke `19897424` has `afterok:19897412`, a 10-minute limit, and runs
+  240 consolidated requests across 1.5B/3B/7B with answer-mask and dual-score
+  assertions. Behavioral smoke accuracy cannot change the formal design. No
+  formal Gate-0-R, hidden-state, Gate-1, or training job has been submitted;
+  the formal wall time must be derived from the completed smoke first.
+- The Gate-0-R preparation/smoke chain completed successfully. CPU job
+  `19897412` populated the pinned 7B config/tokenizer metadata and validated all
+  eight required snapshot files offline in 1m12s. AI/H100 smoke `19897424`
+  completed 240/240 unique rows across all three models in 2m09s; prefix token,
+  answer-mask, correct-logprob, counterfactual-logprob, and consolidated-row
+  assertions passed. Smoke behavior is non-binding but informative: 7B achieved
+  100% copy exact and 75% explicit-shift exact on eight requests, with 100%
+  correct-over-counterfactual preference on explicit shift. It does not pass or
+  fail the formal gate.
+- Formal Gate-0-R AI/H100 job `19930137` was submitted without a dependency
+  using the immutable formal manifest SHA
+  `eecc513e9f6f4956dc73d6bb6d93df46702ae6003f4a7a98af1c97c6ece9f515`.
+  It runs exactly 5,760 dev generations plus batched dual-answer scoring and
+  writes one resumable JSONL. The requested 1h10m is based on smoke 2m09s:
+  subtract about 22s of model loading, scale throughput by 24, apply the frozen
+  1.5x safety factor, then add shutdown allowance. No hidden-state, Gate-1, or
+  training job is queued; only the validated formal result may decide Gate 0-R.
 - A CPU-only overlap audit of all 2941 Stage 1b rows is complete. `uniform` uses
   its actual all-step arm definition; `random` uses stable seed `20260802`; the
   other signals use their stored top-quarter selections. The full mean, median,

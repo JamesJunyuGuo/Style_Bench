@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "family": "reweight_nll",
+  "selected_lr": 4e-06,
+  "selected_lr_tag": "lr4em6",
+  "optimizer_steps": 342,
+  "run_seeds": [
+    20260802,
+    20260803
+  ],
+  "candidate_lambdas": [
+    2,
+    4,
+    8
+  ],
+  "selection_metric": "pooled frozen-dev exact-answer accuracy",
+  "tie_break": "smaller lambda",
+  "candidates": [
+    {
+      "lambda": 2,
+      "seed_accuracies": [
+        0.53,
+        0.5273333333333333
+      ],
+      "pooled_accuracy": 0.5286666666666666,
+      "truncation_rate": 0.002,
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reweight_lambda/lr4em6/lambda_2/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reweight_lambda/lr4em6/lambda_2/seed_20260803/summary.json"
+      ]
+    },
+    {
+      "lambda": 4,
+      "seed_accuracies": [
+        0.5266666666666666,
+        0.5253333333333333
+      ],
+      "pooled_accuracy": 0.526,
+      "truncation_rate": 0.002,
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr4em6_steps342/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/family_lr/reweight_nll_lambda4/lr4em6_steps342/seed_20260803/summary.json"
+      ]
+    },
+    {
+      "lambda": 8,
+      "seed_accuracies": [
+        0.5106666666666667,
+        0.5046666666666667
+      ],
+      "pooled_accuracy": 0.5076666666666667,
+      "truncation_rate": 0.0006666666666666666,
+      "summary_files": [
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reweight_lambda/lr4em6/lambda_8/seed_20260802/summary.json",
+        "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reweight_lambda/lr4em6/lambda_8/seed_20260803/summary.json"
+      ]
+    }
+  ],
+  "selected": {
+    "lambda": 2,
+    "seed_accuracies": [
+      0.53,
+      0.5273333333333333
+    ],
+    "pooled_accuracy": 0.5286666666666666,
+    "truncation_rate": 0.002,
+    "summary_files": [
+      "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reweight_lambda/lr4em6/lambda_2/seed_20260802/summary.json",
+      "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/phase_a_1p5b_math/reweight_lambda/lr4em6/lambda_2/seed_20260803/summary.json"
+    ]
+  }
+}

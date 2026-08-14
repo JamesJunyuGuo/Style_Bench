@@ -1,0 +1,496 @@
+{
+  "expected_rows": 240,
+  "hidden_analysis_authorized": false,
+  "manifest_sha256": "0e8335e8e7676fb4ef639e8acd5bb57b76da21b585c720812e1c0cc94e4534f7",
+  "model_order": [
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "models": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "cells": {
+        "finite_state_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": -0.014964818954467773,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.0,
+            "preference_accuracy": 0.5,
+            "symbol_accuracy_on_valid": null
+          }
+        },
+        "finite_state_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 1.383913516998291,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.0625,
+            "preference_accuracy": 0.625,
+            "symbol_accuracy_on_valid": 0.3333333333333333
+          }
+        },
+        "format_copy": {
+          "gate": {
+            "checks": {
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": null,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.0,
+            "preference_accuracy": null,
+            "symbol_accuracy_on_valid": null
+          }
+        },
+        "program_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": -0.8716762065887451,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.375,
+            "preference_accuracy": 0.5,
+            "symbol_accuracy_on_valid": 0.0
+          }
+        },
+        "program_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": -0.8491522669792175,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.25,
+            "preference_accuracy": 0.5625,
+            "symbol_accuracy_on_valid": 0.08333333333333333
+          }
+        },
+        "shift_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.0517578125e-05,
+            "chance_margin_ci_high": -3.0517578125e-05,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 0.27044570446014404,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.0,
+            "preference_accuracy": 0.625,
+            "symbol_accuracy_on_valid": null
+          }
+        },
+        "shift_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.0517578125e-05,
+            "chance_margin_ci_high": -3.0517578125e-05,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 2.9849666357040405,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.0625,
+            "preference_accuracy": 0.75,
+            "symbol_accuracy_on_valid": 0.0
+          }
+        }
+      },
+      "eligible_complex_cells": [],
+      "pass": false,
+      "positive_controls_pass": false
+    },
+    "Qwen/Qwen2.5-3B-Instruct": {
+      "cells": {
+        "finite_state_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 1.077183485031128,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.25,
+            "preference_accuracy": 0.5,
+            "symbol_accuracy_on_valid": 0.16666666666666666
+          }
+        },
+        "finite_state_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 1.3466110229492188,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.6875,
+            "preference_accuracy": 0.4375,
+            "symbol_accuracy_on_valid": 0.3333333333333333
+          }
+        },
+        "format_copy": {
+          "gate": {
+            "checks": {
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": 0.3749961853027344,
+            "chance_margin_ci_high": 0.4999961853027344,
+            "chance_margin_ci_low": 0.12499618530273438,
+            "exact_accuracy": 0.375,
+            "mean_log_odds": null,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.375,
+            "preference_accuracy": null,
+            "symbol_accuracy_on_valid": 1.0
+          }
+        },
+        "program_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 2.045006513595581,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.125,
+            "preference_accuracy": 0.5,
+            "symbol_accuracy_on_valid": 0.16666666666666666
+          }
+        },
+        "program_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 2.6381815671920776,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.8125,
+            "preference_accuracy": 0.6875,
+            "symbol_accuracy_on_valid": 0.11538461538461538
+          }
+        },
+        "shift_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": 0.124969482421875,
+            "chance_margin_ci_high": 0.374969482421875,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.125,
+            "mean_log_odds": 7.615396987646818,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.75,
+            "preference_accuracy": 0.625,
+            "symbol_accuracy_on_valid": 0.3666666666666667
+          }
+        },
+        "shift_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.0517578125e-05,
+            "chance_margin_ci_high": -3.0517578125e-05,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 11.816712766885757,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.875,
+            "preference_accuracy": 0.6875,
+            "symbol_accuracy_on_valid": 0.34285714285714286
+          }
+        }
+      },
+      "eligible_complex_cells": [],
+      "pass": false,
+      "positive_controls_pass": false
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "cells": {
+        "finite_state_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": -0.24657374620437622,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.625,
+            "preference_accuracy": 0.375,
+            "symbol_accuracy_on_valid": 0.26666666666666666
+          }
+        },
+        "finite_state_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": true
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -0.000244140625,
+            "chance_margin_ci_high": -0.000244140625,
+            "chance_margin_ci_low": -0.000244140625,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 2.9367602467536926,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 1.0,
+            "preference_accuracy": 0.8125,
+            "symbol_accuracy_on_valid": 0.3958333333333333
+          }
+        },
+        "format_copy": {
+          "gate": {
+            "checks": {
+              "exact_accuracy": true,
+              "parse_rate": true
+            },
+            "pass": true
+          },
+          "metrics": {
+            "chance_margin": 0.9999961853027344,
+            "chance_margin_ci_high": 0.9999961853027344,
+            "chance_margin_ci_low": 0.9999961853027344,
+            "exact_accuracy": 1.0,
+            "mean_log_odds": null,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 1.0,
+            "preference_accuracy": null,
+            "symbol_accuracy_on_valid": 1.0
+          }
+        },
+        "program_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 0.6552249193191528,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.625,
+            "preference_accuracy": 0.5,
+            "symbol_accuracy_on_valid": 0.06666666666666667
+          }
+        },
+        "program_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": -3.814697265625e-06,
+            "chance_margin_ci_high": -3.814697265625e-06,
+            "chance_margin_ci_low": -3.814697265625e-06,
+            "exact_accuracy": 0.0,
+            "mean_log_odds": 1.2374250888824463,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.5,
+            "preference_accuracy": 0.625,
+            "symbol_accuracy_on_valid": 0.08333333333333333
+          }
+        },
+        "shift_explicit": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": true,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": 0.749969482421875,
+            "chance_margin_ci_high": 0.999969482421875,
+            "chance_margin_ci_low": 0.499969482421875,
+            "exact_accuracy": 0.75,
+            "mean_log_odds": 28.45972076654607,
+            "n_pairs": 4,
+            "n_rows": 8,
+            "parse_rate": 0.875,
+            "preference_accuracy": 1.0,
+            "symbol_accuracy_on_valid": 0.9714285714285714
+          }
+        },
+        "shift_induced": {
+          "gate": {
+            "checks": {
+              "chance_margin_ci": false,
+              "exact_accuracy": false,
+              "parse_rate": false
+            },
+            "pass": false
+          },
+          "metrics": {
+            "chance_margin": 0.124969482421875,
+            "chance_margin_ci_high": 0.249969482421875,
+            "chance_margin_ci_low": -3.0517578125e-05,
+            "exact_accuracy": 0.125,
+            "mean_log_odds": 17.90128671885759,
+            "n_pairs": 4,
+            "n_rows": 16,
+            "parse_rate": 0.5,
+            "preference_accuracy": 0.8125,
+            "symbol_accuracy_on_valid": 0.675
+          }
+        }
+      },
+      "eligible_complex_cells": [],
+      "pass": false,
+      "positive_controls_pass": false
+    }
+  },
+  "n_rows": 240,
+  "selected_model": null,
+  "split": "dev",
+  "status": "no_repaired_pretrained_substrate"
+}

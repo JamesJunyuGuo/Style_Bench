@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "paired_seeds": [
+    20260802,
+    20260803,
+    20260804
+  ],
+  "problem_count": 80,
+  "boundary_count": 1552,
+  "pair_count": 4656,
+  "control_accuracy": 0.48582474226804123,
+  "treatment_accuracy": 0.4675687285223368,
+  "raw_paired_delta": -0.01825601374570447,
+  "macro_stratified_paired_delta": -0.015232439062730916,
+  "macro_stratified_bootstrap_95_ci": [
+    -0.03097739424857159,
+    3.6595842203431525e-05
+  ],
+  "rescue_count": 371,
+  "harm_count": 456,
+  "control_truncated": 44,
+  "treatment_truncated": 72,
+  "control_unparseable": 0,
+  "treatment_unparseable": 0,
+  "pause_string_contamination": 0,
+  "mean_review_tokens": 63.942439862542955,
+  "mean_control_tokens": 473.03006872852234,
+  "mean_treatment_tokens": 529.7699742268042,
+  "stratum_effects": {
+    "Level 1|correct": -0.007794784580498866,
+    "Level 1|wrong": 0.012898967862203157,
+    "Level 2|correct": 0.017958430458430458,
+    "Level 2|wrong": -0.0314737345987346,
+    "Level 3|correct": -0.07151192723303146,
+    "Level 3|wrong": -0.04556082993690692,
+    "Level 4|correct": -0.01505429691928548,
+    "Level 4|wrong": 0.0012875490698071343,
+    "Level 5|correct": -0.0048171858019241745,
+    "Level 5|wrong": -0.00825657894736842
+  },
+  "by_relative_depth": {
+    "Q1": {
+      "pair_count": 1062,
+      "control_accuracy": 0.5065913370998116,
+      "treatment_accuracy": 0.4811676082862524,
+      "paired_delta": -0.025423728813559324,
+      "rescue_rate": 0.1007532956685499,
+      "harm_rate": 0.12617702448210924
+    },
+    "Q2": {
+      "pair_count": 1212,
+      "control_accuracy": 0.49504950495049505,
+      "treatment_accuracy": 0.46947194719471946,
+      "paired_delta": -0.02557755775577558,
+      "rescue_rate": 0.08250825082508251,
+      "harm_rate": 0.10808580858085809
+    },
+    "Q3": {
+      "pair_count": 1257,
+      "control_accuracy": 0.48448687350835323,
+      "treatment_accuracy": 0.48289578361177404,
+      "paired_delta": -0.0015910898965791568,
+      "rescue_rate": 0.081145584725537,
+      "harm_rate": 0.08273667462211615
+    },
+    "Q4": {
+      "pair_count": 1125,
+      "control_accuracy": 0.4577777777777778,
+      "treatment_accuracy": 0.43555555555555553,
+      "paired_delta": -0.022222222222222223,
+      "rescue_rate": 0.05511111111111111,
+      "harm_rate": 0.07733333333333334
+    }
+  },
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20260807,
+  "graded_pairs": "/anvil/scratch/x-jguo7/agent_eval/stylebench/results/extra_deliberation_scan_1p5b_math/raw/graded_pairs.jsonl"
+}
